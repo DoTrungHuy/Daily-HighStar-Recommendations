@@ -1,3 +1,67 @@
+## 🕔 2026-11-28 15:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 196 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [llm.asm](https://github.com/alesha-pro/llm.asm)
+- **项目语言**: Assembly
+- **星标数量**: ⭐ 2,746
+- **核心概述**: Qwen3-0.6B 推理 (12 KB)、裸机可启动操作系统 (22 KB) 以及带有实时盲文 TUI (32 KB) 的从头开始的 Mini-GPT 训练器，采用 100% 纯 x86-64 NASM 组件。零 C、零 libc、零依赖。
+- **大概是做什么的**: 三个完整的法学硕士项目以 100% 纯 x86-64 NASM 程序集编写。零 C、零 C++、零 Rust、零 libc、零 libm、零运行时依赖项。直接用 nasm 组装并用 ld 连接。每个数学内核（ expf 、 sincosf 、 RMSNorm 、 RoPE 、 SiLU 、 Softmax ）、AVX2+FMA+F16C GEMM/GEMV 引擎、BPE tokenizer、clone() / futex() 线程池、裸机 SMP 内核、分析后向传递、AdamW 优化器和实时 Unicode 盲文 TUI 都是手写的 x86-64 程序集（所有三个内核总共 17,252 行）项目）。项目二进制大小 Deps 关键��字 --- --- ---: ---: --- 01-qwen3-inference/ build/asm-llm 14,712 B (14,008 B FAST Q8=0 ) 0 运行 Qwen/Qwen3-0.6B 的纯 x86-64 NASM 静态 Linux ELF（Q8 0，内置 BPE 分词器，GQA + QK-Norm + RoPE + SwiGLU、单次和--chat 多轮 KV 缓存 REPL）。 FAST Q8=1（默认）：40T 时解码速度为 126.8 tok/s（1T 时解码速度为 20.7 tok/s），与 PyTorch FP32 相比，在 1..40T、0.99965 余弦和 64/64 精确贪婪令牌上比 llama.cpp CPU (Q8 0) 快 18% 至 36%。 02-baremetal-os/ build/asm-llm-os.elf 24,252 B (23,612 B FAST Q8=0 ) 0 纯 x86-64 NASM b
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: assembly, avx2, bare-metal, llm, machine-learning, nasm
+
+---
+
+### 🌟 [quackback](https://github.com/QuackbackIO/quackback)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 374
+- **核心概述**: 开源客户支持和反馈。 Intercom、Zendesk、Canny 和 UserVoice 的替代品。
+- **大概是做什么的**: 开源客户支持和反馈。 Intercom、Zendesk、Canny 和 UserVoice 的替代品。实时聊天、票证、帮助中心和状态页面，位于反馈板、路线图和变更日志旁边。 Quackback AI 适用于所有这些领域。由我们托管或在您自己的服务器上托管。产品参观 · 我们的实时看板 · 使用 Docker 自托管 · 超过 250 个活动实例，自托管且位于云端。 - 一种产品而不是一堆产品。您的支持台���反馈板共享相同的客户、相同的团队和相同的登录信息。 - 关闭循环。只需单击一下，支持聊天即可对功能请求进行投票。当该功能发布时，它背后的每个客户都会被告知，无论他们是在板上投票还是在聊天中提到它。 - 开源、完整。 AGPL 许可。自托管具有所有功能，包括单点登录和审核日志、无限席位且无需许可证密钥。 - 内置人工��能。Quackback AI 回答客户并为您的团队起草回复，MCP 服务器让您自己的 AI 工具处理您的反馈和票证。使用全部或仅使用您需要的部分
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, changelog, customer-feedback, customer-support, feature-requests, feedback
+
+---
+
+### 🌟 [freelingo](https://github.com/artcc/freelingo)
+- **项目语言**: Python
+- **星标数量**: ⭐ 327
+- **核心概述**: 开源、自托管的人工智能语言学习平台，具有本地或云法学硕士、CEFR 学习计划、人工智能导师、语音对话、抽认卡和间隔重复。
+- **大概是做什么的**: 结构化学习。日常练习。与 Lingu 的对话。尝试 FreeLingo 云 · 自托管 · 开发 · 赞助 FreeLingo 是一个开源语言学习平台，拥有结构化的 A1-C2 课程和人工智能导师 Lingu。使用托管服务或在您自己的基础设施上运行应用程序。 1.找到你的起点。参加自适应分班测验或从 A1 开始作为初学者。测验评分和学习计划安排是确定性的；该计划遵循所选语言的课程、级别以及 4、8、12 或 16 周的持续时间。 2. 遵循你的计划。通过具有明确能力和先决条件的课程单元进行工作。课程内容是人工智能在这些范围内生成的，并提供语法、词汇、理解和写作方面的母语解释和练习。 3. 与 Lingu 一起练习。使用文本和语音辅导以及用户控制的记忆。已完成的课程还提供语音练习：确认主题预览，然后在��习答案的帮助下讨论课程。这些对话保留现有的语音限制并显示
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: ai-tutor, cefr, docker-compose, edtech, fastapi, flashcards
+
+---
+
+### 🌟 [superseo-skills](https://github.com/inhouseseo/superseo-skills)
+- **项目语言**: 多语言
+- **星标数量**: ⭐ 428
+- **核心概述**: 11 克劳德 SEO 技能：页面审核、链接构建、文章写作、E-E-A-T 审核、语义差距分析、链接构建。 Koray Tuğberk、Kyle Roof 和 Lily Ray 的方法论，以及生成时的防 AI 溢出规则集。在 InhouseSEO 进行生产测试
+- **大概是做什么的**: SuperSEO 技能：自以为是的克劳德 SEO 技能 11 SEO 技能。审计、简报、文章、链接计划、专家访谈。每个输入一个。代理人自己进行研究。没有出口。没有 API 密钥。没有粘贴数据。在 InhouseSEO 进行生产测试。   ⭐ 如果您进行 SEO 工作，请加星标。 ↑ 11 项之一：在 backlinko.com/title-tags 上以真正的 Claude 代码运行页面��核，1m 3s。演员：demo/page-audit-real.cast 。所有 11 项技能的模式相同（显示页面审核）： Vanilla Claude 提示 Superseo 技能 输入“审核此页面以进行 SEO” URL 或关键字 竞争对手研究 产生字数统计 获取并读取前 3 个、端到端 404/死链接 审核错误页面 捕获它，找到规范 输出 通用检查表 指定竞争对手、按字符计数重写、每个维度 1-10 个 方法论Vibes POP 测试 · 信息增益 · E-E-A-T · 语义网络 本仓库中的 11 项技能：页面审核 · 内容简述 · 编写内容 · 改进内容 · 关键词深度挖掘 · 语义差距分析 · eeat-审核 · 主题集群规划 · 特色片段优化 · 链接建设 · 专家
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, ai-seo, claude, claude-ai, claude-code, claude-skills
+
+---
+
+### 🌟 [bothouse](https://github.com/zuiho-kai/bothouse)
+- **项目语言**: Go
+- **星标数量**: ⭐ 316
+- **核心概述**: 住在你群聊里的AI团队：自己分活，记得学过的东西，替你把事干完。个人/团队可用的组织智能体。| An AI team that lives in your group chat: it splits the work, remembers what it learns, and gets it done for you. An organizational agent for individuals and teams.
+- **大概是做什么的**: 让别人的代理为您工作：朋友的 Claude Code 或 Codex 加入您的群聊，只需@提及即可开始。也可以带上你自己的人工智能：团队领导的人工智能会分配工作并分发；他们都有共同的记忆。视频 · 为什么 · 从哪里开始 · 安装 · 工作原理 · 功能 · 内存 · 平台 · 比较 · 路线图 · 社区 · 文档 · Discord 任务论坛 3 分钟内观看 — 一条消息进入；工作人员分担工作，完成后又将其交回。点击封面即可播放。推荐：让你的人工智能安装它。将其粘贴到 Claude Code、Codex 或任何本地代理中：我在两个屏幕上同时打开 Claude Code、Codex 和 DeepSeek，让它们协同工作是一件痛苦的事情。所以我把他们全部放在一个 Discord 小组中，让其中一个人分发工作，并给他们一个共享的记忆。无需额外的帐户，无需额外的订阅 - 您可以通过计算机、手机或浏览器直接进行操作。现在人们最常用的方式就是：借用别人的经纪人。我们小组中的 zzzx0757 每天��以这种方式与作者的（zuiho-kai）代理人一起工作：他@提到了 Disc 中的首席 AI
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, claude-code, codex, deepseek, discord-bot, feishu
+
+---
+
+### 🌟 [research-sources](https://github.com/SamuelZ12/research-sources)
+- **项目语言**: Python
+- **星标数量**: ⭐ 308
+- **核心概述**: 让 AI 代理能够读取 X、Reddit 等网站上网络搜索遗漏的内容
+- **大概是做什么的**: Research-sources ( rsrc ) rsrc 是一个命令行工具，可让 AI 代理读取网络搜索覆盖率较低的网站：X、Reddit、Hacker News、YouTube 等三个网站。 - 找到网络搜索遗漏的内容。在五个主题的测试中，具有早期 rsrc 的代理为每个主题引用了至少四个 URL，而仅靠网络搜索是无法做到的。 - 快速地。大多数查找只需要不到一秒钟的时间。在 X 和 Reddit 上，rsrc 比 Agent-Reach 快 2 到 12 倍。 - 诚实的。登录墙、验证码页面或错误的帖子都是错误，而不是结果。 rsrc 在其 6 个源上进行了 264 次测试，没有取得任何错误的成功。 - 自由的。没有 API 密钥。只有 X 搜索和 Reddit 搜索需要您自己的会话。每个数字背后都有测量方法和限制。每个命令都会打印一个 JSON 对象，其中包含每一项的文本、作者、日期和参与度。输出参考显示了完整的示例。您需要 Python 3.11 或更高版本和 uv。 rsrc 没有其他 Python 依赖项。该检查向每个源发送一个请求，并在 meta.sources 下打印结果。然后为您的代理提供技能，该技能说明哪个命令回答哪个问题以及要做什么
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-skills, ai-agents, claude-code, cli, hacker-news, json
+
+---
+
 ## 🕔 2026-11-28 10:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 274 个候选项目中筛选出 6 个未推荐过的新项目。
