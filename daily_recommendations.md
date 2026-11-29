@@ -1,3 +1,67 @@
+## 🕔 2026-11-29 21:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 286 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [ARTEX-CC](https://github.com/sresarehumantoo/ARTEX-CC)
+- **项目语言**: Go
+- **星标数量**: ⭐ 377
+- **核心概述**: Claude Code 的自主渗透测试平台。 65 个 MCP 工具、双图架构、多实例协调、Web UI、记录代理和证据捕获。
+- **大概是做什么的**: 使用您的 Claude 订阅来运行渗透测试。无需 API 密钥。 ARTEX 是一个自主渗透测试平台，可将上游 ARTEX 的渗透测试模型公开为 Claude Code 通过您现有的 Claude 订阅调用的 MCP 工具。资产图、探索跟踪、发现管理、覆盖范围记录、流量捕获和报告生成，公开为 69 个 MCP 工具。没有单独的 LLM API 密钥、没有代币预算、没有自己的代理循环。你把大脑带来。 ARTEX 带来了双手。仅限授权使用。这是一种进攻性安全工具，用于渗透测试、红队、CTF 和实验室工作。仅针对您拥有或具有明确测试权限的系统使用它。 Claude Code 决定测试什么、调用什么工具以及按什么顺序。 ARTEX 执行调用：插入资产、跟踪探索图、记录结果和凭证、记录覆盖范围以及通过其内置记录代理捕获 HTTP 流量。探索图让 Claude 在长期参与中保持导向，因此您今天停止的会话明天将通过图概述继续。评估：HTB 森林（bli
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai-security, autonomous-pentesting, claude-code, cybersecurity, golang, mcp
+
+---
+
+### 🌟 [tuff](https://github.com/usetuff/tuff)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 221
+- **核心概述**: Linear、ClickUp、Asana 和 Basecamp 的开源、自托管替代方案。任务、文档和聊天集中在一处，您的团队及其 AI 代理可以并肩工作。
+- **大概是做什么的**: Linear、ClickUp、Asana 和 Basecamp Tuff 的开源、自托管替代方案将任务、文档和聊天放在一个地方，供您的团队及其 AI 代理使用。代理通过 MCP 连接并与其他人一起执行任务。在您自己的服务器上运行它，对人员或项目没有限制，或者在 usetuff.com 上以一个价格使用整个工作区。自托管指南 · 每个项目都有一个列表和一个看板，其中包含标签、截止日期、子任务和阻碍因素。我的任务显示每个项目中分配给您的任务。每个项目都有自己的频道，您可以直接向任何人发送消息。在帖子中回复，提及人员和代理，并在图板旁边打开聊天。每个项目的文档、图片、上传和链接。固定人们需要的页面，为自己保留草稿或与选定的人共享，然后返回到任何早期版本。将存储库链接到项目。命名任务的拉取请求会显示在其上并进行审查和检查，然后继续移动；存储库的问题和项目的任务双向保持同步。它在 Connect Claude Code、Codex、Cursor 或的 GitHub 应用程序上运行
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, asana-alternative, basecamp-alternative, clickup-alternative, docker, documents
+
+---
+
+### 🌟 [corvo-nfse](https://github.com/corvo-technology/corvo-nfse)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 127
+- **核心概述**: 用于开具巴西发票的开源 API（NFS-e、NF-e 和 NFC-e）。自托管或云，具有 REST、Webhooks 和用于 AI 代理的 MCP 服务器。
+- **大概是做什么的**: 巴西电子发票（NFS-e、NF-e 和 NFC-e）内置于您的产品中。英语 · Português（巴西） Corvo 是一个用于开具巴西电子发票的 REST API 和 MCP 服务器，专注于 MEI 和 Simples Nacional 公司。其核心是国家标准上的NFS-e（服务）； NF-e（商品，型号 55）和 NFC-e（零售，型号 65）使用相同的路线，并且在测试模式下可用。它注册发行公司、存储其 A1 证书、在发行前计算税费、在后台处理每张发票、保留 PDF 和 XML，并通过 Webhook 报告每个状态更改。仪表板和 AI 代理（Claude Code、Cursor、Codex 等）使用相同的 API。快速入门 · 使用 API · AI 代理 · 部署 · 开发 · 文档 · 贡献 - 部署到生产 - 存储库结构 - 社区和许可证 功能 它为您提供什么 发票 API 从您的 SaaS、ERP 或后端开具巴西电子服务发票。发行是异步的，并且可以使用 Idempotency-Key 安全地重试。税务计算 POST /v1/invoices/calculate 显示 ISS、预扣税和 IBS/
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: api, brazil, corvo, e-invoicing, emissor-nfse, invoice
+
+---
+
+### 🌟 [cyber-doctor](https://github.com/ZeroTang05/cyber-doctor)
+- **项目语言**: Python
+- **星标数量**: ⭐ 522
+- **核心概述**: 赛博医生项目——”赛博华佗“，基于多模态大模型的多功能智能体，一键搭建本地多模态大模型。接入医疗健康相关的知识图谱和知识库后可以进行疾病初诊，病历分析，专业知识问答等功能，成为你的私人医生。赛博华佗项目能帮助实现医疗资源的跨地域传播，让更多人借助大模型改善健康水���。"Cyber ​​Huatuo" - Easy to build a personal doctor agent based on LLM and Knowledge Graph/Knowledge Database.
+- **大概是做什么的**: 「赛博华佗」🩺 cyber-doctor 你的健康小管家 基于大模型与 Agent 工具路由的智能健康知识助手，把 RAG、医学知识图谱、联网搜索与多模态理解放进同一个对话入口。 本地 MP4 演示视频（4.3 MB） · B 站初版完整演示（BV1CU2aYpEn2） 如果赛博华佗的代码结构或踩坑记录对你有帮助，欢迎点一个 Star，让更多做 Agent / RAG / KG-RAG 的同学看到它。 赛博华佗是一个面向健康知识问答与医学资料解读的开源助手。用户在统一界面内输入文字、上传体检报告图片或切换语音模式，系统通过两级意图路由按需调度本地知识库、Neo4j 医学图谱、联网搜索或多模态理解工具并流式返回结果。 医疗资源不平衡一直以来是社会关注的重点问题。在相对欠发达地区，想要获得可靠的医疗科普与初步咨询往往费时费力。这个项目最初起步于我们小组的 东南大学暑期实训课程 ，当时就想借着多模态大模型的发展，做一个面向普通人的健康小助手，帮忙做一些基础的症状科普、体检报告解读和健康知识答疑。 狭义上，它是一个面向个人日常健康管理的对话工具；广义上，只要把里面的本地知识库和知识图谱替换成其他领域的数据，这套骨架也能直接迁移到别的垂直专业场景。 左侧支持历史会话管理与文本/语音双模式切换，右侧集成高频健康快捷提问、思考过程折叠展示与多格式附件上传 目前 v2 版本主线聚焦在 RAG 、 Knowledge Graph RAG 、 联网搜索（You.com + 自实现爬虫） 和 多模态理解（图片理解 + 语音输入输出） 四大能力（仓库内亦保留了 PPT/Word 文档生成等历史扩展模块）。 LangChain 多格式加载 + CoROM 中文向量 + FAISS Top-6 召回，逐条标明本地来源文件名 02 · 联网搜索（You.com + 自实现爬虫） 优先调用 You.com API，无密钥或限流自动回退百度 / Bing 爬虫，再经临时 FAISS 精排并附链接 上传血常规等体检报告，Pillow 识别格式转 Base64 交视觉模型分析异常指标与总体判断 pydub 转码 + 本地 Whisper 离线识别中文，Edge TTS 经医学符号与 Markdown 清洗后自然播报 Knowledge Graph RAG · 医学知识图谱对照 相比纯文本段落检索，图谱更擅长呈现疾病、症状、危险因素与健康管理措施之间的结构化关联。系统在 Neo4j 中维护医学实体网络，启动时将实体名载入 AC 自动机（ pyahocorasick ）实现毫秒级匹配，再用参数化 Cy
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent, ai, ai-agents, asr, chatbot, demo
+
+---
+
+### 🌟 [kaggle-skill](https://github.com/shepsci/kaggle-skill)
+- **项目语言**: Python
+- **星标数量**: ⭐ 116
+- **核心概述**: 适用于 AI 编码代理的完整 Kaggle 集成插件/技能 — 竞赛报告、数据集/模型下载、笔记本执行和徽章收集。通过 Skills.sh 与 Claude Code、Gemini CLI、Cursor、Codex、OpenClaw 和 35 多个代理配合使用。
+- **大概是做什么的**: 向您的编码代理询问有关 Kaggle 竞赛的信息，并获得简短的来源答案。让它跟踪你的立场，检查提交，并仅提交一个名为 kaggle 的独立的非官方技能和插件，用于 Claude Code、Codex 和其他加载 SKILL.md 包的代理。不隶属于 Kaggle 或 Google，也不受其认可或赞助。你：现在有哪些有奖金的 Kaggle 比赛正在进行？请列出一份简短的清单，其中包含每个人的截止日期、奖项和指标。真实的会话，记录于 2026 年 10 月 2 日，记录在克劳德代码 2.1.286 (claude-opus-5-5) 中：代理进��竞赛，然后回答。整个答案，演员。 - Python 3.11或更高版本，以及加载技能的代理。 - 无需阅读其他公共内容：竞赛的事实和页面、解决方案文章、讨论。 - 对于您自己的帐户（状态、下载、提交、笔记本、发布）：Kaggle 凭证以及您的代理使用的 python3 的软件包： python3 -m pip install "kaggle =2.2.5" "kagglehub =1.0.3" 6 。 1. 将其添加到您的代理中。 Claude Code /plugin market 添加 shepsci/kaggle-skill 然后 /plugin inst
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: agent-skill, ai-coding-agent, claude-code, claude-code-plugin, claude-code-skill, codex
+
+---
+
+### 🌟 [mcp](https://github.com/Dokploy/mcp)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 444
+- **核心概述**: Dokploy 的官方 MCP 包
+- **大概是做什么的**: Dokploy MCP 服务器将所有 Dokploy API 端点公开为可通过模型上下文协议 (MCP) 使用的工具。它允许兼容 MCP 的客户端（例如 AI 模型、其他应用程序）以编程方式与您的 Dokploy 服务器进行交互。该服务器拥有 49 个类别的 508 个工具，提供了 Dokploy API 的完整覆盖——从项目和应用程序管理到数据库、通知、SSO、Docker、备份等。 - Node.js = v18.0.0（或 Docker） - Cursor、VS Code、Claude Desktop 或其他 MCP 客户端 - 正在运行的 Dokploy 服务器实例 转至：设置 - 光标设置 - MCP - 添加新的全局 MCP 服务器 将其添加到您的 Cursor /.cursor/mcp.json 文件中。您还可以通过在项目文件夹中创建 .cursor/mcp.json 来安装在特定项目中。有关详细信息，请参阅游标 MCP 文档。替代方案：使用 Bun 替代方案：使用 Deno 将其添加到您的 Windsurf MCP 配置文件中。有关详细信息，请参阅 Windsurf MCP 文档。将其添加到您的 VS Code MCP 配置文件中。有关详细信息，请参阅 VS Code MCP 文档。在 Claude Code 中安装 使用 CLI 将 MCP 服务器添加到 Claude Code：然后设置环境
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agents, ai, dokploy, dokploy-mcp, mcp
+
+---
+
 ## 🕔 2026-11-29 16:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 224 个候选项目中筛选出 6 个未推荐过的新项目。
