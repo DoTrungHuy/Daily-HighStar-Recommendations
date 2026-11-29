@@ -1,3 +1,67 @@
+## 🕔 2026-11-28 20:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 282 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [pixel-agents](https://github.com/pixel-agents-hq/pixel-agents)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 10,449
+- **核心概述**: 管理人工智能员工的有趣方式
+- **大概是做什么的**: 🌐 网站 • 🛒 VS Code • 🛒 Open VSX • 📦 npm • 👾 Discord • 🤝 贡献 • 📋 变更日志 Pixel Agents 将在终端中运行的 AI 编码代理转变为在小型办公室中工作的动画像素艺术角色。他们走到办公桌前，坐下来，在编辑文件时打字，在搜索时阅读，并在等待输入时以视觉方式标记您。办公室也是您运行它们的地方：将代理启动到项目中，选择其角色，并查看它还剩下多少上下文。它以两种形式来自同一代码库： - 独立 CLI — npx Pixel-agents 启动本地服务器并作为浏览器应用程序在同一办公室提供服务，对于 tmux、远程和非 VS Code 工作流程非常有用。 - VS Code 扩展 — VS Code Marketplace 和 Open VSX。代理启动到 VS Code 终端；字符在面板区域中呈现。今天支持 Claude Code； Codex、Gemini、Cursor 等都已在路线图上。想要添加对您最喜欢的 CLI 的支持吗？加入我们的 Discord 并让我们知道！ - 一名代理，一个角色 — ���个代理终端都有自己的动画角色 - 现场活动
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, claude-code, cli, developer-tools, pixel-art, vscode-extension
+
+---
+
+### 🌟 [PokeClaw](https://github.com/agents-io/PokeClaw)
+- **项目语言**: Kotlin
+- **星标数量**: ⭐ 1,180
+- **核心概述**: PokeClaw (PocketClaw) — 第一个控制 Android 手机的设备人工智能。 Gemma 4，没有云，没有 API 密钥。 Poke 是 Pocket 的缩写。
+- **大概是做什么的**: 🌐 登陆页面 — 提供英语 · हिन्दी · 日本语 · 德语 · 繁中 PokeClaw (PocketClaw) — 设备上 AI 电话代理 PokeClaw 也称为 PocketClaw ，是一款用于 AI 电话自动化的开源 Android 应用。它可以在设备上运行 Gemma 4 以进行本地、私人电话控制，并且当您需要对更困难的任务进行更强有力的推理时，它还支持可选的云模型。目前的公开版本是本地优先的原型，用于将 Android 手机转变为人工智能操作的设备。在本地模式下，模型执行保留在您的设备内部。本地模式不需要帐���或 API 密钥。人工智能可以通过本地优先执行和可选的云帮助来控制您的手机。当前的公共版本是开源的，并且已经可以处理 Android 上的真实聊天、任务和自动化流程。监控 WhatsApp 联系人并自动回复：上下文感知 WhatsApp 自动回复：https://github.com/user-attachments/assets/5a43d4d5-458a-4eea-a0a5-58d113255741 https://github.com/user-attachments/assets/5c2966c5-04e6-4b22-8d66-11915ae62096 ☝️ 自动回复演示：PokeClaw 监听妈妈发来的消息，读取她说的话并回复
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: accessibility, ai-agent, android-automation, gemma4, litert, local-llm
+
+---
+
+### 🌟 [usb-rea](https://github.com/emirmrkaljevic/usb-rea)
+- **项目语言**: Python
+- **星标数量**: ⭐ 403
+- **核心概述**: 对任何 USB 小工具进行逆向工程：捕获供应商应用程序流量，通过证据推断协议，生成开放的 Python/libusb 驱动程序。 CLI + MCP 服务器。
+- **大概是做什么的**: 如果您觉得这有用，您可以通过获取 SkinToScan 包（我的另一个项目）来支持我。这是一次性购买，直接资助我的开源工作。 usb-rea 读取 USB 捕获（pcap 或 pcapng，来自 usbmon 或 USBPcap）并执行 Wireshark 之后的步骤：它从标记的操作推断命令和协议结构，然后写入 Markdown 报告和独立的 pyusb 驱动程序。我为仅提供 Windows 供应商应用程序的小工具构建了它，例如 LCD 外壳、RGB 控制器、鼠标或“智能”灯。无需任何硬件即可尝试。从 NZXT Kraken X (1e71:170e) fan 命令的捕获中，它逐个恢复 02 4d 00 字节，正如 Liquidctl 的 kraken2.py 发送的那样，并且生成的驱动程序针对它从未见过的占空比值发出相同的数据包。这同样适用于 SteelSeries Rival 100 DPI、来自 matchcfg 的轮询和 RGB 表。这些检查在 CI 中运行；详情正在验证中。由 Hackaday、How-To Geek 和 CNX Software 撰写。更多信息敬请期待。在 Arch Linux 上，使用 pipx install usb-rea 代替；常见问题解答中有用于捕获的包。它编写了风扇控制的综合捕获
+- **有什么用**: 适合学习 MCP / 工具调用 / 上下文扩展相关生态，也可以作为 AI 工具接入的参考项目。
+- **技术标签**: cli, drivers, libusb, linux, mcp, mcp-server
+
+---
+
+### 🌟 [rvoip](https://github.com/eisenzopf/rvoip)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 566
+- **核心概述**: 开源 Rust SIP/VoIP 堆栈：一个 API 背后的 SIP、WebRTC、SRTP 和 AI 语音代理。以 RFC 7502 为基准。
+- **大概是做什么的**: 用于构建通信应用程序的 Rust 库。 SIP、RTP、WebRTC、QUIC/WebTransport/WebSocket 对话、QUIC 上的媒体和语音 AI 代理共享一种呼叫模型，整个堆栈都在盒子里：无需安装和连接外部 SIP 服务器、媒体服务器或 RTP 引擎。五分钟开始 · 对于承运人 · 哪个箱子？ · 选择一条路径 · 它如何组合在一起 · 发布什么 · 互操作证据 · 更改 · 从 0.3 升级 rvoip 是一个库，而不是部署在应用程序旁边的服务器。信令、媒体、编解码器、NAT 遍历、安全性和对话模型都是此工作区中的 Rust 箱，因此呼叫从您的代码传输到线路���无需单独安装 SIP 代理、媒体服务器或 RTP 引擎。下面的示例在笔记本电脑上运行，除了 Rust 之外没有安装任何东西；同样的箱子还带有针对 Asterisk、FreeSWITCH、Jambonz、Kamailio 和 OpenSIPS 的发布门控互操作性证据。运营商评估标准覆盖范围、性能和可靠性应从针对运营商开始。历史表现：已发布0.5.0 1个AWS c8i.4xlarge
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, real-time-communication, rfc7502, rtp, rust, sbc
+
+---
+
+### 🌟 [pptx-nova](https://github.com/hustcer/pptx-nova)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 223
+- **核心概述**: PowerPoint，为代理商重建。不是另一个幻灯片生成器。使用 DeckKit 设计系统、模板感知工作流程和视觉 QA 创建、编辑、翻译和翻新真正可编辑的套牌。由 xdoc 提供支持。
+- **大概是做什么的**: pptx-nova 是一种用于创建、编辑、翻新、翻译和检查 PowerPoint 幻灯片、演示文稿和幻灯片的代理技能。将其用作人工智能幻灯片生成器或演示文稿编辑器。它旨在提供真实的、可编辑的 .pptx 文件，而不是粘贴到幻灯片中的幻灯片屏幕截图。当您希望 AI 代理将摘要、大纲、Markdown/文本文档、粘贴的表格、CSV/JSON 数据、参考资料或现有演示文稿转换为可编辑的 PowerPoint 文件时，请使用它。主要目标是 PowerPoint； Keynote 和其他兼容的办���套件通常可以打开结果，但要并排比较源和结果，并使用同步幻灯片： - 翻新展示 - 查看原始数学演示及其重新设计的版本。 - 翻译展示——将中文原文与英语、法语和德语翻译进行比较。在浏览器中播放本机 PPTX 的 20 秒录音。单击预览即可查看完整的交互式展示。直接在浏览器中探索使用 pptx-nova 创建的演示文稿： - Quiet Canvas · PPTX 源 - Electric Stage ·
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent, pptx, skills
+
+---
+
+### 🌟 [iphone-control](https://github.com/Derrors/iphone-control)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 130
+- **核心概述**: 从 Linux 控制真正的 USB 连接 iPhone（无 Mac，无付费开发者帐户）并将其作为 MCP 工具公开给 AI 代理
+- **大概是做什么的**: 让 AI 代理操作插入 Linux 机器或 Mac 的真实 iPhone 或 iPad，可靠且快速 — 一个 Rust 二进制文件，无需 Xcode，无需付费开发者帐户，无需越狱，并且从 iOS 27 开始也无需 Apple ID。要求克劳德·代码“打开时钟，切换到秒表并启动它”。左：Claude Code 的工具调用（仅第一部分）。右：之后的电话。人工智能代理可以驱动浏览器和桌面，但真正的 iPhone 更难：苹果的自动化工具需要 Mac 和 Xcode，而开源替代品作为单独的部分，每个部分都需要自己的设置、签名和照顾。 iphone-control 在 Linux 或 macOS 上的一个 Rust 二进制文件中完成这一切，构建于 idevice、Impactor 和 WebDriverAgent 之上。它继承了 iphone-control-toolkit 并保持其 MCP 工具兼容。它分为三层，设备控制是核心： 层 作用 需要控制页面吗？设备控制（核心） 一个长期运行的守护进程拥有电话并为 MCP 工具提供服务；从拔掉电源并重新启动中恢复；暂停、接管和确认 AI 任务 无法访问此计算机上的 AI 客户端通过 stdio 连接；哦
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai-agent, automation, claude, claude-code, docker, ios
+
+---
+
 ## 🕔 2026-11-28 15:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 196 个候选项目中筛选出 6 个未推荐过的新项目。
