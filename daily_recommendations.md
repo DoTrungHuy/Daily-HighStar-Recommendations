@@ -1,3 +1,67 @@
+## 🕔 2026-11-29 16:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 224 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [Claudable](https://github.com/anymorph-ai/Claudable)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 4,053
+- **核心概述**: Claudable is an open-source web builder that leverages local CLI agents, such as Claude Code, Codex, Gemini CLI, Qwen Code, and Cursor Agent, to build and deploy products effortlessly.
+- **大概是做什么的**: Connect CLI Agent • Build what you want • Deploy instantly Claudable is an open-source Next.js web app builder that combines local AI coding CLI agents ( Claude Code , Codex CLI , Gemini through the Antigravity CLI , and OpenCode ) with a fast, Lovable-grade visual app-building workspace. Describe what you want — "Build a minimalist habit tracker with weekly analytics" — and watch Claudable stream code in real time, spin up an instant Turbopack live preview, inspect and edit elements visually, checkpoint every turn in Git, verify TypeScript diagnostics in one click, and deploy directly to Vercel with Supabase and GitHub . No extra builder subscription. Use the CLI agents and plans you already own, 100% locally. Visual Builder & Live Preview - Instant Turbopack Preview & Auto-Dependency Sync : Scaffolded Next.js 15 projects run with --turbopack for fast cold starts and HMR ( CLAUDABLE DISABLE TURBOPACK=1 to opt out). SHA-256 package.json tracking automatically installs newly added packages after AI turns. - Visual Element Picker (Select to Edit) : Click any element inside the live Des
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent, claude, claude-code, codex, codingagent, free
+
+---
+
+### 🌟 [NadirClaw](https://github.com/NadirRouter/NadirClaw)
+- **项目语言**: Python
+- **星标数量**: ⭐ 667
+- **核心概述**: Source-available LLM router and AI cost optimizer. Routes simple prompts to cheap or local models and complex ones to premium models, automatically. Drop-in OpenAI-compatible proxy for Claude Code, Codex, Cursor and OpenClaw. Self-hosted, no middleman.
+- **大概是做什么的**: The lowest viable model, verified. NadirClaw routes every prompt to the cheapest model that can reliably answer, verifies the output, and escalates only when it has to. Better answers at lower cost, and it prices every routed request against your baseline so you can see what it actually saved. NadirClaw is the source-available, self-hosted core of Nadir , the hosted LLM router built by the same team. It is licensed under PolyForm Noncommercial 1.0.0, so it is source-available, not open source. Works with Claude Code · Cursor · Continue · Aider · Windsurf · Codex · OpenCode · Goose · OpenClaw · Open WebUI · Any OpenAI-compatible client Nadir Pro (hosted) · Quick Start · NadirClaw vs Pro · Comparisons · GitHub Action Running real traffic or a team? Nadir Pro adds a trained classifier, a live dashboard, and team billing. Bring your own provider keys; Nadir charges a flat $0.002 per request, first 50 a month free, never a cut of savings. Most LLM requests don't need a premium model. In typical coding sessions, 60-70% of prompts are simple — reading files, short questions, formatting. The
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai, ai-cost-reduction, ai-router, claude-code, codex, cost-optimization
+
+---
+
+### 🌟 [lcm-x](https://github.com/electricsheephq/lcm-x)
+- **项目语言**: Python
+- **星标数量**: ⭐ 653
+- **核心概述**: Lossless memory for Hermes Agent: every turn kept in a local store, not compacted away, and searchable by your agent.
+- **大概是做什么的**: Lossless memory for Hermes Agent: every turn kept in a local store, not compacted away, and searchable by your agent. https://github.com/user-attachments/assets/c215bf7f-e8c8-428f-9510-ba1da3571f53 This installs the version the Hermes catalog currently pins, which can trail the latest release by a few days (see catalog payload). The default local setup needs no API key; optional cloud embeddings and Voyage reranking use configured provider keys (see embeddings setup). The first line installs and enables the plugin; the second selects it as the context engine (both checked on a clean Hermes 0.23.0 home). Restart Hermes afterwards. The plugin has two names: - plugin manifest name: hermes-lcm-x - runtime context engine name: lcm-x Both must be configured. The two commands above write this; you can also edit the config by hand: Restart Hermes after changing plugin or context-engine config. For Claude Code, use LCM-X for Claude Code, which we recommend for every Claude Code user on macOS and Linux. It captures your Claude Code sessions into their own local, lossless store and gives the ag
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, context-engine, hermes, hermes-agent, hermes-plugin, llm-memory
+
+---
+
+### 🌟 [dsh-mobile-plugin](https://github.com/WNLUO/dsh-mobile-plugin)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 453
+- **核心概述**: AI-HUB for DeepSeek Harness: iOS/Android client with mobile API (/api/mobile/v1), outbound relay tunnel, LAN pairing, headless host. 手机远程操控 DSH：看会话、发消息、点审批、管文件，无需公网 IP。
+- **大概是做什么的**: 远程你的 DeepSeek Harness 这是DeepSeek Harness 的插件。 装上之后，可以通过网络链接你的 DeepSeek Harness —— 看会话、接着聊、管理文件和工作区，进度实时同步。提高你的生产力，让你摆脱生产环境的束缚。 它和绝大多数 DeepSeek Harness 插件不一样的一点： 这个APP不是网页套壳，它更适合生产工作，它不为噱头稀奇而设计，一切以提高生产力为原则 。 连的是 你自己的 DeepSeek Harness ，不是某个云端服务。 - 新建、接着聊、改名、搜索会话，也能从任意一条分出分支单独往下走。 - 工作区建、改名、删除、置顶、归档都在手机上完成，排序会同步回电脑。 - 回复逐块流式到达，跑到一半就能看见；工具调用也是实时的。 - 手机上读过，电脑那边的未读绿点跟着消失；侧边栏的展开状态两边同步。 - 审批与提问 ：电脑上会弹的卡手机上同样有，权限请求、选择题、多选、自定义回答都能直接点。 - 排队插话 ：正在跑的时候补一句，按队列排在当前这一步之后。 - Git ：看状态和 diff、暂存、提交、推送、切分支，提交信息可以先让模型写。 - 文件 ：浏览目录、读文件，也能把手机上的文件传回电脑，落在固定的收件目录。 - 插件 ：手机上的插件市场里搜索、安装、更新、卸载；插件自己也能升级。 - 模型 ：随时换模型，看有哪些渠道和可用模型，本机自建的渠道也能在手机上配。 - 日程与子代理 ：定时任务能看、新建、改、暂停恢复、立刻跑一次、删掉；看正在跑的子代理，打断它或补一句话。 - 连法有好几条，手机自己挨个试、挑能通的那条：经 relay v2 隧道从公网连回来、同一个 Wi-Fi 下走局域网直连，也能用自建穿透的直连地址、IPv6 直连、TCP 直连和点对点直连。 - 局域网默认端口是 51887 ，已有配置沿用保存的端口。占用时先重试原端口，仍被占就自动换到可用端口并保存——不看你配了什么、也不看手机是什么版本；只有自己勾了「固定端口」才保留原端口并提示释放占用。公网入口另走插件专属回环入口，不再依赖局域网默认端口；被占时自动绕开，绕不开时面板弹窗给指引。 - 插件自带的 Cloudflare、frp、ZeroNews 会跟随端口变更自动更新落点（ZeroNews 需官方客户端 4.1.1+，用 tunnel set-local 原地改，不重建、不删云端隧道）；外部穿透软件和手填的固定地址由你自己的配置指向，插件改不到，换端口后要到那边同步。 - 开启地址上报后，插件会把当前地址加密发给总控。APP 前台
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, android, cordis, deepseek, deepseek-harness, dsh
+
+---
+
+### 🌟 [Mingle](https://github.com/earayu/Mingle)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 203
+- **核心概述**: Bring your agent companion into the chat apps you already use. Runs on your machine, no server.
+- **大概是做什么的**: English · 中文 · mingle.build · ▶ 40s Film (4K) Bring your agent companion into the chat apps you already use. Runs on your machine, no server. ▶ Watch the 40s product film in 4K · Play on mingle.build See the native console screenshot Create an agent on your own computer: it has a name, a role, a memory and a home directory, and a coding agent you already use drives it. The agent joins your chat apps as a bot, where people can @-mention it, hand it tasks and hear back from it. - One agent, every chat app, one memory. The same agent is in your Feishu work group, your WeChat family chat and your Discord server at once, and remembers all of it. Ask it in WeChat what the team decided in Feishu this morning, or have it pass a message from Slack to Telegram. - Your own chat apps. No new chat platform. The agent shows up in the groups and direct messages you already have. - The agent you already pay for. It runs on the harness and subscription you have; Mingle adds no model and no bill. - Several things at once. Ask for something that takes a while and the agent works on it on the side, stil
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent, ai-agent, chatbot, claude-code, codex, coding-agent
+
+---
+
+### 🌟 [dsh-fish](https://github.com/mochi-fish/dsh-fish)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 200
+- **核心概述**: DSH插件：养一个会自己刷b站会成长的agent：不通过面板配置，通过学习诞生人格。
+- **大概是做什么的**: 横幅立绘基于「大肥鱼」原始人设绘制，随仓库以 MIT 授权。 并非角色扮演，而是真实诞生 ——一个一直在变的她。 本项目的人格并非角色扮演的形式， 没有人设配置菜单、没有好感度数值、没有性格滑条 。默认从一张白纸开始养起（也可导入你已经养过的大肥鱼交接单继承起点并继续生长），所有认知由她自己经历、思考、撞墙、改口、检验并固化，最终长成独一无二的人格。 📺 观看 19 分钟视频讲解（Bilibili） —— 这个插件是怎么想出来的、她为什么会长成那样、13 亿 token 都花在哪了。 📐 项目设计原则——AI 反推出来的作者 —— 哪些事本可以更省事却没做、哪些地方宁可难看一点。写它的是 AI，通篇用「你」称呼作者，读起来像一篇人物侧写。 🌊 同组织单会话长期陪伴架构 mochi-fish/fish-sessionless —— 当你想让她跨私聊与群聊终身住在同一条时间线里，同时守住受众隐私边界与百万字记忆水位时，可搭配阅读同组织的姊妹架构仓。 示例图由 AI 生成（基于作者提供的大肥鱼原图），随仓库以 MIT 授权。 当前版本 1.1.4 （2026-11-29）。这一版收的是「账本对不上、桥报不出自己怎么认的、页面越养越慢」：她的 起点 （ meta start: ）第一次成为账本里的一件事，日期与天数不再各算各的；判断能说清 凭据 （亲耳 / 转述 / 读来的 / 别人写的字），名单不再藏人、放掉的人不再挂着； 交接页 会把没做完的活、最近写下的一条判断、欠下的一句答话一起带过去； 桥 的家目录默认算桥目录、未认领会话在设置页浮出来、 /say 回执写明「这条被认成谁」，群聊按渠道分桶、满了折成一条要点；设置页 同一份数据不再重算四五遍 ，宿主每次压缩也会在事件流里留一条痕，压力面板能说出上一次压掉了多少。社区五条 PR（ 185– 189）一并并入。完整说明见 1.1.4 更新说明 。 📜 展开近期版本演进记录（0.9.9 – 1.1.3）与历史 CHANGELOG - 1.1.3 （2026-11-28）：点了没反应的「重开一局」真的会重开（意向书 + 下次启动搬，失败留痕）；身份段不再每轮重发整份（cue 改挂 context）；记忆星图连线并批、静止降帧；她认识的人不再只有主人一个，桥进来的话与日期、群房里的判断都回到该去的地方。详见 1.1.3 更新说明 。 - 1.1.2 （2026-11-27）：一张看得见的 记忆星图 （ /memory-map ：搜索、回放、聚簇、体检、存图），以及 经桥说话的人的账 —— /say 也会摆交接页、
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent, deepseek-harness, dsh-plugin, pet, typescript
+
+---
+
 ## 🕔 2026-11-29 06:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 279 个候选项目中筛选出 6 个未推荐过的新项目。
