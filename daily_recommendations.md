@@ -1,3 +1,67 @@
+## 🕔 2026-11-29 06:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 279 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [MiroThinker](https://github.com/MiroMindAI/MiroThinker)
+- **项目语言**: Python
+- **星标数量**: ⭐ 8,462
+- **核心概述**: MiroThinker is a general-purpose agentic model optimized for complex, long-horizon tasks. Our latest model, MiroThinker-2.0 preview, achieves 66.3 on Terminal-Bench 2.1 and 72.8 on BrowseComp.
+- **大概是做什么的**: MiroThinker : Our latest model, MiroThinker-2.0 preview, is a compact general-purpose agentic model for three families of long-horizon tasks: coding, knowledge work, and deep research. See Quick Start. 📋 Table of Contents - 📈 Performance on Benchmarks - 📊 Benchmark Evaluation - 🔬 Trace Collection - ❓ FAQ & Troubleshooting - 🙏 Acknowledgments - [2026-11-29] 🎉🎉🎉 Introducing MiroThinker-2.0 preview, a compact general-purpose agentic model with a mixture-of-experts (MoE) architecture of 35B total parameters and 3B activated per token, post-trained from Qwen3.6-35B-A3B for coding, knowledge work, and deep research. Over its base model, it improves from 45.5 to 67.2 on Terminal-Bench 2.1, from 23.6 to 51.1 on JobBench, and from 46.3 to 72.8 on BrowseComp. See the Technical Report for details. - [2026-03-11] 🎉🎉🎉 Introducing MiroThinker-1.7, including MiroThinker-1.7-mini and MiroThinker-1.7. MiroThinker-1.7-mini achieves 72.3 on BrowseComp-ZH, setting a new SOTA among open-source models while using only 30B parameters. Our proprietary agent MiroThinker-H1 achieves leading perform
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: agent, agent-framework, browsecomp, deep-research, futurex, gaia
+
+---
+
+### 🌟 [anarlog](https://github.com/fastrepl/anarlog)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 10,028
+- **核心概述**: Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+- **大概是做什么的**: Note: The team is now building char . The anarlog community application remains open-source, MIT-licensed, and maintained as the local-first meeting notetaker in this repo. Source-visible enterprise components are commercially licensed. The privacy-first AI meeting notepad. Open source, local-first, and yours to fork. Granola, rearranged. anarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps app data in a local SQLite database. It is built for people who want AI meeting notes without handing their conversations to someone else's cloud, and for anyone who needs to get a notetaker past a security review with a straight face. - No bot joins your call. anarlog captures audio directly on your device. Nothing appears in the participant list, and nothing records from inside the meeting. - Local when you choose it. On supported Macs, available built-in transcription models run on-device. Local Intelligence providers keep summaries and chat on your com
+- **有什么用**: 适合学习 MCP / 工具调用 / 上下文扩展相关生态，也可以作为 AI 工具接入的参考项目。
+- **技术标签**: ai-notetaker, byok, gpui, local-first, mcp, meeting-notes
+
+---
+
+### 🌟 [amazon-sorftime-research-MCP-skill](https://github.com/liangdabiao/amazon-sorftime-research-MCP-skill)
+- **项目语言**: Python
+- **星标数量**: ⭐ 1,305
+- **核心概述**: 亚马逊选品 之 Listing全维度穿透分析报告 加上 全品类分析 ，关键词分析，差评分析 ，市场调研 等等。codex/claude code agent skill, amazon sorftime MCP/西柚mcp/sif mcp/卖家精灵sellersprite 智能体skill. 亚马逊跨境电商skill工具集。
+- **大概是做什么的**: Amazon Sorftime MCP Skills - 亚马逊竞品分析与品类选品工具 基于 Sorftime，Sif，卖家精灵，西柚等MCP 服务和 Agent Skills 的亚马逊分析工具集。 感谢大家支持项目，其实我开发了100个skill给大家了： https://agents.liangdabiao.com/ 报：[求]找工作/合作 - 在空窗期-有缘的朋友欢迎联系 497070928@qq.com 如果没有key， 也可以试试我这个： https://github.com/liangdabiao/Amazon-Skills-Liang 本项目配置了 Sorftime、Sif、西柚洞察、卖家精灵等跨境电商数据服务的 MCP (Model Context Protocol) 服务器，并开发了十个核心技能： ------ ---------- ------ ------ amazon-analyse 单个Listing /amazon-analyse {ASIN} {SITE} 竞品Listing全维度穿透分析 category-selection 整个品类 /category-select "{品类}" {SITE} 品类自动化选品分析 keyword-research 关键词词库 /keyword-research {ASIN} {SITE} 关键词深度调研与8维智能分类 review-analysis 用户评论 /review-analysis {ASIN} {SITE} 评论深度分析与痛点挖掘 product-research 选品深度调研 /product-research "{产品关键词}" {SITE} LLM驱动的选品深度调研与决策 sif-amazon-research 综合电商研究 /sif-amazon-research 基于Sif MCP的亚马逊市场验证、竞品分析、流量诊断、关键词策略、广告审查、发布评估与增长优化 xiyou-insight 竞品流量与广告 /xiyou-insight 基于西柚MCP的7大场景分析：广告监控、流量缺口、竞品拆解、新品推广、广告预算、关键词库 sellersprite-amazon-research 全链路数据调研 /product-research , /market-analysis , /competitor-analysis , /keyword-research , /listing-optimizer , /traffic-analysis , /opportunity-finder
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent
+
+---
+
+### 🌟 [interview-prep-skills](https://github.com/Hazenix/interview-prep-skills)
+- **项目语言**: 多语言
+- **星标数量**: ⭐ 256
+- **核心概述**: Agent Skills for mock interviews, adaptive follow-ups, and resume-based interview questions.AI 技术面试陪练与简历出题，覆盖前端、Java/Go/C++ 后端和 AI 应���开发。
+- **大概是做什么的**: Interview Prep Skills · 技术面试准备 English · 让 AI 安装 · 查看使用示例 从写简历到练面试。 有项目材料时，可以先提炼中文简历条目。选好要写进简历的条目后，可以生成 Markdown 题单，提前准备面试官可能问的主问题和追问。 想练临场回答时，可以选前端、Java/Go/C++ 后端或 AI 应用开发模拟面试。AI 会根据你的回答逐轮追问，结束后给出反馈。每个 skill 都可以单独使用。 你想准备什么 Skill 你会得到什么 从项目或实习材料里提炼简历亮点 简历条目打磨 中文候选条目、推荐条目，以及量化指标的依据和验证方法 提前准备简历里可能被问到的内容 简历批量出题 按简历条目组织的题单，可附简短参考回答 浏览器前端、React 或 Vue 面试 前端模拟面试 项目与技术追问、可选编码题、面试反馈 Java、Go、C++ 后端面试 后端模拟面试 项目与技术追问、面试反馈 Agent、RAG、MCP 等 AI 应用开发面试 AI 应用开发模拟面试 项目与技术追问、可选实操题、面试反馈 把下面这段话发给支持 Agent Skills、能读取 GitHub 仓库并写入 skill 目录的 AI 工具。 只想安装其中一个时，保留对应的目录即可。如果安装后找不到 skill，请让 AI 检查安装位置和 SKILL.md ，再按当前工具的规则重新加载或开启新会话。 装好后，选下面任意一个 skill 的示例发给 AI。可以先用示例里的虚构经历试跑，再换成自己的简历条目。 提供实习、个人项目或开源项目的代码和文档，AI 会提炼候选条目，并从中推荐适合放进简历的几条。默认从项目材料提炼亮点，也可以选择个人贡献模式，按自己的 commit 和 PR 筛选。 条目用具体的业务或工程指标说明收益。缺少实测数据时，可在草案中保留标明待验证的估算，并附验证方法。完整候选文档默认保存在当前工作目录的 ./resume/ 。 resume-interview-question-generator AI 从面试官视角为你选定的简历条目出题。贴项目、实习经历或专业技能都可以，不限技术栈。 例如，你的简历写了「负责订单异步处理链路，用消息队列削峰并优化重试」，题单里可能有： - 主问题 ：你改了重试机制的哪一部分？原来的机制遇到了什么问题？ - 追问 ：哪些错误适合重试？如果重试导致同一订单被消费两次，你怎么避免重复处理？ - 出题时只看面试官可见的简历条目。项目/实习题不受 JD 影响；专业技能题以简历为主，可少量加入 JD 强调但简历未写的技术问
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent, agent-skills, ai, backend, backend-development, backend-java
+
+---
+
+### 🌟 [vertov-screen-recorder](https://github.com/ankurmans/vertov-screen-recorder)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 178
+- **核心概述**: Open-source screen recorder and video messaging for Show-First Work.
+- **大概是做什么的**: Open-source screen recorder and video messaging for Show-First Work. Screenshots · Everything it does · API, MCP and agents · Open source and hosted · Loom and Cap alternatives · Self-hosting · Hosted service Vertov is a self-hostable screen recorder that runs on your own Cloudflare account. Record a browser tab, window, screen or camera, get a share link when you stop, edit the video by editing its transcript, and read the same recording as text through an API. Show-First Work · API and webhooks · Chrome extension This is the free, self-hostable edition. The managed service at vertov.app is built on the same core and adds hosted-only features, listed in Open source and hosted. All screenshots show this edition running locally with made-up test data. Edit the video by editing its transcript Record a tab, window, screen or camera Mark up the video with text, boxes, arrows and links Find it again by title or by what was said Ask someone to show you, no account needed What is Show-First Work? It is our name for a simple habit: when the work is visual, show it instead of writing paragrap
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, cloudflare-workers, loom-alternative, mcp, screen-recorder, self-hosted
+
+---
+
+### 🌟 [funnest-charts](https://github.com/funnest-xyz/funnest-charts)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 105
+- **核心概述**: Open-source financial charts for investment apps: a TradingView-style trading chart, SVG chart components, CLI and MCP.
+- **大概是做什么的**: Open-source financial charts for investment apps.\ A pro-grade trading chart and lightweight dashboard charts, with your data and your design. Website · Docs · English 한국어 - Runs in your page, not an iframe.\ Background, fonts and up/down colors follow your design tokens. - Positions, open orders and fills on the chart, with drag-to-modify orders. - Mouse and touch: pinch zoom, long-press crosshair, inertial scrolling. - Speaks your user's language: English, or Korean for a Korean browser, with matching up/down colors.\ Korean market defaults when it's Korean: KST, KRX sessions and tick sizes, red-up / blue-down. - No exchange code inside.\ Connect any exchange or broker through one Datafeed interface. One package is enough for React.\ It brings in the engine, the trading UI and the chart math automatically. For return cards, watchlists and portfolios that don't need a full trading screen.\ They are SVG and safe for server rendering. LineChart · AreaChart · BarChart Price history, composition ( stacked ), P&L and volume, horizontal rankings ( layout="horizontal" ) CandlestickChart A
+- **有什么用**: 适合学习 MCP / 工具调用 / 上下文扩展相关生态，也可以作为 AI 工具接入的参考项目。
+- **技术标签**: candlestick, chart, financial-charts, mcp, trading, tradingview
+
+---
+
 ## 🕔 2026-11-28 20:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 282 个候选项目中筛选出 6 个未推荐过的新项目。
