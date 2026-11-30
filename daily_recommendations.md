@@ -1,3 +1,67 @@
+## 🕔 2026-11-30 07:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 267 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [Captae](https://github.com/sol1560/Captae)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 1,349
+- **核心概述**: Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants
+- **大概是做什么的**: macOS、Windows、Linux 上的本地媒体下载和管理工具。粘贴一个链接，或者在浏览器里点视频旁边的「下载」，Captae 挑好清晰度、下载、存成好用的文件，放进能搜字幕的素材库； Claude、Cursor 这些 AI 助手也能通过 MCP 让它下载、找素材、转文字。所有文件、素材和登录状态都只在你自己的电脑上。开源，AGPL-3.0 许可。 - 下载 ：YouTube、B 站、X、抖音 / TikTok、Instagram 等网站的视频和音频（网页交给 yt-dlp），M3U8（HLS）流和媒体直链。 下载前能看每一档清晰度多大；播放列表、多视频帖子、B 站分 P 可以挑着下；可以只下视频里的一段（输入框的「+」›「只下一段…」）；正在直播的可以「从现在开始录」，录够了「停止并保存」。 - 要登录的也能下 ：在 Captae 自带的登录窗口里登录一次，或者用浏览器插件带上浏览器里的登录状态（见下面「登录」）。 - 说清楚为什么下不了 ：要登录、要验证、地区限制、被网络拦截、视频已删除、受 DRM 保护……每种都有对应的说法和下一步按钮，不是一句笼统的「失败」。 - 素材库 ：下好的文件自动入库，按标题、标签和字幕里的话搜；转换格式（MP4、WebM、MOV、ProRes、MP3、FLAC……）、精确剪辑、拼接、换音轨、生成和烧录字幕、在访达中显示。 可以用你自己的 AI 模型（DeepSeek、OpenAI、本地的 Ollama……，自己填密钥）按内容分好类、加标签，分好的类能改名、合并，新下载的自动放进去；发过去的只有标题、简介和来源，看不出内容时附上封面和字幕的开头一段（最多 300 字）。 - 语音转文字 ：没有字幕的视频在本机识别成字幕和文字稿（faster-whisper，声音不上传）。 - 发给 AI ：把一个视频整理成文字稿 + 关键画面，放进剪贴板，贴进 AI 对话就能让它理解视频内容。 - 复制了链接也能下 ：复制了视频链接、1 分钟内打开 Captae，它在下载页问一句要不要下（复制的那一刻什么都不弹）；Captae 里也能直接粘贴。 - 浏览器插件 ：网页里的视频旁边出现下载按钮和清晰度菜单，右下角显示进度；工具栏面板列出这一页能下的视频、声音和图片，最近找到的也会出现在 Captae 的侧栏里。 YouTube、X、小红书、B 站、TikTok、抖音、Instagram、Facebook 上，「下载」按钮直接放进网站自己的那一排按钮里（点赞、分享旁边），信息流里每条帖子下的就是这条帖子的视频； 小红书图文和 X 的图片帖能直接
+- **有什么用**: 适合学习 MCP / 工具调用 / 上下文扩展相关生态，也可以作为 AI 工具接入的参考项目。
+- **技术标签**: browser-extension, downloader, mcp, media-library, rust, tauri
+
+---
+
+### 🌟 [KuroCat](https://github.com/chanke17/KuroCat)
+- **项目语言**: C++
+- **星标数量**: ⭐ 886
+- **核心概述**: KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）
+- **大概是做什么的**: Ultra-Lightweight Native Desktop Cat Pet · Full-State Keyboard & Mouse Overlay (macOS / Windows / Linux / UOS) English 简体中文 Русский · 🌐 Official Site (Live Demo) · 🎨 Skin Workshop &amp; Plaza · 🎥 OBS Overlay Guide · ⬇️ Download Latest · ⚡ Mirror (faster in mainland China) Native macOS (Swift + CoreGraphics + IOHIDManager) · Windows (C++17 + GDI+ + Raw Input) · Linux / UOS (C++17 + GTK3/Cairo + XInput2/evdev) Feature 🐱 KuroCat Electron / Web-based Pets Binary Size 802 KB (single dependency-free Windows .exe ) 80 MB – 150 MB+ (bundled Chromium) Resource Usage Native Swift / C++17, adaptive 30/20/10 fps idle throttling Heavy background renderer process In-Game Input True NKRO hardware capture , works in DirectX / Vulkan games Often blocked by IME, game focus, or UAC 2.5D Animation Live2D-style spherical head tracking + hunting boba eyes + long-cat drag Static sprite swaps Skins & AI Online 2.5D Skin Workshop + AI MCP Server Manual image/asset editing Privacy 100% local in-memory processing , zero keystroke logging Closed-source or telemetry-heavy - 🎮 Full-State Input Capture for Ty
+- **有什么用**: 适合学习 MCP / 工具调用 / 上下文扩展相关生态，也可以作为 AI 工具接入的参考项目。
+- **技术标签**: bongo-cat, bongo-cat-alternative, cpp, desktop-companion, desktop-pet, drawing-tablet
+
+---
+
+### 🌟 [Seedance-3-API](https://github.com/Anil-matcha/Seedance-3-API)
+- **项目语言**: Python
+- **星标数量**: ⭐ 2,141
+- **核心概述**: Seedance 3.0 API (Seedance 3 API) Python SDK & developer guide: Seedance 3.0 text-to-video, image-to-video, API key, Spicy — via MuAPI
+- **大概是做什么的**: Seedance 3.0 API (Seedance 3 API) & Seedance 3.0 Spicy API — Python SDK and Developer Guide Seedance 3.0 API (Seedance 3 API) project for AI video generation through MuAPI, following the simple workflow of Seedance-2-API. Also tracks Seedance 3.0 Spicy (uncensored, relaxed-moderation) availability and how to get a Seedance 3.0 API key . Generate Seedance 3.0 video from text, images, and reference media with one MuAPI key. Create a key at muapi.ai/access-keys and try the model at muapi.ai/seedance-3. - Seedance-2.5-Spicy-API — relaxed-moderation (Spicy) Seedance available today. - Seedance-2-Spicy-API — relaxed-moderation Seedance 2 and 2 Mini. - Spicy-AI-Video-Generator-API — compare spicy video endpoints. - Seedance 3 API on MuAPI — MuAPI landing page and integration updates. - MuAPI video generation guide — Shared asynchronous video-generation workflow. - MuAPI API keys — Create and manage API keys. - Seedance-2-API — Python SDK, MCP server, and runnable examples for Seedance 2.x. - awesome-seedance-2.5-api-prompts — Seedance 2.5 API guide and prompt examples. - awesome-seedance-3-
+- **有什么用**: 适合学习 MCP / 工具调用 / 上下文扩展相关生态，也可以作为 AI 工具接入的参考项目。
+- **技术标签**: ai-video, ai-video-generation, bytedance, generative-ai, image-to-video, mcp
+
+---
+
+### 🌟 [nervecenter](https://github.com/NerverDevs/nervecenter)
+- **项目语言**: Go
+- **星标数量**: ⭐ 753
+- **核心概述**: new-api / sub2api 中转站账号管理中心：余额、API Key、用量、倍率、模型比价 | https://nvcenter.cc
+- **大概是做什么的**: If you want to use CLIProxyAPI on your desktop, we recommend our EasyCLIProxyAPI desktop client. It provides a graphical configuration UI, automatic updates, system tray integration, and one-click start/stop for the CLIProxyAPI service. CLIProxyAPI is a proxy server that provides OpenAI/Gemini/Claude/Codex/Grok compatible API interfaces for CLI. You can access the following providers locally and with multiple CLI accounts through any OpenAI (including Responses), Gemini (including Interactions), or Claude-compatible client or SDK. Kimi series models (Kimi K3.1 Pro, K3.1 Pro Highspeed, K3, K2.8 Preview, etc.). Kimi K3 is Moonshot AI’s previous-generation flagship and the world’s first open 3T-class model. With 2.8 trillion parameters, native vision, and a 1-million-token context window, K3 is built for long-horizon coding, knowledge work, and reasoning. CLIProxyAPI supports Kimi through OAuth or compatible API interfaces. Try a Kimi Code plan ( 中文站 Global ), or get an API key from the Kimi Open Platform ( 中文站 Global ). Thanks to Kimi for supporting CLIProxyAPI and the open-source comm
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: api-key-management, api-relay, claude, dashboard, llm, new-api
+
+---
+
+### 🌟 [tokenfold](https://github.com/snchimata/tokenfold)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 531
+- **核心概述**: Private, provider-neutral context compression for LLMs. Reversibly compress schemas and logs inside your perimeter with zero third-party calls.
+- **大概是做什么的**: Select what matters. Fit more context. Tokenfold Select brings query-aware relevance ranking to your LLM context. Fit complete context groups to a token budget, backed by Core's structural compression and inspectable receipts. Python-first SDK. TypeScript alongside it. Rust at the core. One fit() workflow for text, JSON, grouped context, and provider requests. Select for relevance. Core for structural efficiency. One integrated workflow. Python quickstart Python fit workflow Select Benchmark highlights Other integrations How it works Core Full results Extended tooling Safety and auditability Reproduce the results Contributing License Built for: Python, TypeScript, and Rust developers and AI teams fitting JSON, tool definitions, and grouped context into LLM requests. Coding-agent, CLI, and proxy integrations use the same underlying Core engine. Python =3.12. Install the current SDK release; the base workflow needs no repository checkout, model, GPU, or ML framework: The SDK fits text, JSON, or grouped context to an explicit token ceiling. Fitting is offline and model-free unless you e
+- **有什么用**: 适合学习 MCP / 工具调用 / 上下文扩展相关生态，也可以作为 AI 工具接入的参考项目。
+- **技术标签**: cli, compression, context-window, cost-reduction, developer-tools, json
+
+---
+
+### 🌟 [Envoy](https://github.com/regrevia/Envoy)
+- **项目语言**: Python
+- **星标数量**: ⭐ 312
+- **核心概述**: 蒸馏一切链接：长视频、长 PDF、网页 → 带来源定位的材料，Wiki 和知识库交给你的 AI 组装。别刷干货视频，让 AI 替你刷。 / Distill any link into located material; your AI writes the wiki.
+- **大概是做什么的**: 抖音 / B 站视频 / 图文、公众号文章、小红书、PDF / 视频 —— 一个链接，蒸馏出你需要的一切产物：摘要、Markdown、Wiki、知识库。 也可以什么都不写：刷到一条干货视频、一篇笔记，丢个链接给 AI，让它直接当素材和参考。按「时序 + 关键帧 + ASR 转写」读，每一段都定到 [mm:ss] ，AI 少花 token 就把你要的全部关键内容理解好，而不是先啃标题、推荐流和弹幕。 已验证适配 Claude Code 、 Codex 、 DeepSeek Harness 。 同一条链接、同一个模型，安装 Envoy 后能读到的链接从 22% 暴涨到 92%。 Envoy 以本地命令行 envoy 和 Claude Code / Codex / DeepSeek Harness 的插件与 skills 交付，安装后即可在本机运行。 60 秒演示：一条真实链接 → 直接拿到 [mm:ss] 字幕片段 → 没读到的范围显式列为待覆盖（读 TED 演讲 0–30 秒）。 ![60 秒演示：链接 → [mm:ss] 片段 → 待覆盖](docs/demo/envoy-demo-60s.gif) 录制与复现命令见 docs/demo/README.md。 各站点实际能读到什么（YouTube / B 站 / Vimeo / Dailymotion / Instagram 的真实实测，含网络不通时自动走可信代理）见 站点可读性说明。 三个宿主各一行。安装脚本只要求 curl ：uv 和 Python 3.11 它自己装，装好会打印 envoy install: runtime … protocol … browser … 。 默认是完整档：runtime + Chromium + Whisper base 权重，≈1.0 GB（178 + 683 + 141 MB），装完页面上、字幕里、视频中要的东西都能离线取，第一次读不再等下载。Chromium 占其中 1–2 分钟，权重随后下载；两步都可以重跑补齐，幂等。磁盘吃紧或只在 CI/容器里跑，用 --profile minimal ：只装 runtime（≈178 MB，读普通网页、PDF、图片），Chromium 与权重留给首次使用时的报错命令（ envoy browser setup 、 envoy asr install --model base ）。介于两者之间是 --profile standard （runtime + Chromium，≈860 MB，不求转写）。体积口径与平台差异见 INSTAL
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent, agent-skill, asr, browser-automation, claude-code, codex
+
+---
+
 ## 🕔 2026-11-29 21:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 286 个候选项目中筛选出 6 个未推荐过的新项目。
