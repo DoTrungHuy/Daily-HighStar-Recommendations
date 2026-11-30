@@ -1,3 +1,67 @@
+## 🕔 2026-11-30 17:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 165 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [spree](https://github.com/spree/spree)
+- **项目语言**: Ruby
+- **星标数量**: ⭐ 15,860
+- **核心概述**: Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees.
+- **大概是做什么的**: Teams use Spree to build multi-vendor marketplaces and B2B and wholesale channels, as well as headless DTC, cross-border and omnichannel selling — all from one set of commerce primitives, and all alongside the ERP, PIM, and payment systems you already run. Use AI agents to build your ecommerce business. Spree ships with a collection of agent skills for coding agents and an MCP server that lets you manage your store via chat. Spree ships commerce primitives, so the same core serves very different businesses. Multi-vendor Marketplace Seller onboarding with configurable requirement checklists, orders split per seller at completion, a flexible commission engine, a payout ledger with Stripe Connect, and a dedicated Seller Panel. All in the open-source core. Price lists with volume tiers, customer groups, companies with locations, contacts and tax exemptions, catalogs for per-segment assortments, and storefronts gated to approved buyers. Headless & Omnichannel Run web storefronts, mobile apps, points of sale, B2B panels and marketplaces off one backend. Channels give each surface its own c
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, b2b-commerce, docker, e-commerce, ecommerce, ecommerce-api
+
+---
+
+### 🌟 [greeg](https://github.com/thiagodmont/greeg)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 355
+- **核心概述**: Code search for coding agents: speaks ripgrep's flags, answers from an index, definitions first, fits a token budget.
+- **大概是做什么的**: Code search built for coding agents. Your agent searches with rg and grep and gets a wall of matches. greeg gives it a ranked answer instead: definitions first, and small enough to read. One search, isIdentifier in the TypeScript compiler: command what the agent gets rg isIdentifier 774 lines, 18,987 tokens . Claude Code cuts Bash output at 30,000 characters, so the agent sees about a third of it. greeg isIdentifier 548 tokens , 35× fewer: the definitions first, then a summary of every other hit. - Fewer tokens. A broad search fits a token budget instead of flooding the context. A narrow one-file search costs about the same as grep. - Definitions first. Ask where a symbol is defined ( greeg def NAME ) and the first result is right 96 % to 100 % of the time on three open-source repositories, against 37 % to 75 % for the rg search an agent would type (samples of about 75 names each, ±10 points; benchmarks). - Fast. It answers from an index it builds and keeps fresh by itself. On the TypeScript compiler (74k files), a search takes tens of milliseconds where rg takes over a second (bench
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, claude-code, cli, code-search, codex, coding-agents
+
+---
+
+### 🌟 [Girru](https://github.com/Dpro-at/Girru)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 578
+- **核心概述**: Open-source AI desktop assistant — run local or remote LLMs with privacy-first design and zero setup required.
+- **大概是做什么的**: 🧭 Talk to one. Get a whole company. 🤖 Your AI agents. One team. Unified memory. An open-source operating system for AI agents—bringing your agents, models, tools, and projects into one workspace. 🧩 Girru Store — Discover and contribute apps, extensions, MCP servers, skills, and specialties for your workspace. Build and share new Store items in the Store repository. 🏠 Local-first · 🛡️ Security-focused · 🔓 Open source Your hardware. Your accounts. Your control. Supported provider and local-runtime families. Connection methods vary. Mobile and smartwatch companions are on the roadmap. Privacy and AI governance design targets—not certifications. Formerly known as Agent Player. 🏗️ A product of Dpro. Building since May 2025. 🌐 Website · ⬇️ Download · 🧩 Store · ✅ Features · 📜 Changelog · 🤝 Contribute · 🚀 Invest · 💛 Sponsor 👋 Why I built Girru I'm Mohamed Alarade — known in the community as 9MTM — founder of Dpro and creator of Girru. I have been building it since May 2025, for the community and for professional developers who carry more work than one person can. I built it for
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, ai-agents, ai-assistant, ai-assistant-offline, ai-automation, ai-memory
+
+---
+
+### 🌟 [awesome-herdr](https://github.com/yigitkonur/awesome-herdr)
+- **项目语言**: Python
+- **星标数量**: ⭐ 333
+- **核心概述**: A curated guide to the Herdr ecosystem: tools, workflows, configs, clients, skills, and integrations.
+- **大概是做什么的**: A curated plain-English index of tools built for Herdr , the app and runtime for running coding agents on every machine you own. Official links: Website · Download · GitHub · Gallery · Guide · herdr-core · Herdr TUI · TUI Plugins · Agent Skill · Socket API The desktop app installs herdr-core and updates itself. The iPhone, iPad, and Android apps connect to herdr-core over SSH. The original terminal app, Herdr TUI, installs with curl -fsSL https://herdr.dev/install.sh sh . Herdr v2 (the Herdr app and herdr-core hc ) is listed first: each section shows the top projects, and the full v2 lists live in this repo's catalog/ files. Classic Herdr (v1, Herdr TUI) projects are listed further down in Herdr v1 (TUI) plugins, collapsed by default, with full lists in catalog/v1/. 1. Run and orchestrate agents (141) - Official Herdr projects and skill (5) - Skills that teach agents to operate Herdr (6) - Orchestration skills for lead agents (15) - Lead-agent coordinators with worker tabs (10) - Fleet control planes and CLI harnesses (11) - Role-based agent teams with planners and reviewers (13) - A
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-tools, ai-agents, awesome, awesome-list, herdr, socket-api
+
+---
+
+### 🌟 [awesome-claude](https://github.com/JSONbored/awesome-claude)
+- **项目语言**: MDX
+- **星标数量**: ⭐ 309
+- **核心概述**: HeyClaude is a curated registry and distribution surface for Claude and AI-workflow assets: agents, MCP servers, skills, commands, hooks, rules, guides, tools, jobs, Raycast feeds, static data exports, and an npm MCP package.
+- **大概是做什么的**: Curated Claude workflow infrastructure. HeyClaude is a file-backed, human-reviewed directory for Claude agents, MCP servers, skills, hooks, commands, tools, prompts, rules, guides, templates, and statuslines. 1388+ file-backed entries stay useful as both an awesome-list catalog and a machine-readable registry for builders. AI-reviewed merge gate no ZIP community uploads Unofficial community project. Contribution eligibility and rewards follow Gittensor's current rules. Gittensor Contributor Impact Refreshed weekly by .github/workflows/gittensor-impact.yml . Unofficial community project — contribution eligibility and rewards follow Gittensor's current rules. Explore The Directory Specialized Claude agents and expert roles. Model Context Protocol servers and integrations. Apps, developer tools, services, and products for Claude-native builders. Source-backed skill packs and reusable capabilities. Prompt guardrails, project rules, and operating constraints. Slash commands and reusable command prompts. Claude Code hook configs and automation helpers. Long-form guides and practical walkth
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-skills, ai-agents, ai-directory, ai-tools, anthropic, artificial-intelligence
+
+---
+
+### 🌟 [simple-data-analysis](https://github.com/nshiab/simple-data-analysis)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 360
+- **核心概述**: Fast DuckDB-powered TypeScript library for tabular analysis, geospatial analysis, network graph analysis, vector similarity search, AI, Google Sheets, and data visualization.
+- **大概是做什么的**: Simple data analysis (SDA) Read the API documentation for SDA and its inherited Core methods. SDA is a fast and easy-to-use TypeScript library for tabular, geospatial, vector, and AI-assisted data analysis. It runs on Node.js and makes it easy to load data from files, databases, and public sources. Learn how to use SDA with Code Like a Journalist, a free and open-source TypeScript course for data analysis and visualization. SDA is maintained by Nael Shiab, computational journalist and senior data producer for CBC News. You might also find the journalism library useful. Contributions are welcome; see the contribution guidelines. - Data visualisations - Public data sources - Analysing relationships - Caching fetched and computed data SDA is split into two packages: - simple-data-analysis-core contains all core functions that depend on DuckDB (data loading, filtering, joining, summarizing, geospatial operations, etc.). If you only need these core data analysis capabilities, you can use this lighter package directly. - simple-data-analysis (this package) extends the core with additional
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: ai, bun, csv, data-analysis, data-science, data-visualization
+
+---
+
 ## 🕔 2026-11-30 07:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 267 个候选项目中筛选出 6 个未推荐过的新项目。
