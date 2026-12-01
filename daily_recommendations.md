@@ -1,3 +1,67 @@
+## 🕔 2026-12-01 08:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 203 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [clipy](https://github.com/clipy-recorder/clipy)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 1,765
+- **核心概述**: The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.
+- **大概是做什么的**: The open-source, AI-native screen recorder. Let your AI agents watch any video and see your screen. Highly recommended: start with the Chrome extension. It is the quickest way to get a feel for Clipy. Record a bug, share the link, and see how your team and your AI agent act on it. Free to start. Give your AI agent eyes in 30 seconds Then hand it any video and ask: No account and no login. YouTube captions and Loom transcripts are fetched on your machine, and a video file is transcribed on your machine. Claude answers with the timestamps behind each claim, so you can check them in seconds. Details in plugins/watch. Show Claude your screen Press Record with Clipy , show Claude the bug, the design or the flow while you talk it through, then press Stop and send . Claude gets what you said, what you clicked and a screenshot of each moment that matters, and gets to work. No prompt to write, no screenshots to paste. The button records through Clipy Local , the desktop app in this repository (build it, no account needed), or through the Clipy app for Mac and Windows, where npx @clipy/cli@lat
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-readable, ai-agents, arec, claude-code, codex, cursor
+
+---
+
+### 🌟 [zhichan-xiaozhan-work](https://github.com/chuxuan861119/zhichan-xiaozhan-work)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 323
+- **核心概述**: 为中国专利撰写专门优化的专业编辑器。一个软件即可完成原本要在 WPS、AutoCAD、draw.io、Photoshop 和专业公式编辑器之间切换的常用工作，支持专利五书、外观设计、二维 CAD、流程图、分层修图和公式编辑。版本快照与定时备份提供双重保护，历史版本可快速恢复为副本。GPL-3.0 开源。
+- **大概是做什么的**: 知产小栈 Work · 中国专利撰写与文档管理工作台 把专利文稿、附图和常用撰写工具，放在一个本地工作台里。 品牌官网 · Work 产品与官方下载 · 使用手册 知产小栈 Work 是面向中国专利撰写的专业编辑器，支持发明专利、实用新型专利和外观设计专利。可以在本地管理案件，编写专利五书、制作附图和二维 CAD 标注，也可以整理外观设计图片、编写简要说明并导出材料。 适合专利代理师、专利工程师、科研人员，以及需要整理技术方案和专利文稿的个人与团队。核心撰写与资料管理功能在本地运行，无需注册账号即可使用；AI 服务、更新检查等联网功能按各自配置使用。 工作台概览。本文图片展示软件实际界面中的示例资料；点击图片可查看原图。 - 源码发行版 ：v2.2.1 · 更新说明 · 构建指南。 - 开源许可：GPL-3.0。 个人与企业均可依许可证使用、研究、修改和再分发。 专利代理师、专利工程师撰写案件 集中管理多件专利，对照五书，减少编号、格式、附图处理和交付整理的重复操作 企业研发人员整理技术方案 把技术说明、结构附图、公式和参考资料归集到同一件专利中，持续补充和修改 科研人员整理发明与实验材料 编排技术文本、参数表、数学公式、化学结构式和流程图 个人学习专利撰写 通过示例和教程理解权项、说明书、附图及标记之间的关系 开发者研究桌面编辑工具 阅读文档模型、编辑器、图形工作区、规则检查及 Agent CLI 等实现，按 GPL-3.0 参与改进 案件管理 专利库、搜索筛选、正文检索、参考资料、回收站 外观设计 六视图分配与尺寸对齐、分层修图、代表图预览、简要说明、白底 JPG 和材料导出 五书撰写 多标签、同屏对照、结构标尺、权项与说明书辅助、部件标记 技术表达 表格、公式、化学结构式、二维 CAD、流程图、电路图 检查与 AI 本地规则检查、AI 纠错、对话助手、授权的 Agent CLI 数据与交付 自动保存、快照、备份迁移、DOCX/PDF/PATDOC、打印 配套工具 默认模板、IPC、法规、教程、快捷键与显示设置 以下按实际工作展开介绍。主文保留代表性界面，补充截图放在可展开区域，便于先浏览、再查看细节。 在专利库点击「新建专利」，选择「外观设计」，填写产品名称和客户后即可进入工作台。项目资料存于本地，图片、视图分配和简要说明随案件保存。 - 分配视图。 可批量导入或拖放图片，按文件名获取初步分配建议，再确认主、后、左、右、俯、仰等视图。可选择六视图或多图模式，并注明省略的视图及原因。 - 批量统一像素尺寸。 在六视图面板比较对应边的像素尺寸，设置目标尺寸后同
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, cad, china-patent, chinese-patent, docx, electron
+
+---
+
+### 🌟 [OneJev](https://github.com/OmniJev/OneJev)
+- **项目语言**: Python
+- **星标数量**: ⭐ 301
+- **核心概述**: 🚀🚀 A multimodal System One decision model that gives calibrated answers to typed questions about screens, photos, video and text in one forward pass.
+- **大概是做什么的**: English · 简体中文 · 繁體中文 · 日本語 · 한국어 · ภาษาไทย · Türkçe OneJev is a multimodal System One decision model based on Qwen. It returns calibrated probabilities for typed questions about screenshots, photos, videos and text in a single forward pass. Available in 0.8B, 4B, 9B and 27B. - 🔥 2026-11-26 We released OneJev 1.7g-31B, built on Gemma 4 31B, with GGUF files for llama.cpp. Welcome to have a try. - 2026-10-17 We released OneJev 1.6 on Hugging Face and ModelScope. Welcome to have a try. - 2026-10-13 We released OneJev 1.5. Welcome to have a try. - 2026-09-28 We released the online demo, 👉 Click me. - 2026-09-27 We released OneJev and the OneJev dataset. Decision Index (public part) Accuracy (%). The OneJev test set is our own held-out set; the others are public. Choose one backend, then run the Python example below. For NVIDIA GPUs. Supports text, images and video. Flide is our inference engine for For GGUF models. Supports text and images; use Flide for video. Install llama.cpp first ( brew install llama.cpp on macOS). For NVIDIA GPUs; the host needs only the driver. The Flide image O
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: calibration, computer-use, decision-model, gui-agent, huggingface, jev
+
+---
+
+### 🌟 [antumi](https://github.com/flyhero/antumi)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 315
+- **核心概述**: 多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.
+- **大概是做什么的**: Antumi 是一个桌面工作台：任务和 Bug 进来它先接手，同事在群里问代码它来答，额度用完换号接着跑。 用的还是你已经装好的 Claude Code、Codex，不用重新登录。 它做什么 · 支持的 Agent · 还能做什么 · 常见问题 一分钟看完： 三个 bug，从收件箱一路做到合并。 https://github.com/user-attachments/assets/74747188-10e9-4d1d-b444-86c867f25c58 你已经在终端里用 Claude Code、Codex 或别的 Agent CLI。Antumi 站在它们前面：把活接进来，分给合适的 Agent，把要你点头的事收到一处。 下面四件事是主打，点图看大图。其余的见还能做什么，配置步骤都在使用指南。 来源里新来的任务或缺陷，先交给你选的 Agent 看一遍。只给结论还是建任务去修、要不要写回原事项，都由你定。 同事在飞书、Lark、钉钉或 Slack 里 @ 智能体，它读代码来回答。只读不改，只看你选的项目，谁问了什么都有记录。 打 @ 把一块活交给另一个 Agent，结果自动回到主会话。活大了交给团队，方案没想清就先开个群聊。 有别的账号就自动换号，原会话继续。没有就等额度恢复后接着跑，也可以移交给另一个 Agent。 适合 交出一块独立的活：审查、补测试、查根因 一件要拆开做的事 动手之前，先把方案聊清楚 开始 输入框打 @ ，选一个已就绪的 Agent 或存好的智能体 把任务交给一个团队 新建群聊，选 2–5 个成员 改代码 只读分析，或在独立 worktree 里开发，可以同时进行 开发成员改，队长拆分、评审把关 都不改，只讨论 结果 自动回到主会话 都在同一个 worktree 里，等你验收 主持人总结，可以从结论新建任务 团队 队长、开发、评审，各配各的 Agent 和模型 群聊 各自作答、互相回应，最后由主持人总结 安装包都在 最新版本 里，macOS、Windows、Linux 都有，自带运行环境，不需要 Node。 各系统下哪个文件，第一次打开要做什么（macOS 要先去掉隔离属性） 系统 下载以它结尾的文件 第一次打开 macOS · Apple Silicon macos-arm64.dmg 拖进「应用程序」，再去掉隔离属性（见下） macOS · Intel macos-x64.dmg 同上 Windows · x64 windows-x64.exe SmartScreen 拦一下，点「更多信息 → 仍要运行」 Linux · x64 linu
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: acp, agent-orchestration, ai-agents, claude-code, codex, coding-assistant
+
+---
+
+### 🌟 [Hojo-ASR](https://github.com/HojoAI/Hojo-ASR)
+- **项目语言**: Python
+- **星标数量**: ⭐ 469
+- **核心概述**: Hojo-ASR is a high-performance speech recognition model powered by the LLM decoder.
+- **大概是做什么的**: Hojo-ASR-V1.5 is a high-performance conversational speech recognition model powered by the Qwen3 LLM decoder. It adopts the classic Encoder-Adapter-LLM framework, fully leveraging acoustic fine-grained features and strong LLM semantic capabilities. Optimized with multi-stage modular training and reinforcement learning, the model specializes in complex real-world scenarios including noisy environments, informal pronunciation, oral correction and Chinese-English code-switching. It currently supports accurate recognition of Mandarin, English, Cantonese, and Sichuan dialect, delivering balanced accuracy and inference efficiency for industrial deployment. Compared with V1, Hojo-ASR-V1.5 incorporates more English training data and a refined reinforcement learning training process to improve overall speech recognition performance, alongside substantial inference speed optimizations. The easiest way to use Hojo-ASR is to install the hojo asr fa Python package from PyPI. Requires Linux, an NVIDIA Ampere/Ada/Hopper GPU, and FFmpeg shared libraries. Building Flash Attention also requires CUDA t
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: asr-model, llm
+
+---
+
+### 🌟 [langchain4j-spring](https://github.com/langchain4j/langchain4j-spring)
+- **项目语言**: Java
+- **星标数量**: ⭐ 391
+- **核心概述**: Spring Boot starters for LangChain4j
+- **大概是做什么的**: LangChain4j for Spring Boot Spring Boot starters for LangChain4j, the Java library for building applications and agents with large language models (LLMs). The integration starters configure LangChain4j models and stores from your application.properties . The langchain4j starter lets you declare AI Services as Spring beans with @AiService , wired with your model, chat memory, tool and content retriever beans. Spring Boot versions Every starter comes in two variants. Add one of these suffixes to the prefix in the table below: - -spring-boot4-starter for Spring Boot 4 (4.0 or newer) - -spring-boot-starter for Spring Boot 3 (3.5 or newer) Both variants need Java 17 or newer, and are released together with the same version. Prefix What it provides langchain4j Declarative AI Services ( @AiService ); add it next to an integration starter langchain4j-anthropic Anthropic chat models langchain4j-azure-open-ai Azure OpenAI models langchain4j-google-ai-gemini Google AI Gemini models langchain4j-mistral-ai Mistral AI models langchain4j-ollama Ollama models langchain4j-open-ai OpenAI models (prope
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agentic-ai, agents, ai-agents, anthropic, embeddings, function-calling
+
+---
+
 ## 🕔 2026-11-30 17:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 165 个候选项目中筛选出 6 个未推荐过的新项目。
