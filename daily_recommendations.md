@@ -1,3 +1,67 @@
+## 🕔 2026-12-03 10:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 116 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [linger](https://github.com/simplexai-labs/linger)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 5,945
+- **核心概述**: Linger is An Open-Source Personal Agent That Runs Fully on Your PC. We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.
+- **大概是做什么的**: Linger is an open-source personal agent with a Claude-class brain running locally on your PC. Open-Source &nbsp;&nbsp;·&nbsp;&nbsp; Local AI &nbsp;&nbsp;·&nbsp;&nbsp; Consumer Macs &amp; PCs - A Claude-class brain, running locally. A 125B model on a 12 GB GPU, on everyday Macs and PCs. - The Grok Bot experience on your PC. Zero token fees for local inference. - A loyal AI sidekick. It remembers what matters, proactively gets things done, and keeps your data on your device. - 🚀 2026-11: Added PolyStrata v0.2.20-poly.6 with Inkling 2 Mini support — up to 53 tok/s on an 8 GB laptop GPU, 68 tok/s on a 12 GB RTX 3060, and 196 tok/s on an RTX 5090. ⚡ Local models: A Claude-class brain on a 12 GB GPU Efficient AI model–harness co-design brings a full local agent to consumer Macs and PCs. Our MoE inference engine, PolyStrata, keeps a model's busiest experts on your GPU and the rest in RAM or on SSD, so larger models run with less GPU memory: the 125B Qwen3.8-Flash-Next runs on a 12 GB card with 64 GB of RAM. The model runs on your own machine instead of a remote server, so there is no cloud
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: agent-teams, ai-agent, desktop-app, local-ai, local-llm, mcp
+
+---
+
+### 🌟 [api-anything](https://github.com/goodnight000/api-anything)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 4,204
+- **核心概述**: Turn any website into an API your agent can call. Learns from the site's own frontend, heals itself when the site changes.
+- **大概是做什么的**: Give your agent an API for websites that don't have one. Learn a read once from the site's own traffic. Call it as JSON from MCP, the CLI, or your code. Quick start · Example · Benchmarks · Integrations · Docs Look up a book rating, search for flights, or check who's talking about your project without driving a browser for each read. API Anything ships 114 sites and 323 read operations . It uses plain HTTP when it can, falls back to the browser when needed, and can repair an operation when a site changes. Calls run on your machine, not through the shared catalog. One recorded run from September 28, shown at 3x speed, five departure dates. It is not the median run. The medians and method are under Performance . Try a read. All you need is Node 22.13 or newer. No browser, account, or API key for this call. tier: 1 means plain HTTP, with no browser. --fields keeps only what you ask for. If a call fails, it returns a reason and a next step. Pick your client, restart it, and ask “What does Goodreads rate Piranesi?” Setup supports Claude Code, Codex, Cursor, Claude Desktop, Gemini CLI, and
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: agent-tools, ai-agents, api, browser-automation, claude-code, cli
+
+---
+
+### 🌟 [forma](https://github.com/wrong-nebula/forma)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 2,645
+- **核心概述**: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server
+- **大概是做什么的**: A 1.7 MB native / 0.8 MB WASM pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, WASM, and MCP server. Forma replaces headless Blender's 3D mesh modeling, boolean, and studio-preview workflow for AI agents with a single pure-Rust binary—trading the 953 MB desktop stack and brittle bpy scripting for a compact declarative pipe language ( Forma-Pipe ), semantic edge/face selectors, strict-by-default manifold CSG booleans, transactional snapshots, and a built-in zero-GPU studio renderer. Metric Stock Headless Blender 5.3 ( bpy ) Forma Improvement Cold-Start Eval + GLB Export 1,306.8 ms 16.9 ms ( 5.4 ms batch flange) 77×–89× faster Completion Tokens (12-model avg) 294,661 total 84,551 total 3.49× fewer (up to 15.5× ) Pass Rate (12 models / 10 labs) 79.1% ( bpy ) 95.5% – 100% +16.4 pp Binary / Install Footprint 953 MB 1.7–1.8 MB native ( 0.8 MB WASM) 530× smaller Peak Memory RSS 223 MB 6–14 MB ( 6.1 MB macOS / 13.5 MB Linux) 16×–36× less RAM MCP Tool Schema Budget — 789 o200k tokens (4 tools) Strictly Forma is designed for drop-in agent use via MCP , CLI , Agent Sk
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: 3d, 3mf, ai-agents, cad, gltf, mcp
+
+---
+
+### 🌟 [kivio](https://github.com/ZMGID/kivio)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 589
+- **核心概述**: Open-source desktop workspace for the coding CLIs you already use (Claude Code, Codex, OpenCode, and more), plus a Rust agent, translation, and screen Q&A.
+- **大概是做什么的**: macOS / Windows 本地多 CLI 编排工作台 · 纯 Rust Agent 引擎 · 屏幕级 AI 助手 简体中文 · English · 发行说明 · 更新日志 下载安装 · 本地 CLI 编排 · Rust 引擎实测 · 翻译与 Lens · 默认热键 · 开发指南 · QQ 群 1104450740 不必替换本机已装好的 Claude Code、Codex 或 Antigravity——Kivio 用一个 33 MiB 的原生桌面应用，把 10+ 本地编码 CLI 调度与跨代理派工 、 纯 Rust 内置 Agent 循环 ，以及常驻托盘的 翻译 / 截图 OCR / Lens 视觉问答 收进同一个工作区。无需注册账号，自带订阅或 API Key，对话与资料均保存在本机。 欢迎通过 GitHub Issues 或 QQ 群 1104450740 联系赞助合作。 感谢 Crab-ai 赞助本项目。Crab-ai 提供统一的大模型聚合 API，可通过一个 API Key 接入多款主流模型。 注册 Crab-ai → 只要本机安装并登录了对应的编码 CLI，无需二次配置即可在同一个工作台中切换调用、审查代码改动，并让不同 CLI 互相协同。 - 支持 10 款外部 CLI 代理 — 自动探测本机 Claude Code 、 Codex CLI 、 Antigravity 、 Gemini CLI 、 OpenCode 、 Grok CLI 、 Kimi CLI 、 Pi 、 Hermes 、 DeepSeek Harness ；支持导入既有原生会话，绑定原工作目录无缝续聊。 - 不污染原生配置的独立环境 — 支持从 cc-switch 导入或单独指定第三方供应商与环境变量， 仅对 Kivio 拉起的进程生效 ，不修改本机原有的 /.claude 、 /.codex 等配置文件。 - 跨 CLI 派工与语音编排 — 内置 Kivio-server 本机 MCP 服务，可在 Codex 对话中直接让 Antigravity 独立审查代码（子对话自动归组在父对话下）；支持通过实时语音编排跨项目派发任务，以及跨设备配对委派。 - Git Worktree 隔离与右侧审查 Dock — 支持按项目与独立 Git Worktree 隔离多代理并行修改，每轮回复自动生成变更文件卡片，一键联动右侧文件树、行级 Diff、分支提交与内置终端。 2. 纯 Rust 内置 Agent 与轻量控制 除编排外部 CLI 代理外，Kivio 内置自研纯 Rust 引擎 kiv
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, byok, claude-code, desktop-app, macos, mcp
+
+---
+
+### 🌟 [roboglot](https://github.com/rokbenko/roboglot)
+- **项目语言**: Python
+- **星标数量**: ⭐ 301
+- **核心概述**: The communication layer between people and robots, and between robots. Talk to any robot in your own words, with an LLM for its brain. Robots that have never met check each other's passports and share the work. Microduck, Huebot, Open Duck Mini, LeRobot arms, XLeRobot carts, AlohaMini, ToddlerBot, MOSS, ROS bases and industrial arms on ROS 2.
+- **大概是做什么的**: Talk to your robots. Let them talk to each other. Roboglot is the communication layer between people and robots, and between robots themselves. Say what you want in your own words, from a terminal, a page or Claude, and an LLM flies the robot. Robots that have never met check each other's passports, then divide the work. It began with one robot, the Microduck. Ten robots today, one of them driven on real hardware and the other nine so far only on a mock, and one of them a duck you can print and build yourself. More are described from their makers' figures and not driven at all. Register each robot once, by name. Then state a goal from a terminal, the page or a chat with Claude, to one robot or to a team of them, and the same contract decides which of each robot's skills its LLM may use, how many steps it gets, and when it has to ask you first. Hey, my name is Rok and this is why I built Roboglot 👋 I see Roboglot as a ChatGPT like moment for robotics. Let me explain what I mean. LLMs existed long before ChatGPT. What ChatGPT actually did was take LLMs and hand them to ordinary people
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, claude, embodied-ai, gemini, human-robot-interaction, jetson
+
+---
+
+### 🌟 [pi-durable-bot](https://github.com/Crokily/pi-durable-bot)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 309
+- **核心概述**: Open-source Grok Bot alternative. Pots is an AI coworker that reads every channel, decides what matters, and acts on its own computer. Self-hosted, any model.
+- **大概是做什么的**: pi-durable-bot (Pots) The open-source Grok Bot alternative: an AI coworker that acts on its own. It reads every channel, email and event you give it, decides what matters, does the work on its own computer, and speaks up when it should. Demo · Compare · Quick start · How it decides · How it works ⭐ If Pots is useful to you, a star helps other people find it. Setting this up with an AI agent, such as Claude Code, Codex or Cursor? Have it read docs/for-agents.md first. That page explains Pots to your agent and how to set it up. In short: the agent installs it and makes the bot, you sign in to your model (and a judge such as Jev, for group chats) with pots login , and then the bot connects Slack and your other apps itself. Grok Bot, dots and Claude Tag showed what an AI teammate can be. pi-durable-bot gives you the same kind of coworker as open source: it runs on your machine, with the model you choose, in the places your team already talks. Grok Bot, OpenAI dots, Claude Duet, Claude Tag and Meta Muse are closed products. They run on someone else's computer, with someone else's model, i
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai-agent, ai-coworker, autonomous-agents, chat-sdk, claude-duet-alternative, claude-tag-alternative
+
+---
+
 ## 🕔 2026-12-02 04:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 200 个候选项目中筛选出 6 个未推荐过的新项目。
