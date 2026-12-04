@@ -1,3 +1,67 @@
+## 🕔 2026-12-04 21:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 230 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [EchoBird](https://github.com/edison7009/EchoBird)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 3,609
+- **核心概述**: 一体化 AI 桌面应用程序：一键安装 Claude Code、Codex CLI、DeepSeek 等，管理 AI 帐户和配额、具有自动故障转移功能的智能模型路由、语音输入以及运行本地 LLM。奖励：随着您使用人工智能而成长的代币宠物。
+- **大概是做什么的**: 一体化 AI 桌面应用程序：一键安装 Claude Code、Codex CLI、DeepSeek 等，管理 AI 帐户和配额、具有自动故障转移功能的智能模型路由、语音输入以及运行本地 LLM。奖励：随着您使用人工智能而成长的代币宠物。该存储库托管 EchoBird 网站、文档、变更日志、下载和问题跟踪器。 88API — AI代币聚合平台 感谢88API对本项目的赞助！ 88API 是一站式代币聚合平台：单个 API 密钥提供对语言和编码模型（Claude Opus 5.5、Claude Sonnet 5.5、Claude Fable 5.1、GPT-6.1 Sol、GPT-6 Astra、DeepSeek V4.1 Flash、Gemini 3.8 Flash、Grok 4.7、GLM 5.3、Kimi K3 等）以及图像模型的稳定访问（GPT-Image、Gemini、Grok）、视频模型（Seedance、Veo、MiniMax Hailuo H3、Kling）和语音（Whisper、TTS），涵盖从文案和图像创建/编辑到视频生成和配音的所有内容。新用户可以获得免费试用积分来测试模型功能，并获得现场人工支持。海外企业资质运营——稳定可靠，离岸
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: agent, agentic-ai, agents, ai-assistants, ai-tools, all-in-one
+
+---
+
+### 🌟 [blender-skills](https://github.com/EL4CTEO/blender-skills)
+- **项目语言**: Python
+- **星标数量**: ⭐ 4,809
+- **核心概述**: 专业 Blender 5.3 工作流程作为 Claude Code、Codex、Gemini CLI、Copilot 和 Cursor 的代理技能：建模、UV、PBR、烘焙、绑定、动画、导出和 QA。
+- **大概是做什么的**: 28 种经过测试的 AI 编码代理的 Blender 技能：Claude Code、Codex、OpenCode、Gemini CLI、Copilot、Cursor。作为代理技能的完整 3D 管道：建模、UV、纹理、烘焙、绑定、动画、服装、头发、环境、卡通、优化、导出、渲染、视频、天气、模拟和 QA。每个脚本都在真实的 Blender 中进行测试。需要 Blender 5.2 LTS 或更高版本（在 5.3 上验证）。 Blender MCP 服务器是可选的：使用一个，代理可以在您打开的 Blender 中工作；使用一个，代理可以在您打开的 Blender 中工作；如果没有，他��会在后台运行 Blender。 npm （任何代理，无克隆）选项： --agent claude Agents codex opencode gemini copilot 光标 all ， --project DIR ， --skills a,b ；列表打印技能。安装到 /.claude/skills 和 /.agents/skills（由 Codex、OpenCode、Gemini CLI、Copilot、Cursor 读取）。选项： --agent claude codex opencode gemini copilot 光标 all 、 --project DIR 、 --skills a,b 、 --uninstall （PowerShell： -Agent 、 -Project 、 -Skills 、 -Uninstall ）。技能 功能 Blender-core 从这里开始：运行代码、路由任务、5.x API 规则 Blender-scene-setup 单元、命名���集合、资产库 Blender
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: 3d, agent-skills, ai-agents, blender, blender-python, bpy
+
+---
+
+### 🌟 [awesome-motion-design-agent-skills](https://github.com/frankxai/awesome-motion-design-agent-skills)
+- **项目语言**: Python
+- **星标数量**: ⭐ 337
+- **核心概述**: 精心策划的运动设计代理技能：用于网页动画、程序化视频和运动 QA 的 GSAP、Motion、Remotion、Lottie 和 Rive。可安装在 Claude Code、Codex、Copilot 中。
+- **大概是做什么的**: 出色的运动设计代理技能五个可安装的 SKILL.md 工作流程以及 GSAP、Motion、Remotion、Rive、Lottie 和 3D 工具的精选目录，用于 Claude Code、Codex、Cursor 和 Copilot 中的 AI 编码代理。每个条目都链接到其主要来源并带有日期的脉搏。同伴 FrankX 列出坐在最后，而不是前面。原则：静态层次结构优先。动画只是为了澄清状态或叙述。设计简化运动路径——而不只是禁用它。在真实设备上进行验证。五种技能以开放标准 SKILL.md 文件夹的形式存放在 Skills/ 中，并在 Claude Code 和 Codex 的最新检查中进行了验证。 Surface 验证的安装命令 目标路径 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- ---------------------------------------------- Claude 代码（项目本地，全部 5 项技能） npx --yes 技能 add Frankxai/awesome-motion-design-agent-skills -a claude-code -y ./.claud
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-skills, ai-agents, animation, awesome, awesome-list, claude-code
+
+---
+
+### 🌟 [free-ai-apis](https://github.com/OuterSpacee/free-ai-apis)
+- **项目语言**: 多语言
+- **星标数量**: ⭐ 547
+- **核心概述**: 为开发者提供的免费 AI API 集合列表。 100+ API，15 个类别。无需信用卡。
+- **大概是做什么的**: 为开发者提供的免费 AI API 集合列表。无需信用卡。以 0 美元构建人工智能应用程序。提交 API 贡献指南 如果这可以为​​您省钱，请给它一颗星。 - LLM / 文本生成 - 图像识别/视觉 - 音乐/音频生成 - 总结/提取 - 审核/安全 - 模型托管/推理 - 多模式聚合器 列说明 -------- ------------- API 名称和 API 链接说明 作用 免费层 您免费获得什么 Auth 身份验证方法： apiKey 、 OAuth 、 None 文档 API 文档链接 LLM / 文本生成 API 说明 免费层身份验证文档 ----- ------------- ----------- ------ ------ Google AI Studio Gemini 模型通过 Gemini API 免费套餐，限制因模型而异（请参阅 AI Studio） apiKey 文档 Groq 超快速推理（Llama、Mixtral） 免费计划，例如gpt-oss-120b：30 个请求/分钟，1K 个请求/天 apiKey 文档 OpenRouter 100 多个模型，一些免费：免费模型：20 个请求/分钟，50 个请求/天（1,000 个请求，10 美元以上积分） apiKey 文档 Hugging Face 500K+ 开源模型 即用即付积分（PRO 包括 2 美元/月） apiKey 文档 Cohere 逗号
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: ai, api, awesome-list, developer-tools, free-api, free-tier
+
+---
+
+### 🌟 [litert-samples](https://github.com/google-ai-edge/litert-samples)
+- **项目语言**: Python
+- **星标数量**: ⭐ 512
+- **核心概述**: LiteRT 和 LiteRT-LM 示例应用程序、模型配方、代理技能和实用程序。
+- **大概是做什么的**: Google AI Edge — LiteRT 和 LiteRT-LM 示例 官方示例应用程序、端到端模型转换配方、模型基准测试以及设备上 ML 和 GenAI 的 AI 编码代理技能。 -FFD21E?style=for-the-badge) 🤗 Hugging Face Hub • 🚀 快速入门（1-5 级） • 欢迎来到 litert-samples - LiteRT（Google 的高性能、跨平台、经过生产验证的设备上推理，为全球 Google 和 3P 应用程序提供支持，继 TensorFlow Lite）和 LiteRT-LM（Google 的专门编排层，用于运行 LLM 的中央开发人员中心） LiteRT，释放最大性能和效率）。无论您是想在 30 秒内在浏览器中尝试模型，将预先转换的模型从 Hugging Face litt 社区放入移动/桌面/Web 应用程序中，还是在 CPU、GPU 和 NPU 上转换、量化、验证和基准测试新检查点，此存储库都会带您从首次运行到生产部署。 🏆 特色社区展示 - Google Gemma 硬件黑客马拉松（AGI House）探索 29 个使用 LiteRT 和 LiteRT-LM 在 Android/iOS 手机上构建的经过验证的设备上项目，
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: android, edge-ai, gemma, generative-ai, huggingface, ios
+
+---
+
+### 🌟 [ai-dev](https://github.com/mozilla/ai-dev)
+- **项目语言**: Python
+- **星标数量**: ⭐ 583
+- **核心概述**: 软件工程人工智能和机器学习项目的单一存储库
+- **大概是做什么的**: 用于软件工程的 Mozilla 人工智能和机器学习工具的 monorepo：错误和质量管理、代码审查、测试选择、缺陷预测以及针对 Mozilla 工程系统的自主代理。 - bugbug：用于错误分类、测试选择和风险分析的机器学习模型和工具。 - Hackbot：一个针对 Mozilla 工程系统运行自主代理的平台。请参阅文档以获取完整的文档索引。目录内容-------------------------------------------------------------------------------------------------------------------------------- bugbug bugbug Python 包。它的脚本和测试都在脚本和测试中。代理 Hackbot 代理，每个代理都有自己的逻辑和部署。 services 可部署的服务，例如 Hackbot API 和 UI、MCP 服务器等。 libs 共享库，例如 Bugzilla、Phabricator、Lando 和 TestRail 客户端。工具 开发人员和操作工具，例如 Hackbot 部署工具。文档 文档。在 ai4dev:mozilla.org Matrix 房间与我们聊天。请参阅 CONTRIBUTING.md 和我们的 C
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agentic-ai, ai, developer-tools, llm, machine-learning, ml
+
+---
+
 ## 🕔 2026-12-04 16:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 277 个候选项目中筛选出 6 个未推荐过的新项目。
