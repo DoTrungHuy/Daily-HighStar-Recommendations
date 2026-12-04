@@ -1,3 +1,67 @@
+## 🕔 2026-12-04 16:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 277 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [miao](https://github.com/mttydev/miao)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 321
+- **核心概述**: An open-source AI agent that works with you in the terminal. Your models, durable sessions, visible cost. Works with mtty for an integrated workspace.
+- **大概是做什么的**: Your models. Your workflow. Less wasted context. English 简体中文 Türkçe Website · Quick start · Why miao · Guide · Releases · Related projects miao is an open-source AI agent that works with you in the terminal. Use the models you choose to write code, research topics, manage files, and automate tasks—with visible progress, context usage, and cost. For an integrated workspace, run miao inside mtty, the AI-native terminal and editor: see agent status per pane, get notified when input is needed, and queue your next prompt while it works. miao focuses on the engineering around the model: context efficiency, durable sessions, collaboration, and control over long-running work. Its aim is the same useful result with less waiting and fewer wasted tokens. The terminal and browser captures below are synced from mtty.dev (refreshed 2026-12-03) and use an illustrative session imported into the real application without a model request. Choose your provider Review in the browser ------------------------------------------------------------------------------------------------ -------------------------
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai, ai-agent, cli, coding-agent, developer-tools, llm
+
+---
+
+### 🌟 [remove-your-data](https://github.com/k7cfo/remove-your-data)
+- **项目语言**: Python
+- **星标数量**: ⭐ 305
+- **核心概述**: Delete yourself from data brokers for $0. An agent skill: paste the repo URL into Grok Bot, Claude, Codex, Cursor or any coding agent.
+- **大概是做什么的**: & 127760; Official Home Website: https://removeyourdata.app & 9889; Launch 1-Click Grok Bot (Free) Official Home Website: removeyourdata.app · Created by Nick Newsom ( @k7cfo / @Ask Nick ) · Open Source (Apache-2.0) · Not legal advice. Remove your personal information (and your entire family's) from people-search sites and data brokers automatically, with real legal deadlines, live re-verification, and warm step-by-step hand-holding whenever a human click is needed. No subscription. No middleman. Free today and free forever. Watch the 11.5-Minute Deep-Dive Feature & Walkthrough & 9654; Watch Full 11.5-Min Video with Sound (Web Player) & 8595; Direct MP4 Video (20 MB) & 127911; Audio-Only Feature MP3 (16 MB) & 128230; Open Interactive Launch Press Kit Tap the video preview above to launch the full 11.5-minute audio/video deep dive covering: - Under the hood: A full tour of the 9,388-line zero-dependency Python stdlib + SQLite engine , 741 passing QA tests (742 total across Python 3.10 to 3.13), 10-class reply classifier, and built-in PNG status cards. - Real legal teeth worldwide: Cal
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-skill, ai-agent, ccpa, claude, data-brokers, data-privacy
+
+---
+
+### 🌟 [nautilo](https://github.com/agentsea/nautilo)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 303
+- **核心概述**: AI goes multiplayer. A self-hosted workspace for people and machine people. Create, code, and work together across desktop, mobile, and web. Open source. MIT licensed.
+- **大概是做什么的**: English · Deutsch · 简体中文 · 日本語 · Français · Español · 한국어 Illustrated local guide: English · 简体中文 · 日本語 · Français · Español · 한국어 Nautilo’s interface is currently in English. The README and local guide are translated; other documentation may remain in English. AI goes multiplayer. https://github.com/user-attachments/assets/79a6c37f-ea01-4e95-afd5-85d4b9b55e0d Your own super agent. Your people and their Genies. You own the intelligence. Meet your Genie. Give her a personality, memory, face, and voice. Write, research, and make things together. Bring your people and their Genies into the same Room. Your server. Your models. Your rules. Open source. MIT licensed. Your first Nautilo. From an empty server to something you made together. Try it locally on your Mac → Meet your Genie, make her yours, and create your first document together. Follow the illustrated guide. You'll need Docker Desktop and a model API key . Nautilo is in alpha . For your team: Deploy to your datacenter or VPS → Already have a server? Download Desktop for Mac → · Download Mobile → Bring your people. Bring their Ge
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai-agents, collaboration, electron, generative-ai, model-context-protocol, multi-agent
+
+---
+
+### 🌟 [TRELLIS-Studio](https://github.com/yoslo59/TRELLIS-Studio)
+- **项目语言**: Python
+- **星标数量**: ⭐ 269
+- **核心概述**: Local 3D asset studio powered by TRELLIS.2 and UniRig: image-to-3D, rigging, animation, PBR exports, game preparation, REST API and MCP.
+- **大概是做什么的**: Turn reference images into 3D assets on your own machine. Generate textured characters, props and architecture. Refine materials and geometry, rig humanoids and creatures, then export to Blender, Unity or Unreal Engine. TRELLIS Studio is an independent community application built around Microsoft TRELLIS.2 and UniRig . The Studio code is MIT licensed. New in 3.18.0. Start with a goal in Create, recover eligible High Detail jobs from UV or material checkpoints, and reuse embedded clips on the same rest skeleton. Retexture compatible static GLBs from a new image and explore experimental Game Asset Pixal3D multi-view after local qualification. Full release notes 1. Download Windows Setup and verify the unsigned executable against SHA256SUMS.txt . Latest release 2. Choose Desktop for one user or Server for separate, approved browser accounts. Both include Workshop for GLB import, viewing, library management and the standard animation library. Windows Setup · Server setup 3. In Workshop, import a GLB to try the viewer. To generate a model from an image, select TRELLIS.2 image-to-3D in Set
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: 3d-assets, 3d-generation, 3d-printing, animation, blender, cuda
+
+---
+
+### 🌟 [reformed-agent](https://github.com/yungSNAT/reformed-agent)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 217
+- **核心概述**: Reformed Agent: a Rust port of Hermes Agent that runs without Python or Node.js.
+- **大概是做什么的**: Install · Use · Against Hermes Agent · Against OpenClaw · Status · Footprint · What Reformed changes · Documentation · Development · Inherited from Ultra · Credits · Licence Reformed Agent is a Rust port of Hermes Agent and a Rust-first autonomous agent runtime that you run from the command line or through chat platforms. It installs as Rust binaries and needs no Python or Node.js runtime. It aims at functional parity with NousResearch/hermes-agent , is a fork of Hermes Agent Ultra and keeps its reliability, security and operator-control layer. Upstream's source installer, by contrast, adds Python 3.14, Node.js, npm, pnpm, ripgrep and FFmpeg; tools that call another program, such as FFmpeg for video or npx for some MCP servers, still need it. Linux and macOS ( x86 64 , aarch64 ): Windows ( x86 64 , PowerShell): Homebrew (macOS and Linux): The repository copy of the formula is packaging/homebrew/hermes-agent.rb . Debian, Ubuntu, Fedora and Rocky Linux ( x86 64 , aarch64 ): from the first release after v0.22.0, each release also carries a .deb and an .rpm per architecture, such as herm
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, cli, coding-agents, developer-tools, hermes-agent, llm
+
+---
+
+### 🌟 [ailoy](https://github.com/brekkylab/ailoy)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 244
+- **核心概述**: The open-source agent SDK that gives every agent its own VM. Each VM is a microVM sandbox where the agent installs software, runs code and uses the GPU. Python, Node.js and Rust.
+- **大概是做什么的**: The open-source agent SDK that gives every agent its own VM. Ailoy is an open-source SDK for building AI agents right in your own code. Every agent gets a Linux VM of its own as its sandbox, so it can install software, write and run code and keep files without touching your machine. The sandbox is part of how you build the agent, not a separate service you wire in. It supports Python, JavaScript ( TypeScript), and Rust APIs, and works on Linux, Windows, and macOS. Ailoy is under active development, and its API may change between versions. No system dependencies are required, but your agent's model needs a way to run: by default its provider's CLI (Claude Code, Codex or Gemini CLI), or its API with a key. On Windows, the sandbox's microVM runs on the Windows Hypervisor Platform , which is off by default. Turn the optional feature on from an administrator PowerShell and restart, with virtualization enabled in the firmware: By default, Claude, GPT and Gemini run through their CLIs, so install and log in to the one for your model: Claude Code ( claude ), Codex ( codex ) or Gemini CLI ( g
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent, agent-builder, agentic-ai, ai-agents, computer-use-agent, gpu
+
+---
+
 ## 🕔 2026-12-04 06:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 223 个候选项目中筛选出 6 个未推荐过的新项目。
