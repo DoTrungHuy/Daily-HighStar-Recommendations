@@ -1,3 +1,67 @@
+## 🕔 2026-12-05 22:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 282 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [crossdesk](https://github.com/kunkundi/crossdesk)
+- **项目语言**: C++
+- **星标数量**: ⭐ 11,839
+- **核心概述**: A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。
+- **大概是做什么的**: 适用于计算机、浏览器、移动设备和终端的轻量级跨平台远程桌面，通过 DeskHub 可以查看和控制多个桌面。网站 · 下载 · 构建指南 · 打开 Web 客户端 · 中文 · Русский · 日本语 适用于 Codex、零注入 Kiro 和 Claude 模型的稳定、高效的 API 中继。华龙AI的模型100%直接来自官方供应商，无替代品。它提供高可用性，并报告平均 SLA 高于 99.2%。令牌级计费可让您验证每笔费用。可提供企业合同和发票。透明、可靠的企业级 LLM API 中继，支持 Claude、Codex、GPT、Gemini、DeepSeek 等全系列。 100%官方全功率电源，零替代；透明的即用即付计费，包含永不过期的积分、免费​​注册试用积分、企业合同和发票。 CrossDesk 将您的计算机从桌面、浏览器、移动和终端客户端连接起来，并通过桌面墙来一起查看和控制多个设备。它基于 MiniRTC 构建并支持自托管。
+- **有什么用**: 适合学习 MCP / 工具调用 / 上下文扩展相关生态，也可以作为 AI 工具接入的参考项目。
+- **技术标签**: cli, cplusplus, dsh-plugin, libdatachannel, mcp, remote-control
+
+---
+
+### 🌟 [miller](https://github.com/johnkerl/miller)
+- **项目语言**: Go
+- **星标数量**: ⭐ 10,073
+- **核心概述**: Miller 就像 awk、sed、剪切、连接和排序名称索引数据（例如 CSV、TSV 和表格 JSON）
+- **大概是做什么的**: Miller 类似于 awk、sed、剪切、连接和排序等数据格式，例如 CSV、TSV、JSON、JSON Lines 和位置索引。 CSV 文件上的分组聚合：计算列、排序和 top-N，与 then 链接：嵌套 JSON 行（API 日志、评估结果、微调数据集）扁平化为 CSV、流式传输，因此大于 RAM 的文件没问题：示例文件为有关详细信息，请参阅 Miller 10 分钟。米勒能为我做什么？借助 Miller，您可以使用命名字段，而无需计算位置索引，并使用熟悉的格式，例如 CSV、TSV、JSON、JSON Lines 和位置索引。然后，您可以动态添加作为现有字段函数的新字段、删除字段、排序、统计聚合、漂亮打印等。 Miller 对键值对数据进行操作，而熟悉的 Unix 工具对整数索引字段进行操作：如果后者的自然数据结构是数组，那么 Miller 的自然数据结构是插入顺序哈希图。 Miller 处理多种数据格式，包括但不限于熟悉的 CSV、TSV 和 JSON/JSON Lin
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: command-line, command-line-tools, csv, data-cleaning, data-processing, data-reduction
+
+---
+
+### 🌟 [ovis](https://github.com/ovis-sh/ovis)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 2,334
+- **核心概述**: 您的编码代理，在桌面、电话和浏览器上。与 Claude Code、Codex 和计算机上运行的其他代理聊天，然后轻按一下即可回答。
+- **大概是做什么的**: 您的编码代理，在桌面、电话和浏览器上。与 Claude Code、Codex 和计算机上运行的其他代理聊天，然后轻按一下即可回答。 English · 简体中文 · 日本语 · 한국어 Ovis 在您的代理工作的计算机上运行，​​您的手机或任何浏览器都连接到该计算机。它基于 herdr 构建，可以显示与 herdr 和 Herdr 应用程序相同的实时终端，因此它们可以并行工作。它们如何组合在一起 → 桌面应用程序：Mac (Intel) · Windows · Linux（所有版本）。它不需要任何其他东西，并且它的终端是它自己的：要查看您在 herdr 或 Herdr 应用程序中已有的终端，请使用以下命令进行安装。使用 herdr 或 Herdr 应用程序：一个命令可将 Ovis 设置在其旁边。在 Linux 或 macOS 上： 在 Windows 上，在 PowerShell 中： 在手机上：iPhone 应用程序位于 App Store 上，Android 应用程序位于 Google Play 上。它在连接电脑上打开。手机设置 → 使用 GitHub、Google 或 Apple 登录您的 Ovis 帐户（首次登录即可），其中的计算机将显示在您的其他设备上：Mac、Windows 或 Linux 上的桌面应用程序、iPhone 和 Android 应用程序以及应用程序上的任何浏览器
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agentic-coding, ai-agents, bun, claude-code, codex, coding-agents
+
+---
+
+### 🌟 [windshift](https://github.com/Windshiftapp/windshift)
+- **项目语言**: Go
+- **星标数量**: ⭐ 517
+- **核心概述**: 自托管、开源工作管理平台和 Jira 替代方案 (AGPL v3)。
+- **大概是做什么的**: Windshift 是一个开源、自托管的工作管理平台，也是 Jira 的替代品，根据 AGPL v3 获得许可。它作为内置 Svelte 前端的单个 Go 二进制文件运行，默认使用嵌入式 SQLite 或 PostgreSQL，并作为官方 Docker 映像和桌面应用程序提供。请参阅windshift.sh 和文档。 Windshift 是一个工作管理平台，适合那些想要 Jira 的深度而不是 Jira 的重量的团队。它涵盖了 Jira 的核心功能：项目、史诗、故事、子任务、冲刺和待办事项、看板、路线图、自定义工作流程、自定义字段、屏幕、权限、自动化和仪表板。过滤和保存的搜索使用 Windshift 查询语言（一种 JQL 样式的查询语言）。它还取代了您原本需要拼接在一起的附加组件和相邻工具：使用 SLA 和客户门户进行服务管理、知识库、测试管理、时间跟踪和资产/CMDB 注册。内置导入程序负责处理 Jira 的迁移。它作为单个 Go 二进制文件提供，内置 Svelte 前端，默认使用 SQLite 或用于数据存储的 PostgreSQL。没有 Java，没有 Elast
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agile, agpl, ai-agents, docker, golang, issue-tracker
+
+---
+
+### 🌟 [hoprig](https://github.com/allswebtech/hoprig)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 255
+- **核心概述**: Hoprig 为 Claude Code 和 OpenCode 设置了一台计算机，将每个会话放在一个仪表板上，也放在手机上，并在使用限制下将其转移到另一个提供商。
+- **大概是做什么的**: 只需一个命令，计算机就可以使用人工智能进行编码。 Hoprig 为 Claude Code 和 OpenCode 设置了一台计算机，将每个会话放在一个仪表板上，也放在手机上，并在使用限制下将其转移到另一个提供商。免费 · 开源 · 在您自己的计算机上运行 · hoprig.com · 文档 · 更改日志 - 它设置计算机。只需一行即可安装人工智能编码所需的内容，无需询问任何内容，然后在 Hoprig 上打开浏览器并登录。 - 每个聊天都在一个页面上。您的会话位于一个页面上，也位于您的手机上，当一个提供商或帐户达到其使用限制时，会话将继续与另一个提供商或帐户进行。 - 每台计算机都有一个人工智能大脑。每个项目的规则、技能和 AI 内存都保存在 git 中，一个命令可以将它们带回到下一台计算机上。 - 这是你的。免费、开源，并且可以在您自己的计算机上运行；它使用的人工智能是你自己的克劳德计划或密钥。 Windows：按 Windows 键，键入 PowerShell，按 Enter，粘贴此行，然后按 Enter。 Mac：按 Command 和 Space，输入 Terminal，按 Enter，粘贴此行，然后按 Enter。 Linux：按 Ctrl+Alt+T，粘贴此行并
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-skills, ai-coding, claude, claude-code, cli, coding-agent
+
+---
+
+### 🌟 [osmates](https://github.com/osmates/osmates)
+- **项目语言**: Swift
+- **星标数量**: ⭐ 147
+- **核心概述**: 在 Mac 上运行 Windows、Linux 和 macOS 虚拟机。让人工智能代理驾驶它们。
+- **大概是做什么的**: 在 Mac 上运行 Windows、Linux 和 macOS 虚拟机。让人工智能代理驾驶它们。 OSMates 是根据 MIT 许可证开源的。经 Microsoft 许可使用。 Microsoft 和Windows 是Microsoft 集团公司的商标。 Mac 和 macOS 是 Apple Inc. 在美国及其他国家和地区注册的商标。 Linux® 是 Linus Torvalds 在美国和其他国家的注册商标。 Ubuntu 是 Canonical Ltd 的注册商标。在应用程序中或从终端创建机器。退出应用程序，您的机器将继续运行。 - 从 Microsoft 的 Arm64 ISO 安装 Windows 11，并为您完成设置和登录。 - 选择一个 Linux 映像并让 OSMates 下载它并检查其签名。 - 从 Apple 的恢复映像安装 macOS。 - 在更改之前拍摄快照。如果损坏机器则恢复原样。 - 通过访客代理运行程序并复制文件。 - 为您的 AI 代理提供一个通过 MCP 进行工作的桌面。 Windows 在 OSMates 引擎上运行，该引擎是在 Apple 的 Hypervisor 框架上用 Swift 编写的。默认情况下，macOS 和 Linux 在 Apple 虚拟化上运行。阿林
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, apple-silicon, cli, hypervisor, linux, macos
+
+---
+
 ## 🕔 2026-12-05 12:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 258 个候选项目中筛选出 6 个未推荐过的新项目。
