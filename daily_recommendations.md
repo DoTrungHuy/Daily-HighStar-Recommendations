@@ -1,3 +1,67 @@
+## 🕔 2026-12-05 12:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 258 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [dsh-infinite-gen-5](https://github.com/Minglink/dsh-infinite-gen-5)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 4,838
+- **核心概述**: Claude、Codex、反重力、Deepseek 最强逆向工具插件（无限五代） 求 Star 收藏 ⭐欢迎大家提交项目的改进
+- **大概是做什么的**: 一核四端 · 全自动 AI 开源逆向工程工作台 DeepSeek Harness · Claude Code · Google Antigravity · OpenAI Codex · 通用 MCP 静态反编译 · 内置 xdec · 无头 x64dbg 动调 · Unicorn 仿真脱壳 · 容器解包 · 流量解密 · Pro RE IDE ⭐ 4,800+ Stars · 🍴 690+ Forks · 📦 44 工具 · 🛠 8 技能 · 🚀 6 个正式版 · 📅 数据截至 2026-12-05 🚀 快速安装 · ⚡ 30 秒看懂 · 🤖 多 Agent 支持 · 🏆 方案对比 · ❓ FAQ · 📚 文档 · 💬 社区 · 🤖 llms.txt 无限五代（Infinite Gen 5 / IG5，仓库 dsh-infinite-gen-5 ） 是一套面向 DeepSeek Harness（DSH）、Claude Code、Google Antigravity（反重力）、OpenAI Codex CLI 及任意标准 MCP 客户端 的全栈开源逆向工程插件与专业可视化工作台： 44 个分析工具、8+1 个工作流技能、10 标签 Pro RE IDE 工作台 ，把 Ghidra （静态）+ 内置 xdec （ARM64/Mach-O）+ x64dbg （无头全自动调试）+ Unicorn （仿真与 W→X 自动脱壳）与 PyInstaller/ASAR 容器解包 、 .NET BSJB 元数据反汇编 、HTTP/HTTPS 流量采集、解密恢复、协议还原与多智能体协作全部整合进同一套全自动工作流。Windows x64 自包含安装包解压即用，多宿主共享同一套 413 MB 运行时，不需要商业 IDA 。项目 2026-08-15 创建，已收获 4,800+ Stars、690+ Forks ，配套 85+ 篇技术文档。 English TL;DR — Infinite Gen 5 (IG5, v1.6.0) is a full-auto, multi-host open-source reverse-engineering workbench & MCP platform supporting DeepSeek Harness (DSH), Claude Code, Google Antigravity, OpenAI Codex CLI, and any Stdio MCP client : 44 tools, 9 workflow ski
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, antigravity, binary-analysis, claude-code, codex, decompiler
+
+---
+
+### 🌟 [FreeHand](https://github.com/microsoft/FreeHand)
+- **项目语言**: Python
+- **星标数量**: ⭐ 2,237
+- **核心概述**: Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.
+- **大概是做什么的**: English · 简体中文 · 日本語 · 한국어 · Français · Español 🧭 Freehand is part of the AgentOpt series , which covers each part of an agent system: SkillLens · SkillOpt · Resource2Skill · EnvOpt · EvalOpt · Freehand . See the AgentOpt series page. An agent harness that leaves the decisions to the model. Freehand gives a frontier model a runtime description of about 200 words, one bash tool, and control over its own context. Against Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, on five benchmarks with three model families, it scored highest and cost least in every setting we ran, and it was fastest on average. Use it with a frontier model. Freehand leaves the decisions to the model, so it pays off when the model can make them well: with weaker models, traditional harnesses still do better (Results). Quick start · Paper · Usage · Gateways · Benchmarks · Security · Changelog Alpha. Freehand has no sandbox: the model's commands run with your permissions and nothing asks first. Use a container or VM for code you do not trust (how), and read the - [2026.12] 📄 Released the Freehan
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: agent-harness, agentopt, ai-agents, cli, coding-agent, llm-agents
+
+---
+
+### 🌟 [isle](https://github.com/zickrian/isle)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 357
+- **核心概述**: A notch-style island for GNOME and Windows 11 that keeps your day one glance away: music with synced lyrics, notifications, calendar, focus timer, tasks, screen time, a clipboard shelf and an AI assistant that installs and fixes things. In black or glass, and light on your system
+- **大概是做什么的**: A notch-style island for GNOME and Windows. Music with synced lyrics, calls, notifications, a focus timer, reminders, a calendar that tells you when to join a meeting, a clipboard shelf, app usage, Claude Code and Codex asking you right there, and an assistant that installs and fixes things with the AI you already use, living in a notch at the top of Isle turns the centre of the top bar into a black notch: on Linux as a GNOME Shell extension, and on Windows 11 as an app of its own, hanging the same notch from the top of the screen. At rest it shows the time and what is going on (a song, a timer, a recording, or two of them at once). Rest the pointer on it and it opens with spring physics into a small panel with tabs for each page; passing over it on the way elsewhere leaves it closed. Alerts for volume, charging, Caps Lock and notifications appear in the same place instead of in the middle of the screen. - GNOME Shell 46 to 51 (Ubuntu 24.04 to 26.10, Fedora 40 to 45, Debian 13, …), on a 64-bit Intel or AMD PC (x86 64). Check with gnome-shell --version . Or Windows 11 , 64-bit: see -
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, ai-assistant, claude-code, clipboard-manager, codex, dynamic-island
+
+---
+
+### 🌟 [archlang](https://github.com/ChanMeng666/archlang)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 300
+- **核心概述**: Floor plans as code. Your AI writes ArchLang; the compiler draws a precise, dimensioned plan (SVG, DXF, PDF) and tells it what's wrong. Open source, MIT.
+- **大概是做什么的**: Floor plans as code. ArchLang is an open-source (MIT) DSL for floor plans that compiles .arch source to SVG/DXF/PDF with linting and geometric validation — diffable, reproducible, and LLM-writable. Just looking? Open the playground — no install. Your coding agent: paste this prompt. Or add the MCP server: claude mcp add --transport http archlang https://mcp.archlang.uk/mcp (locally, claude mcp add archlang -- npx -y @chanmeng666/archlang-mcp ). The skills are listed on skills.sh. (A root .mcp.json file is provided for MCP directory detection.) - ChatGPT, no install: ArchLang app in ChatGPT, then ask, for example: "Draw a two-bedroom flat of about 75 m² as an ArchLang plan, and check it." - claude.ai, no install: add https://mcp.archlang.uk/mcp as a custom connector (the steps) - VS Code: Marketplace or Open VSX - Playground, in the browser: https://playground.archlang.uk Each drawing is compiled from a file in examples/showcase/ . Click a plan to open its source in the playground, then change a number and watch it redraw; click a 3D preview to open it on the 3D view. Riverside house,
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai-agents, architecture, cad, claude-code-plugin, cli, compiler
+
+---
+
+### 🌟 [hongbomiao.com](https://github.com/hongbo-miao/hongbomiao.com)
+- **项目语言**: Python
+- **星标数量**: ⭐ 300
+- **核心概述**: A personal research and development (R&D) lab that facilitates the sharing of knowledge.
+- **大概是做什么的**: A personal research and development (R&D) lab that facilitates the sharing of knowledge. The diagram illustrates the repository's architecture, which is considered overly complex. It is essential to thoroughly understand the tradeoffs associated with it before onboarding any technology into your project. The diagram here may take a moment to load. Please wait patiently. - React - Web framework - Vite - JavaScript build tool and development server - Zustand - State management - TanStack Query - Hooks for fetching, caching and updating asynchronous data - TanStack Router - Router - shadcn/ui - UI component library - Tailwind CSS - Utility-first CSS framework - Radix Primitives - Low-level, unstyled, accessible UI primitives - @shiguredo/rnnoise-wasm - WebAssembly build of RNNoise for real-time browser audio noise suppression - Vitest - Unit testing, snapshot testing - React Testing Library - React component testing - Storybook - Visual testing - Chromatic - Storybook reviewing - Playwright - End-to-end testing - Lighthouse CI - Performance, accessibility, search engine optimization (SE
+- **有什么用**: 适合用于计算机视觉、图像处理、分类检测分割任务学习，也可以参考其中的数据处理、模型结构和实验流程。
+- **技术标签**: aerospace, autonomy, cloud-native, computational-fluid-dynamics, computer-vision, embedded
+
+---
+
+### 🌟 [spade](https://github.com/javipalanca/spade)
+- **项目语言**: Python
+- **星标数量**: ⭐ 319
+- **核心概述**: Smart Python Agent Development Environment
+- **大概是做什么的**: Smart Python Agent Development Environment A multi-agent systems platform written in Python and based on instant messaging (XMPP). Develop agents that can chat both with other agents and with humans. SPADE agents connect to an XMPP server, run their tasks as asynchronous behaviours , exchange messages (with FIPA-ACL metadata) and know in real time who is available thanks to presence notification . 🌐 Official website: 📖 Documentation: stable · develop - Multi-agent platform based on XMPP : agents are XMPP clients, and can talk to humans with any - Built-in XMPP server (PyJabber): run your agents with spade.run(main(), embedded xmpp server=True) or spade run , with nothing else to install. Or use any XMPP server. - Agent model based on behaviours : cyclic, one-shot, periodic, timeout and finite-state machines. - Messages and templates : each behaviour receives the messages that match its template; FIPA metadata travels in XMPP Data Forms (XEP-0004). - Presence notification : the system knows the current state of the agents in real time. - Web interface for every agent, which you can
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent, asyncio, multiagent-systems, python, xmpp
+
+---
+
 ## 🕔 2026-12-05 07:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 286 个候选项目中筛选出 6 个未推荐过的新项目。
