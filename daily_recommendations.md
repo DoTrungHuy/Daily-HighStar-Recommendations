@@ -1,3 +1,67 @@
+## 🕔 2026-12-06 13:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 196 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [BrowserBox](https://github.com/BrowserBox/BrowserBox)
+- **项目语言**: Shell
+- **星标数量**: ⭐ 3,937
+- **核心概述**: Self-hosted remote browser isolation (RBI) that runs Chromium on your servers and streams sessions to any web browser.
+- **大概是做什么的**: BrowserBox — Remote Browser Isolation Bring the web to any system...safely. A full remote browser. Clientless access. Native performance. Self-host on Windows, macOS or Linux, or create cloud browser sessions through the API. BrowserBox is a remote browser isolation platform for security teams and organizations that need controlled web access. Evaluate free for 14 days if your organization is validated, for $5 for 14 days with an eligible company domain, or for $20 per seat for 7 days with any email. Choose an evaluation BrowserBox is a remote browser isolation (RBI) platform for secure web access, browser automation, and embedded browsing. It runs a full browser on a remote host and streams the rendered view to your users, with support for 60 FPS streaming. Give employees and contractors access to web applications, investigate untrusted sites, or add a live browser to your product. End users connect from a modern web browser without installing an agent or plugin. The same page runs its JavaScript on the BrowserBox host instead of the laptop. As of v20, BrowserBox's production runtim
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, browser, browser-isolation, chrome, chromium, cobrowsing
+
+---
+
+### 🌟 [PS5LM](https://github.com/cobanov/PS5LM)
+- **项目语言**: Python
+- **星标数量**: ⭐ 899
+- **核心概述**: llama.cpp on a jailbroken PS5: run any GGUF model natively on the console, starting with Qwen 3.8
+- **大概是做什么的**: Your PS5 runs the language model. Every device on your network uses it. llama.cpp on the console's GPU, with OpenAI and Anthropic APIs and a screen made for the TV. New: decision models, powered by Ollaya. PS5LM now runs Jev-like decision models (d1, Clef, OpenJev and more) on the GPU and answers the same /v1/systemone API as Ollaya: typed decisions with calibrated probabilities, in a fraction of a second. PS5LM is for anyone with a jailbroken PS5 who wants a private model server at home. It loads a GGUF model onto the console's GPU and serves it to your laptop, your phone and your coding tools. It needs no PC while it runs, no cloud and no account. Qwen 3.5 9B answering requests from a laptop on a PS5 Slim. Click for the video. Home, Models, Console, API and Settings on the TV. A model server under your TV - It runs on the GPU. llama.cpp's Vulkan backend on the console's RDNA 2 GPU, with 11.4 GB of the shared memory for the model and its context. Every architecture and quantization llama.cpp knows - It answers your network. OpenAI's /v1/chat/completions and /v1/responses (Codex work
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: homebrew, llama-cpp, llm, playstation-5, ps5, qwen
+
+---
+
+### 🌟 [tokensave-cli](https://github.com/tokensave-dev/tokensave-cli)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 777
+- **核心概述**: The TokenSave CLI, which indexes a repository into a code graph and serves it to AI coding agents over MCP.
+- **大概是做什么的**: Semantic Code Intelligence for AI Coding Agents Fewer tokens &bull; Fewer tool calls &bull; 100% local AI coding agents waste tokens exploring codebases. Every grep, glob, and file read costs money. On complex tasks, agents spawn multiple Explore sub-agents that scan hundreds of files just to build context. tokensave gives agents a pre-indexed semantic knowledge graph. Instead of scanning files, the agent queries the graph and gets instant, structured answers -- the right symbols, their relationships, and source code, in one call. Without tokensave: Agents use grep , glob , and Read to scan files -- many API calls, high token usage. With tokensave: Agents query the graph via MCP tools -- instant results, local processing, fewer tokens. Smart Context Building Semantic Search Impact Analysis One tool call returns everything the agent needs -- entry points, related symbols, and code snippets. Find code by meaning, not just text. Search for "authentication" and find login , validateToken , AuthService . Know exactly what breaks before you change it. Trace callers, callees, and the full i
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, cli, code-intelligence, knowledge-graph, mcp, mcp-server
+
+---
+
+### 🌟 [CrowdGPT](https://github.com/Vxtzq/CrowdGPT)
+- **项目语言**: HTML
+- **星标数量**: ⭐ 564
+- **核心概述**: CrowdGPT is an opensource framework that aims to train AI without any datacenters
+- **大概是做什么的**: 📢 CrowdGPT v4.19 changelog - Implemented SparseLoCo to support 100+ clients without blowing up disk - Merged many pull requests - Revamped the CrowdGPT server to make the training dynamics better Crowd-v1.5 training run started 🥳 Train as much as you want. - Five training paradigms, multi-token prediction, and two ways to send less over the wire. Everything below is opt-in - with no flags and no environment variables the client behaves exactly as it did in v1, so a v1.5 coordinator still serves v1 volunteers. 📊 Crowd-v1.5 Benchmarks Disclaimer: This does not mean Crowd-v1 is an intelligent model. It just means it is good at general english (these benchmarks are generally not hard) CrowdGPT is a project for training arbitrary big LLMs using volunteered compute. Instead of one datacenter doing all the work, CrowdGPT distributes training across participating machines. All of this working without money, API keys or any centralized GPU clusters. 1. The client asks the server for a task and is placed in a pool of 3 volunteers with compatible hardware. 2. It downloads the current weights
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai, chatgpt, collaborative, dataset, llm, model-weights
+
+---
+
+### 🌟 [3d-new-era-ai](https://github.com/leandrodaf/3d-new-era-ai)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 306
+- **核心概述**: Open-source home design and floor plan editor in Rust (a Sweet Home 3D alternative) with a built-in MCP server: your AI agent draws walls, furnishes rooms, checks lighting and ergonomics, and renders photos — live, on your own machine.
+- **大概是做什么的**: English · Português (Brasil) · Website · Try it in the browser An open-source home design, floor plan and interior design editor written in Rust, built so that your AI can design with you . It ships with a Model Context Protocol server: Claude, ChatGPT, Codex, Gemini, Cursor or any other MCP client draws the walls, furnishes the rooms, builds the joinery, checks lighting and ergonomics against real standards and renders the photos, while every change shows up live on screen and is one Ctrl+Z away. A Sweet Home 3D alternative for Windows, macOS, Linux and the browser, in English, Portuguese, Spanish, French, Ukrainian and Russian. Three ways to use it What you get Account Desktop app The full editor on your machine, with a local MCP server at 127.0.0.1:7878 . Nothing leaves your computer. none Browser editor The same editor in a tab (WebGPU or WebGL). Switch on its MCP and your AI edits the tab's project. none Hosted connector Add https://mcp.3dneweraai.com/mcp to Claude or ChatGPT and design from the chat, with projects kept in your account. email sign-in The desktop app and the brow
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: 3d, 3d-modeling, ai, ai-agents, architecture, cad
+
+---
+
+### 🌟 [Backglance](https://github.com/Tomotsugu-dev/Backglance)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 302
+- **核心概述**: Local-first desktop activity tracker — see where your hours go, with on-device AI daily summaries and optional multi-device sync
+- **大概是做什么的**: Screen time for your computer, a Pomodoro timer that keeps you focused, and AI that sums up how you work. 简体中文 · 繁體中文 · English · 日本語 · Português · Español Interface Preview · App preview · Backglance's core interactions in 1 minute Daily stats · 24-hour stacked timeline × app / category rankings — see where today went at a glance App detail · Click any app to see what you were actually doing inside it Weekly stats · Your whole week at a glance Monthly stats · Daily activity bars with app / category rankings — see where this month's time really went Monthly breakdown · Time share by category, with totals, daily average, and change vs. last month AI daily report · A local or cloud model rolls up each segment of your day into a written report AI chat · Just ask, e.g. "How much time did I spend on X this month?" Multi-device sync · For people who use more than one computer - See where your time goes — Automatically records computer activity in the background and visualizes it in a range of charts, with statistics by activity category (such as entertainment or work) - AI daily report — A
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: activity-tracker, ai, cross-platform, daily-reports, llm, local-first
+
+---
+
 ## 🕔 2026-12-06 03:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 188 个候选项目中筛选出 6 个未推荐过的新项目。
