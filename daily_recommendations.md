@@ -1,3 +1,67 @@
+## 🕔 2026-12-06 03:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 188 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [open-artifacts](https://github.com/openartifactsai/open-artifacts)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 1,025
+- **核心概述**: 开放的、与代理和模型无关的工件，全部在本地保存为纯文件 - 编辑、评论和导出幻灯片、UI 设计、设计系统、白板、工作表、仪表板、文档和动作。
+- **大概是做什么的**: English · 简体中文 · 日本语 原名 baoyu-design 。该项目始于 baoyu-design（此处为旧 URL 重定向），它将 claude.ai 风格的 Artifact 类型作为每种类型的一项技能引入本地编码代理。 Open Artifacts 将它们重建为一种开放的、与代理无关的格式：一个本地守护程序、一个页面框架、一个 /open-artifacts 技能以及每个代理应用程序的插件。 Open Artifacts 允许任何编码代理制作人们可以打开、编辑和评论的内容，而不仅仅是文件。您向代理提供幻灯片、UI 设计、设计系统、白板、电子表格、数据仪表板、文档或动画短片。代理写入一个普通的文件文件夹。本地页面在真正的编辑器中打开它，您可以在其中修复标题、移动便签、留下评论和导出。然后“发送给代理”会将您的评论发送回代理的会话。 https://github.com/user-attachments/assets/0d141d5a-5176-4ddd-af0d-51c0df259363 一切都在您的计算机上运行。没有帐户，没有上传，没有特定型号或供应商。要求模型编写的页面或编辑器（对答案进行评分的测��、建议 fo 的表格）
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: agent-skills, ai-agents, artifacts, claude-artifacts, claude-code, claude-design
+
+---
+
+### 🌟 [dontbemichael](https://github.com/agentvivekkumar/dontbemichael)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 592
+- **核心概述**: 本地多代理工具可与您现有的 Claude Code 订阅配合使用，允许您运行代理办公室
+- **大概是做什么的**: 适合您的小型企业的人工智能办公室选择您的企业类型并选择您的团队。您的办公室经理迈克尔在您经营业务时负责管理办公室。每个团队成员都是一个人工智能代理，有明确的工作、自己的文件夹、自己的记忆。一切都在您的计算机上运行。与迈克尔交谈。剩下的就让办公室来做吧。告诉迈克尔你需要什么。他将工作交给负责的人，让团队保持运转，并且只给你需要的电话。 0.5.1 中的新增功能：WhatsApp Business。通过您自己的 Bird 帐户连接您的号码，团队成员就会阅读新的聊天记录并在“需要您”上建议回复。 - 每项工作都有一个邮箱 - 办公室的用途 Don't Be Michael 是一款桌面应用程序，可为您的企业运行一个由 AI 团队成员组成的小型办公室。每个团队成员都是 Claude Code 代理，具有特定的角色（财务、客户支持、销售、营销等）。迈克尔是办公室经理。你跟他说话。他安排工作，回答团队的问题，并且只为您提供需要您注意的决策。一切都在你的电脑上运行，按照克劳德计划，你已经
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agentic, agentic-ai, ai, ai-agents, ai-assistant, anthropic
+
+---
+
+### 🌟 [Membrick](https://github.com/RooAGI/Membrick)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 375
+- **核心概述**: 人工智能编码代理的持久记忆层——当前状态检索，知道什么仍然是真实的。克劳德代码、Codex、Gemini CLI。
+- **大概是做什么的**: 代理集成 · - MCP 注册表名称：mcp-名称：io.github.RooAGI/membrick Membrick：AI 编码代理的持久内存 每个代理都有一个内存。代币减少 75%。 8 条特工线束。 1 个共享项目内存。没有嵌入、数据库或 Membrick 是开源的、本地优先的 AI 代理内存，适用于 Claude Code、Codex、Gemini CLI、Antigravity、Muse Code、OpenClaw、Hermes 和 RooAGI AgentFlow。它会记住您的项目的决策、会话、文档和跨会话的代码，并为您的代理提供当前的答案，而不是过时的答案。一个内存，由每个代理共享，存储在您的项目本地。没有托管云，数据不会离开您的机器。问题：您的项目改变了主意，周一的文档说网关超时重试次数为 5。周五的文档说网关超时重试次数为 2。两者仍在存储库中，正常搜索返回其中之一，并让模型 Membrick 保留 2 作为当前答案，5 作为历史答案。这就是重点：记忆知道什么仍然是真实的。它适用于项目真相随时间变化的任何地方：架构决策、API 合同、配置值、运行手册、所有权、技术
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-memory, agents, agy, agy-cli, ai-agent, ai-memory
+
+---
+
+### 🌟 [berth](https://github.com/T-Crypt/berth)
+- **项目语言**: Go
+- **星标数量**: ⭐ 305
+- **核心概述**: Berth 是一个用 Go 编写的轻量级 GPU 资源管理器。它控制哪些应用程序可以访问您的 GPU、何时访问以及如何切换访问权限。
+- **大概是做什么的**: 快速入门  ·  工作原理  ·  安装  ·  网关  ·  Harbor  ·  文档  ·  路线图 Berth 使 PC 上的程序轮流使用 GPU 内存，这样它们就不会互相崩溃，并告诉您谁在占用它。 Berth 决定谁获得您的 GPU。聊天模型、图像管道、语音引擎、游戏和 GPU 应用程序会租用该卡而不是抢占它，因此其中两个永远不会同时加载并因内存不足错误而相互崩溃。 One Go 二进制文件，无需云帐户，无需安装其他任何东西。每个引擎都会向 berthd 请求卡：通过 berth run 、网关、ComfyUI 的 API 或游戏声明。当另一个引擎持有它时，Berth： 1. 按优先级对请求进行排队：hold、foreground、interactive、batch； 2.让持有人完成其回复或图像工作，然后将其卸载； 3. 等待驱动程序显示内存空闲； 4. 授予租约并启动下一个引擎，并等待请求流。时间线上的编号标记就是这四个步骤。在没有租约的情况下持有 VRAM 的进程显示为 stowawa
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: comfyui, golang, gpu, inference, llama-cpp, llama-swap
+
+---
+
+### 🌟 [floci-ui](https://github.com/floci-io/floci-ui)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 556
+- **核心概述**: 任何云。本地。 Floci 模拟器的 Web 控制台和 MCP 服务器：AWS、Azure、GCP 和 OCI。
+- **大概是做什么的**: 用于 Floci 模拟器的 Web 控制台和 MCP 服务器：手动或通过 AI 代理浏览和管理计算机上的 AWS、Azure、GCP 和 OCI 资源。 Floci UI 是构建在一组云适配器上的两部分： - 用于 Floci 本地模拟器的 Web 控制台。 - MCP 服务器 floci-mcp，通过一组工具为 AI 代理提供相同的覆盖范围。两者都不会模拟任何内容：API 将每个请求转换为针对您已运行的运行时的真正云 SDK 调用，并且仅显示它们返回的内容。没有演示行，没有模拟指标，真正的空状态。模拟器云端口 floci-az Azure 4577 floci-gcp GCP 4588 floci-oci OCI 4599 打开 http://localhost:4500 。其他运行它的方法 从 Floci 本身。 Floci 根据需要在 http://localhost:4566/ floci/ui 启动控制台（需要安装 Docker 套接字；请参阅 Floci 文档）。波德曼。 floci 安装主机容器套接字以启动 Lambda 和 Postgres 容器。默认情况下，docker-compose.yml 将主机 Docker 套接字映射到容器内的 /var/run/docker.sock，Podman 无法使用该套接字。在启动堆栈之前，将安装座指向 Podman 的 soc
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai-agents, aws, azure, cloud-console, devtools, docker
+
+---
+
+### 🌟 [Async](https://github.com/x-man-git/Async)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 475
+- **核心概述**: IDE，一种原生的 AI 编码工作区，将聊天、规划、代理执行和项目导航融合到统一的桌面体验中。
+- **大概是做什么的**: 开源、仅限代理的桌面工作区 — 代理、Git、终端和工作区工件位于一个位置。拥有您的 AI 工作流程：本地优先、BYOK 且完全可破解。 Async 是一个在 Electron + React 上从头开始构建的 AI 原生代理工作区。它不是 VS Code 分支 — shell 是以代理为中心的（差异和文件预览保留；没有 Monaco/IDE 编辑模式）。中心思想很简单：代理是重心，而不是固定在编辑器侧面的聊天面板。一切——工作区访问、工具执行、差异审查、终端操作——都围绕一个透明的思���→计划→执行→观察循环，您可以随时查看、引导和中断。 - Apache 2.0 • BYOK 模型 • 默认本地优先 - 代理优先循环 — 具有流参数卡（Read、Write、Edit、Glob、Grep、Shell 等）的自主多轮工具执行和敏感操作的批准门。 - 四种 Composer 模式 - 代理（全自动）、计划（先审阅，然后运行）、询问（只读问答）和调试（系统故障排除）。 - 团队模式——多代理协作
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-coding-assistant, ai-development-tools, code-editor, cursor-alternative, electron, llm
+
+---
+
 ## 🕔 2026-12-05 22:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 282 个候选项目中筛选出 6 个未推荐过的新项目。
