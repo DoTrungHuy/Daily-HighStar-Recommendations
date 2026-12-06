@@ -1,3 +1,67 @@
+## 🕔 2026-12-06 23:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 152 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [PiG](https://github.com/Pi-in-Go/PiG)
+- **项目语言**: Go
+- **星标数量**: ⭐ 940
+- **核心概述**: PiG（Go 中的 Pi）是上游 Pi 的忠实 Go 端口，Pi 编码代理背后的 TypeScript 代码库。它是奇偶校验绑定的翻译，而不是重写：上游行为是契约，Go 是实现语言。
+- **大概是做什么的**: PiG 是 Pi，是终端的最小且可扩展的编码代理，在 Go 中重建为一个本机二进制文件。该二进制文件不需要 Node.js。 Pi 的 TypeScript 扩展通过 PiG 的兼容运行时模块在 Node.js 22.13 或更高版本上运行，并且扩展 API 奇偶校验列出了差异。您还可以使用 Go、Rust、Python 或 Common Lisp 编写扩展，并将扩展、技能和提示捆绑到 Piglet 中：一个可以共享或构建到其自己的可执行文件中的命名代理。 PiG 是预稳定版 0.x 版本。核心路径通过配对奇偶校验场景���对 Pi 1.8.0 进行移植和检查；边缘情况仍在强化。请参阅端口状态和文件映射以了解当前范围和证据。如果 PiG 的行为与 Pi 不同，则要么是错误，要么是已记录的差异。 Windows 支持是预览版。在使用 Termux (arm64) 的 macOS、Linux 或 Android 上：在 Windows 上，在 PowerShell 中：使用 npm，在任何受支持的平台上：您还可以从 GitHub Releases 下载存档或从源代码构建。 pi-in-go.dev/install 涵盖了所有方法，包括更新和卸载。在所在目录启动PiG
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, ai-coding, ai-tools, go, golang, pi
+
+---
+
+### 🌟 [opengeniemaster](https://github.com/eust-w/opengeniemaster)
+- **项目语言**: Python
+- **星标数量**: ⭐ 507
+- **核心概述**: 开源体现代理框架：执行、反馈和持续改进
+- **大概是做什么的**: OpenGenieMaster 是面向持续多机器人作业的开源具身持续 Harness，是对智元 AGIBOT 于 2026-10-27 发布的具身 Agent 框架 GenieMaster 的独立开源复刻。 编码 Agent（Claude Code、Codex 或内置的 Claude Agent）通过 EEP（Embodied Execution Protocol，具身执行协议） 调用机器人能力、下发多模态引导、读取物理反馈、跨中断续接任务，并把作业经验反思进长期记忆——整个过程不改动策略权重。EEP 以 MCP 服务器 的形式提供，任何支持 MCP 的编码 Agent 都可以直接接入。 独立项目。 本项目由社区维护，与智元 / AGIBOT 无隶属、授权或合作关系。GenieMaster 官方代码在本文撰写时尚未发布（项目主页标注 “Coming soon”），本仓库依据官方项目主页、论文图表和公开报道复刻其设计；协议的线格式、默认值和错误码均为本项目自定， 不保证与官方实现兼容 。详见 调研纪要。 - 零依赖 ：核心是纯 Python 3.10+ 标准库实现，无需训练或分发任何策略、模型权重，装个 Python 就能跑。 - EEP over MCP ：具身能力、多模态引导、物理反馈与任务连续性，通过 stdio 以 MCP 工具的形式对外暴露。 - 任务连续性 ：工作项与机器人绑定，带依赖与手持物；中断的任务暂停后，从下一个未完成步骤续做，支持机队派工与交接。 - 共享准入 ：每个请求都经过安全联锁——机器人已停止、标定失效、依赖未完成、或检测到有人进入工作区，都会被拒绝。 - 记忆与反思 ：执行记录被反思进版本化的长期记忆（可 diff / 回滚），策略权重保持不变。 - 回归可测的仿真器 ：语义多机器人仿真器显式建模七类失败机制，复现论文的五类实验。 逐项对照与设计取舍见 docs/architecture.md，协议规范见 docs/eep-spec.md。 演示会在仿真便利店里重复执行补货任务，每轮结束后反思。学到的经验里有两条对应 GenieMaster 主页公开的案例：价签遮挡导致头部相机找不到小挂钩（改用腕部相机近距离定位）、夹爪在回撤时松开（运输途中保持闭合）。在本仓库里，它们是由执行记录经反思、准入后 自动学到 的。 ogm bench 在内置的语义仿真器里复现论文的五类实验，仿真器显式建模了价签遮挡、相似商品、新品、回撤时夹爪松脱、人员闯入、动作服务宕机、远距离判据误判七类失败机制。 总体成功率与任务完成度 （6 个任务，每方法 100
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: agent-harness, ai-agents, continual-learning, embodied-ai, mcp, model-context-protocol
+
+---
+
+### 🌟 [FCaptcha](https://github.com/WebDecoy/FCaptcha)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 305
+- **核心概述**: 自托管、隐形验证码，可检测驱动真实浏览器的人工智能代理。 GDPR、WCAG 2.2 AA 和 EAA：无 Cookie、无第三方数据共享、无视觉或音频拼图。 CI 中执行了误报预算。工作证明、Turnstile 和 reCAPTCHA 的插入。
+- **大概是做什么的**: 具有可审核机器人和浏览器自动化信号的开源验证码 - 无需图像拼图。尝试现场演示 · 产品概述 想要查看哪些机器人访问您的整个网站？创建一个免费的 WebDecoy 帐户。您不需要帐户来自行托管 FCaptcha。 FCaptcha 是一个自托管的验证码，适用于传统机器人、无头浏览器、自动化框架和浏览器驱动的人工智能代理。它将工作证明与环境和交互证据相结合，公开每个评分原因，并发布用于决定什么是安全运输的基准跟踪。 60 秒内试用演示页面现在位于 http://localhost:3000/demo/ 。同一页面托管在 https://webdecoy.com/product/fcaptcha-demo/ 。默认情况下，其可选的检测研究贡献处于关闭状态，并且需要在每次页面加载时明确选择加入。表单值不会发送到 FCaptcha 或与研究样本一起保留。 2. 将小部件添加到表单中 访问者通过后，令牌将作为 fcaptcha token 与表单一起发布。 3. 使用您已对 Turnstile、reCAPTCHA 或进行的调用来验证后��的令牌
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent-detection, ai-agents, ai-bot-detection, anti-bot, behavioral-analysis, bot-detection
+
+---
+
+### 🌟 [DataPup](https://github.com/DataPupOrg/DataPup)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 312
+- **核心概述**: 一个现代的、人工智能辅助的、跨平台的数据库客户端——免费
+- **大概是做什么的**: 一个现代的、人工智能辅助的跨平台数据库客户端。 DataPup 是一个开源数据库客户端，旨在使数据库管理变得直观和愉快。凭借人工智能支持的查询帮助和美观、易于访问的界面，它是开发人员真正想要使用的数据库工具。 - ClickHouse - 全面支持优化的查询执行 - PostgreSQL - 全面支持世界上最先进的开源数据库即将推出（两周内推出） - MySQL - 与 MySQL 和 MariaDB 完全兼容 - SQLite - 用于开发和测试的本地数据库支持 - npm、yarn 或 pnpm 1. 安装依赖项： 2. 在开发模式下运行： 3. 为生产构建： 4. 创建可分发：我们喜欢您的意见！查看我们的贡献指南以开始使用。如果您发现 DataPup 有用，请考虑在 GitHub 上给它一个星！该项目已获得麻省理工学院许可 - 您可以随心所欲地使用它！有关详细信息，请参阅许可证文件。 - 使用 Electron 构建 - 由 Radix UI 提供支持的 UI - 由 LangChain 提供支持的人工智能辅助 有疑问吗？提出问题或联系社区！用��制作
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, clickhouse, clickhouse-database, database, desktop-app, electron-app
+
+---
+
+### 🌟 [red](https://github.com/codersauce/red)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 300
+- **核心概述**: :memo: Rust 中类似 Vim 的模态文本编辑器
+- **大概是做什么的**: Vim 风格的终端编辑器，您的编码代理通过您的编辑器进行工作。 Vim 肌肉记忆、编辑器感知代理、集中内联辅助和现代代码智能集成在一个独立的 Rust 二进制文件中。红色无需配置即可工作。可选的代理窗格可以使用 Codex 或 Claude Code。当前记录的版本是直接从此存储库运行 Red：要在您的配置文件中安装 red-editor 命令，请运行 nix profile add github:codersauce/red 。该 Flake 支持 x86-64 Linux、ARM64 Linux 和 Apple Silicon macOS。运行 red-editor 打开编辑器。使用 scoop update red-editor 进行升级。安装程序选择正确的 macOS 或 x86 64 glibc Linux 存档，验证其发布的 SHA-256 校验和，安装到 /.local/bin ，并运行 Red 的内置自检。对于本机 x86-64 Linux 软件包，请从包含它的 Red 版本下载 DEB 或 RPM，然后使用适合您的发行版的命令安装下载的文件：这两个软件包都提供 red-editor 命令。 PowerShell 安装程序验证版本校验和，安装到 %LOCALAPPDATA%\Programs\Red\bin
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, code-editor, coding-agent, cross-platform, developer-tools, git
+
+---
+
+### 🌟 [open-robotics-plugin](https://github.com/eust-w/open-robotics-plugin)
+- **项目语言**: Python
+- **星标数量**: ⭐ 301
+- **核心概述**: 适用于 Claude Code、Antigravity、Codex、Gemini CLI、Cursor 等的机器人代理技能（MuJoCo、感知、规划、sim2real、bring-up）。改编自 google-deepmind/robotics-antigravity-plugin (Apache-2.0)。
+- **大概是做什么的**: 教任何编码代理进行机器人技术。 MuJoCo 模拟、感知、运动规划、模拟到真实检查和机器人启动，通过一个命令安装到您已使用的代理中。快速启动 · 适用于 · 展示 · 里面有什么 · 安全 · 中文 MuJoCo 模拟，打包示例控制器，每个面板一集，速度约为 2.4 倍。这里没有任何东西在真正的机器人上运行。 Google DeepMind 发布了一套强大的反重力机器人技术（robotics-antigravity-plugin，Apache-2.0）。这些技能是普通的 SKILL.md 文件夹加上 Python，因此它们并不真正依赖于一种工具。该项目是缺少的适配器层： - 一个源，十个目标。同样的技能也出现在 Claude Code、Codex、Gemini CLI、Cursor、Windsurf、Cline、Copilot、任何读取 AGENTS.md 的内容、Antigravity 本身以及 ChatGPT 捆绑包中。 - 默认情况下安全。真正的机器人安全规则会随着每次安装而变化，卸载会准确删除添加的内容。 - 已测试，有收据。技能在模拟中端到端运行；故障被追踪到根本原因并发送给上游。参见展示。社区项目
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-skills, ai-agents, claude-code, codex, cursor, gemini-cli
+
+---
+
 ## 🕔 2026-12-06 13:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 196 个候选项目中筛选出 6 个未推荐过的新项目。
