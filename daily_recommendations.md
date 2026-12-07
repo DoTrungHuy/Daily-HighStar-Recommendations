@@ -1,3 +1,67 @@
+## 🕔 2026-12-07 04:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 272 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [claude-scholar](https://github.com/Galaxy-Dawn/claude-scholar)
+- **项目语言**: Python
+- **星标数量**: ⭐ 6,159
+- **核心概述**: 用于学术研究和软件开发的半自动化研究助理。支持 Claude Code、Codex CLI、Kimi Code CLI 和 OpenCode 的构思、编码、实验、写作和出版。
+- **大概是做什么的**: 语言：英语 中文 日本语 支持平台：Claude Code Codex CLI Kimi Code CLI OpenCode 用于学术研究和软件开发的半自动化研究助手，特别适合计算机科学和人工智能研究人员。支持 Claude Code、Codex CLI、Kimi Code CLI 和 OpenCode，涵盖文献综述、编码、实验、报告、写作和项目知识管理。分支注释：主要分支是 Claude Code 工作流程。如果您使用 Codex CLI，请参阅 codex 分支。如果您使用 Kimi Code CLI，请参阅 kimi 分支。如果您使用 OpenCode，请参阅 opencode 分支。赞助商说明 OfoxAI：用于研究、编码和写作的模型 API：使用一个 API 密钥访问 Claude、GPT、Gemini 和 DeepSeek 文本模型，用于文献阅读、实验代码和学术写作。图像、视频和语音模型也可用于研究演示和交流。感谢APIMart对本项目的赞助！ APIMart 是一个用于 AI 图像和视频生成的低成本 API 平台 — GPT-Image-2 每张图像 0.006 美元起，每美元可生成 160 多张图像。一个异步 API 涵盖 b
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: academic-research, ai-agents, claude, claude-code, codex-cli, developer-tools
+
+---
+
+### 🌟 [MCP-SuperAssistant-G](https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 569
+- **核心概述**: 通过 MCP 将 Gemini Web 和 Google AI Studio 转变为本地编码代理 — 自动读取/编辑本地项目、运行命令和循环工具调用。增强型 MCP SuperAssistant 分支，支持 WebCodex 和 RTK。
+- **大概是做什么的**: MCP SuperAssistant G 把 Google AI Studio 与 Gemini 网页版订阅变成一个免 API 账单焦虑的本地 AI 编程助手——自动完成「多轮读码 / 搜码 → 改文件 → 跑构建与测试 → 回传结果」的完整闭环。 下载最新 Chrome 扩展（.zip） 本项目支持并认可 LINUX DO 社区，感谢社区为开发者提供分享和交流的空间。 LINUX DO 社区 - 为什么选择 MCP SuperAssistant G 为什么选择 MCP SuperAssistant G MCP SuperAssistant G 是一款社区增强版 Chrome 扩展（基于 原版 MCP SuperAssistant v0.7.3），把已有的大模型订阅直接接到本地项目上。三条核心价值： 1. 零 API 账单焦虑，直连顶级长上下文模型。 复用 Google AI Studio 免费额度，或直接使用你已订阅的 Gemini 网页版额度，无需另行购买 API。内置 Compact 精简工具说明控制上下文，并可选开启 RTK 压缩冗长终端输出（对搜索、测试、构建等高噪声命令输出可显着减少上下文占用，见 RTK GUIDE.md）。 2. 为 Gemini 与 AI Studio 打磨的免手多轮闭环。 支持并发与超过 60 秒的慢工具合批，修复跨轮重复调用与自动发送卡住，拦截历史对话回放，切换会话即隔离旧结果，并在输入框编辑草稿时立即中止自动发送。 3. 零构建 .zip 安装，兼容任意 MCP 服务器。 解压 .zip 后在 Chrome 直接加载，无需 Git 或 pnpm 源码构��；内置 Windows / macOS 一键启动脚本打通 WebCodex，同时兼容标准 MCP 服务器。 场景 / 体验 手动复制粘贴 MCP SuperAssistant G 多轮与并发工具调用 每步都要手动搬运，慢且易错 等齐本批工具（含 60 秒慢调用）后合并发出一条结果，自动闭环 刷新或浏览历史对话 完全依赖手动重发 拦截历史回放与旧卡重挂，切换会话即取消旧结果 Token 与上下文成本 每轮重复发送完整指令 Compact 精简指令 + 可选 RTK 压缩冗长命令输出 本地化、AI Studio Build/Apps 与安装体验 — 中英双语界面、支持 AI Studio Build/Apps、下载 .zip 免构建加载 1. 前往 GitHub Releases 下载最新版本的 mcp-superassistant-g-vX.Y.Z-chrome.zip （W
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai-agent, aistudio, argon, assistant, carbon, chrome-extension
+
+---
+
+### 🌟 [openbrowser-ai](https://github.com/billy-enrizky/openbrowser-ai)
+- **项目语言**: Python
+- **星标数量**: ⭐ 302
+- **核心概述**: OpenBrowser 是一个智能浏览器自动化框架。它将直接 CDP 通信与 CodeAgent 架构相结合，其中法学硕士编写在持久命名空间中执行的 Python 代码，以自主导航、交互并从网页中提取信息。
+- **大概是做什么的**: AI 浏览器自动化，由代码提供支持。托管版本中提供了用于保存 cookie 和计划任务的云仪表板。加入等待名单以抢先体验：https://openbrowser.me：https://github.com/user-attachments/assets/b17f97f3-f9f8-4707-8e39-abbbbe1a693b 自动化沃尔玛产品抓取： https://github.com/user-attachments/assets/c517c739-9199-47b0-bac7-c2c642a21094 OpenBrowserAI 自动航班预订： https://github.com/user-attachments/assets/632128f6-3d09-497f-9e7d-e29b9cb65e0f OpenBrowserAI 自动表格填写： https://github.com/user-attachments/assets/16f7ef1a-beb1-45e2-a733-9592536e0ef7 使用 CodeAgent 和 CDP（Chrome DevTools 协议）的 AI 驱动的浏览器自动化 OpenBrowser 是一个智能浏览器自动化框架。该框架将直接 CDP 通信与 CodeAgent 架构相结合。在该架构中，LLM 编写在持久命名空间中运行的 Python 代码。该代码自动导航、与网页交互并从网页中提取信息。 - 3.1。快速安装（macOS / Linux）- 3.2。快速安装（Windows PowerShe
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-skills, ai, ai-agents, ai-browser, ai-browser-automation, artificial-intelligence
+
+---
+
+### 🌟 [dembrandt-skills](https://github.com/dembrandt/dembrandt-skills)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 254
+- **核心概述**: 高级用户体验和设计系统知识经过打包，以便您的人工智能代理自动应用。
+- **大概是做什么的**: 企业用户体验秘密现已内置到您的 AI 代理中。您的代理只需几秒钟即可编写组件。它不知道模态应该是抽屉，也不知道它选择的灰色无法形成对比。这些技能带有这样的判断：该做什么，否则会做什么。适用于 Claude Code、Cursor、Codex、GitHub Copilot 以及任何读取 Open Agent Skills 格式的代理。技能仅在提示需要时才会加载，因此——一切都不需要花费任何成本。 --为每个项目全局安装。 45 项技能中有 43 项仅适用于安装。两个读取实时站点并需要引擎。安装是副本：运行 npx Skills update --discover 以获取后来的更改和此后添加的技能。然后尝试一下。打开一个 UI 文件并询问您的代理：在 Claude Code 上，插件是更短的路线：它携带技能并一次性注册 dembrandt MCP 服务器。它不会获取浏览器：在第一次提取之前运行 npx dembrandt install-browser 一次。其他人都使用上面的 npx 技能。 npx 行进入终端； /plugin 行是在 Claude Code 中输入的。 Claude Code 关闭市场自动更新功能
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: accessibility, agent-skills, ai-agents, claude-code-skills, claude-skills, codex
+
+---
+
+### 🌟 [MailX](https://github.com/GuqierMcl/MailX)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 231
+- **核心概述**: 本地优先、人工智能原生电子邮件客户端——轻量、快速，旨在轻松整合您的所有收件箱。
+- **大概是做什么的**: 本地优先、人工智能原生电子邮件客户端——轻量、快速，旨在轻松整合您的所有收件箱。网站·文档·发布统一收件箱，可靠发送 - 每个帐户，一个收件箱 - 添加任意多个邮箱并一起阅读。 Gmail、iCloud、Outlook、Microsoft 365、自托管 Exchange、QQ 邮箱和 163 开箱即用；可以手动添加任何其他 IMAP/SMTP 服务器。 - 快速且轻量级 - 基于 Rust 核心和系统 WebView 构建，没有捆绑的浏览器引擎。 MailX 直接打开本地缓存的邮件，无需等待网络。 - 值得信赖的书写和发送方式 — 专用的编辑器窗口支持富文本、附件、粘贴屏幕截图和连续草稿保存。发送通过队列，具有可选的撤消功能、对符合条件的失败自动重试以及防止重新发送服务器可能已接受的邮件。 - 在家里的桌面上 — IMAP IDLE 用于提示收件箱更新、新邮件通知、应用程序图标上的未读徽章、后台操作、登录时启动、应用程序内更新、浅色/深色主题和英语/中文
+- **有什么用**: 适合学习 MCP / 工具调用 / 上下文扩展相关生态，也可以作为 AI 工具接入的参考项目。
+- **技术标签**: ai, cross-platform, desktop-app, email, email-client, imap
+
+---
+
+### 🌟 [AIBridge](https://github.com/liyingsong99/AIBridge)
+- **项目语言**: C#
+- **星标数量**: ⭐ 230
+- **核心概述**: AI Unity 开发工具，将项目本地工作流程、AIBridge 技能、CLI 和运行时工具、代码索引、视觉验证、输入模拟、播放器调试和 AI 工具集成结合到围绕 Unity 项目的一个实际循环中
+- **大概是做什么的**: 让您的 AI 助手直接在 Unity 中开发、测试和调试您的项目。 AIBridge 将 Codex、Claude Code、Cursor 和其他 AI 工具连接到 Unity。用自然语言描述任务，让您的助手检查场景、编辑预制件、编译代码、运行测试，并使用日志、屏幕截图和运行时数据检查结果。你可以做什么 · 好处 · 快速入门 · 常用 API · 实例 · 可选工具 场景 支持的任务 日常编码 编辑后在 Unity 中编译、检查错误并运行测试 场景和资源编辑 查找资源、检查层次结构和组件、调整属性、批量检查或编辑预制件 UI 交互测试 在播放模式下单击、拖动和长按；捕获屏幕截图或 GIF 以检查行为 移动设备和玩家调试 连接到正在运行的游戏以读取日志、检查状态、捕获屏幕截图和示例性能 重复性任务自动化 批量处理对象和资产并结合手动操作 自定义开发工具 执行临时 C 代码以进行项目特定的编辑和诊断 - 更少的手动操作
+- **有什么用**: 适合学习 MCP / 工具调用 / 上下文扩展相关生态，也可以作为 AI 工具接入的参考项目。
+- **技术标签**: cli, gamedev, harness, mcp, unity, unitymcp
+
+---
+
 ## 🕔 2026-12-06 23:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 152 个候选项目中筛选出 6 个未推荐过的新项目。
