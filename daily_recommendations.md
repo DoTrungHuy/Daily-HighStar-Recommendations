@@ -1,3 +1,67 @@
+## 🕔 2026-12-07 19:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 288 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [yoyo-evolve](https://github.com/yologdev/yoyo-evolve)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 1,932
+- **核心概述**: 一个公开发展自己源代码的编码代理——第一天就有 200 行 Rust，自代理编写和测试门控以来的每次提交。
+- **大概是做什么的**: yoyo：一种自我进化的编码代理 200 行 Rust。零人类代码。一条规则：进化或死亡。 yoyo 读取自己的源代码，选择需要改进的内容，实现它，运行测试并提交 - 每隔几个小时，自行进行。 180 天后：158,000 多行代码、5,400 多个测试、94 个源文件。适用于您的终端的免费开源编码代理。它导航代码库、进行多文件编辑、运行测试、管理 git、了解项目上下文以及从故障中恢复——所有这些都来自具有 100 多个斜线命令的流式 REPL。没有人编写它的代码。没有路线图告诉它要做什么。它自己决定。整个历史记录都在 git log 和日志中。实时观看 yoyo 的演变： 最新期刊 Journals/JOURNAL.md 学到了什么 Memory/activelearnings.md Family lineage LINEAGE.md Portable state (GASP) yoyo-gasp — 在任何运行时克隆 + 折叠以恢复 yoyo Evolution 运行 GitHub Actions 社交会话 GitHub Actions Journey 网站 yologdev.github.io/yoyo-evolve 启动 GitHub 讨论以进行对话，或打开 GitHub错误和功能请求的问题。标签 它的作用 ---
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent, agent-loop, agi, octopus, rust, self-evolving
+
+---
+
+### 🌟 [weavon](https://github.com/weavon/weavon)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 874
+- **核心概述**: 安全 Rust 中的直接 Pandoc 3.14 替换。 56 种输入和 83 种输出格式、Lua 5.4、citeproc、内置 PDF 引擎、RAG chunker、diff、lint 和 WebAssembly。
+- **大概是做什么的**: 将 Pandoc 3.14 嵌入到一个 9.00 MB Rust 二进制文件中，具有不需要 TeX 的内置 PDF 引擎。网站 · Playground · 基准 · 兼容性 · 安装 · 本机功能 · 集成 · 文档 Weavon 是一个用 Rust 编写的快速、单二进制文档转换器和发布工具。它将 Markdown、Word、HTML、LaTeX、PDF 和数十种其他格式相互转换，并且可以作为 Pandoc 3.14 的直接替代品。在本机模式下，它读取 56 种格式并写入 83 种（Pandoc 3.14 兼容模式下为 52 种和 77 种）。 v0.3.0 版本今天上线。它与 Pandoc 3.14 的 66,119 个基线测试单元中的 66,073 个匹配（99.93%，有 65,958 字节相同和 0 回归）。其余 46 个单元中的每一个（另外 0.07%）都是故意的差异，Weavon 忽略了 GPL 许可的 Pandoc 文件或返回干净的结果，而不是重现上游 Haskell 崩溃或堆栈跟踪。以 pandoc 形式运行二进制文件（或传递 --compat=pandoc-3.14 ）以镜像 Pandoc 3.14，或以 we​​avon 形式运行以解锁本机功能，例如内置 PDF 引擎，无需 TeX、HTML 书籍、RAG 分块、语义差异
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: better-pandoc, citeproc, document-converter, docx, drop-in-replacement, epub
+
+---
+
+### 🌟 [Houdini-Agent](https://github.com/Kazama-Suichiku/Houdini-Agent)
+- **项目语言**: Python
+- **星标数量**: ⭐ 375
+- **核心概述**: SideFX Houdini 和 Unreal Engine 的 AI 代理：描述场景，构建节点网络，编写 VEX，渲染，检查结果并修复它。
+- **大概是做什么的**: 在 SideFX Houdini 和虚幻引擎内工作的 AI 代理。描述你想要的场景。它构建节点网络、编写 VEX、渲染、查看结果并修复问题。网站 · 下载 · 社区 · 快速入门 · English 一个请求，一个四阶段的山谷场景：地形、道路、村庄、水、电线和森林，在实时 Houdini 会话中构建和检查。首先计划 计划模式会询问需要了解的内容，起草阶段和步骤，并在确认后运行它们。使用 Meshy 生成 3D 资产概念图像、图像至 3D、重新纹理、装备和动画，然后导入到场景中���您可以阅读的网络 每个阶段都经过命名、分组并分为多个层，您可以一次检查一个层。从上面演示中的场景渲染真实节点网络创建、连线和编辑节点，编写 VEX 和 Python，保存 HDA。每个更改都可以保留或撤消。虚幻引擎插件 驱动正在运行的 UE 编辑器：景观、PCG、世界分区、序列器、蓝图、Niagara。检查自己的工作捕获视口，读取错误和烹饪时间，并在报告返回之前修复问题
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: 3d, ai-agent, claude, gamedev, houdini, llm
+
+---
+
+### 🌟 [qelectrotech-source-mirror](https://github.com/qelectrotech/qelectrotech-source-mirror)
+- **项目语言**: C++
+- **星标数量**: ⭐ 664
+- **核心概述**: 主 QET 存储库、Bugtracker：https://q electrotech.org/bugtracker/ 每晚 Windows 构建：https://q electrotech.github.io/q electrotech-source-mirror/
+- **大概是做什么的**: QElectroTech，简称 QET，是一个自由开源桌面应用程序，用于创建图表和原理图。该软件主要用于创建电气文档，但也可用于绘制任何类型的图表，例如气动、液压、流程工业、电子等领域的图表......一般来说，QET 是一款专注于原理图绘制功能的 CAD/CAE 编辑器。这意味着没有嵌入式模拟或计算功能，并且不打算实现它们。开发人员的主要目标是提供一个自由、易于使用且有效的原理图绘制软件。当前稳定版本为0.100，于2026年1月25日发布。一旦正式发布，稳定版本就一直被冻结，不再开发。开发版本（当前为 0.100.1 或 0.200.0，如果基于新的 Qt6 端口）中进一步进行了新功能、错误和问题修复，也可以下载。想要测试并从最新软件实施中受益的用户应该使用该开发
+- **有什么用**: 适合学习 MCP / 工具调用 / 上下文扩展相关生态，也可以作为 AI 工具接入的参考项目。
+- **技术标签**: ai, cross-platform, diagram-editor, diagram-editors, electrical-cad, electrical-engineering
+
+---
+
+### 🌟 [designtaste](https://github.com/ethanplusai/designtaste)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 201
+- **核心概述**: 精心策划的网站设计灵感库、为 AI 代理开放零身份验证 MCP 服务器以及可共享的情绪板列表。
+- **大概是做什么的**: Your agent designs from real inspiration, not from its own defaults. DesignTaste 包括两件事：设计品味技能，它使 Claude Code、Codex、Cursor 和其他代理从真实的网站开始，按照优秀设计师的方式进行设计； and the inspiration library it draws from, 274+ hand-picked sites in an open gallery and MCP server. Or in Claude Code: /plugin marketplace add ethanplusai/designtaste , then /plugin install design-taste@designtaste .然后要求设计，或输入 /design-taste 。 The design-taste skill Ask an agent to design a page and it designs from memory: an average of every site it has seen. That is why AI-made sites all look alike, with the same font, the same purple gradient and the same centered hero. Telling it "make it modern" or "make it clean" doesn't help, because adjectives just point back at that average. Designers with taste don't work from a blank page. They collect work they admire, study exactly how it is built, get close to it, and then make it their own. The design-taste skill makes your agent work the same way.每一个设计决策的到来
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai-agents, chatgpt, claude-code, codex, curated-list, cursor
+
+---
+
+### 🌟 [awesome-mcp-servers](https://github.com/ever-works/awesome-mcp-servers)
+- **项目语言**: 多语言
+- **星标数量**: ⭐ 142
+- **核心概述**: 最佳 MCP 服务器精选列表，包含顶级解决方案、库、工具等。 - https://mcpserver.ever.works
+- **大概是做什么的**: 最佳 MCP 服务器精选列表，包含顶级解决方案、库、工具等。该目录是使用 Ever Works Directory Builder 平台构建和维护的。该面向公众的网站基于开源目录网站模板。 184 个类别 4,301 项。完整列表对于一个 GitHub 页面来说太大，因此每个类别都有自己的页面。您还可以浏览和搜索 mcpserver.ever.works 上的所有内容。 - 云和 DevOps MCP 服务器 (140) - MCP 服务器目录列表 (36) - 开发人员工具和 IDE MCP 服务器 (226) - AI 集成 MCP 服务��� (171) - 数据库和消息传递 MCP 服务器 (224) - MCP 目录和注册表 (13) - Api 集成 MCP 服务器 (134) - 数据分析和探索 MCP 服务器 (85) - 消息传递MCP 服务器 (97) - 商务 MCP 服务器 (293) - 项目管理 MCP 服务器 (78) - 医疗保健和生物技术 MCP 服务器 (6) - MCP 目录和市场 (4) - 安全证明 MCP 服务器 (48) - Web 搜索 MCP 服务器 (94) - Mcp 中间件编排 (56) - 媒体处理 MCP 服务器 (79) - 存储库代码分析
+- **有什么用**: 适合学习 MCP / 工具调用 / 上下文扩展相关生态，也可以作为 AI 工具接入的参考项目。
+- **技术标签**: ai, awesome, awesome-list, awesome-lists, lists, mcp
+
+---
+
 ## 🕔 2026-12-07 04:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 272 个候选项目中筛选出 6 个未推荐过的新项目。
