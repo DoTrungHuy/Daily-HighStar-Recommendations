@@ -1,3 +1,67 @@
+## 🕔 2026-12-08 05:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 157 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [twitter-cli](https://github.com/jackwener/twitter-cli)
+- **项目语言**: Python
+- **星标数量**: ⭐ 3,051
+- **核心概述**: A CLI for Twitter/X — feed, bookmarks, and user timeline in terminal
+- **大概是做什么的**: A terminal-first Twitter/X CLI for humans and AI agents (Claude Code, Cursor, MCP): read timelines, bookmarks, search, articles, and post without API keys — structured YAML/JSON output with browser cookie auth and TLS fingerprint impersonation. Install: uv tool install twitter-cli . Sponsored by Swiftproxy — residential rotating proxies for web scraping, automation and AI agents. Sponsored by NiuProxy — NiuProxy Plus: 100TB $0.20/GB, 10TB $0.25/GB. PAY2: 10% off recharges. Promo: Nov 19–Dec 19, 2026. - xiaohongshu-cli — Xiaohongshu (小红书) CLI for notes and account workflows - bilibili-cli — Bilibili CLI for videos, users, search, and feeds - discord-cli — Discord CLI for local-first sync, search, and export - tg-cli — Telegram CLI for local-first sync, search, and export - Timeline: fetch for-you and following feeds - Bookmarks: list saved tweets (with --cursor pagination and bookmark folders) - Explore News: fetch personalized stories from Explore News ( twitter news ) - Search: find tweets by keyword with Top/Latest/Photos/Videos tabs and advanced filters - Tweet detail: view a twee
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, automation, claude-code, cli, developer-tools, mcp
+
+---
+
+### 🌟 [openlit](https://github.com/openlit/openlit)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 3,140
+- **核心概述**: Open-source intelligence layer for AI ROI: OpenTelemetry-native AI agent & LLM observability with evals, guardrails, prompt management, cost & GPU monitoring. Self-host free.
+- **大概是做什么的**: Same Agent, Smaller Bill! Trace, evaluate, guard, and improve AI agents and coding agents with OpenTelemetry. Agent observability · Evals · Guardrails · Prompt management · Cost & GPU monitoring · Self-host free (Apache 2.0) ⭐ Star &nbsp;&nbsp;&nbsp;&nbsp; 🚀 Quickstart &nbsp;&nbsp;&nbsp;&nbsp; Website · Documentation · Quickstart · Compare · Join Slack OpenLIT is an open-source intelligence layer for AI ROI , built as an AI agent and LLM observability platform on OpenTelemetry. It gives teams OpenTelemetry-native tracing, evaluations, guardrails, prompt and context management, and cost and GPU monitoring for the harness around their AI agents and coding agents, so every agent failure can be traced, scored, and turned into a harness fix. OpenLIT is free to self-host under Apache 2.0 and works with any model, framework, or harness: Claude Code, Codex, Cursor, OpenAI Agents SDK, LangGraph, CrewAI, and 70+ more integrations. What is agent harness engineering? An AI agent is a model plus a harness . The harness is everything except the model: tools, context, prompts, memory, hooks, guard
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-harness, agent-harness-engineering, ai-agents, ai-engineering, ai-observability, claude-code
+
+---
+
+### 🌟 [gentle-shell-gpui](https://github.com/Gentleman-Programming/gentle-shell-gpui)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 448
+- **核心概述**: Gentle Shell desktop app: a native Rust + GPUI workspace for AI coding agents, with tiling panes, terminals, Git, generative UI and an in-app browser. macOS, Windows and Linux. Powered by Gentle AI and Organic Driven Development (ODD).
+- **大概是做什么的**: The Gentle Shell desktop app: a native workspace for AI coding agents, with your terminals, files, Git and previews in one window. Your agents shouldn't live in a scrollback. gentle-shell-gpui gives Gentle Shell a native desktop home, built in Rust with GPUI . Your agents, terminals, files and previews in one native window. https://github.com/user-attachments/assets/d13d60f2-48e3-414a-8bb4-4af1ef76e45e The launch video: 84 seconds through every part of the app. A new agent tab, ready for your first message. A new agent tab, ready for your first message. If the app made your agents easier to lead, a star helps other people find it. BUILT ON GENTLE SHELL &nbsp;·&nbsp; Native Rust + GPUI &nbsp;·&nbsp; AI coding agents &nbsp;·&nbsp; Workspaces and panes &nbsp;·&nbsp; Generative UI &nbsp;·&nbsp; macOS, Windows, Linux No investors and no paywalls: the Gentleman Programming tools are funded by the people who use them. Donations through GitHub Sponsors go straight into maintenance and new features. Can't donate? A ⭐, a bug report or a pull request helps too. One Gentle Shell per tab — The ap
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-harness, ai-agents, ai-coding, ai-coding-agent, coding-agents, desktop-app
+
+---
+
+### 🌟 [omp-studio](https://github.com/the-snowpear/omp-studio)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 301
+- **核心概述**: Desktop GUI & arrangeable workbench for oh-my-pi (omp) AI coding agent — multi-window chat, subagents, Git, terminal, browser, computer use, MCP & SSH (Windows, macOS, Linux) | oh-my-pi 桌面工作台
+- **大概是做什么的**: Desktop GUI &amp; arrangeable workbench for oh-my-pi ( omp ) AI coding agent Windows · macOS · Linux 桌面工作台 — 多窗口对话、子 Agent、Git、终端、浏览器、电脑操作、MCP 与 SSH &nbsp;·&nbsp; 窗口化工作台 &nbsp;·&nbsp; Web 工作台 &nbsp;·&nbsp; 从源码运行 &nbsp;·&nbsp; English OMP Studio 是 oh-my-pi（ omp ）AI Coding Agent 的跨平台桌面 GUI 与可视化工作台（支持 Windows、macOS 与 Linux）。它基于 Electron 与 React，将多会话并行对话、审批、子 Agent、Git / Worktree、文件、终端、托管浏览器、电脑操作（Computer Use）、MCP / Skills 与模型配置放进同一扇窗口，通过类型化的 Studio Bridge 直接对接 Runtime，不解析 TUI 文本或 ANSI 输出，也不模拟按键。 工作台里的对话和工具都可以拖成窗口、吸附分屏、停到任意一侧，或钉成独立系统窗口。 你可以同时开几场对话，每场各带自己的工具。 ▲ 拖动顶栏打开浮窗，用布局选择器放到左半屏，再从侧栏拖入两场对话，分别吸附到右上和右下（预览模式录制） 0.2.15 升级 OMP 19.4.3，带来即时新对话草稿、分类引用与长文本粘贴、秘密输入、定时提示、会话采样与账户固定，以及 GitLab 阅读和项目迁移；完善模型配置、MCP、技能来源、图片编辑与诊断。内置 Runtime 为 19.4.3-studio.1 。 GitHub Release · 详细发布说明 对话、工具和网页使用同一套窗口：浮动、吸附、分屏、成组、最小化，或钉成独立系统窗口。布局在重启后恢复。 界面通过 query / command / event 与 Runtime 通信。Renderer 拿不到 token、进程句柄或本机路径；未知写操作一律失败关闭。 Git / Worktree、文件、终端、托管浏览器、电脑操作、SSH / WSL 2 工作区、局域网手机访问、Time Travel、BTW、评测与语音输入都在工作台内，不必在 TUI 和一堆网页之间切换。 三场对话各占一块区域。左边正在运行命令，右上等待计划审批，右下等待用户回答。 - 从侧栏拖一场会话 到列表外，松手即打开为浮窗，原来的对话保持不动。 - 拖主对话的顶栏 ，
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, ai-coding-agent, coding-agent, coding-assistant, computer-use, desktop-app
+
+---
+
+### 🌟 [xiaohongshu-cli](https://github.com/jackwener/xiaohongshu-cli)
+- **项目语言**: Python
+- **星标数量**: ⭐ 2,768
+- **核心概述**: A CLI for Xiaohongshu (小红书) — search, read, interact via reverse-engineered API
+- **大概是做什么的**: A terminal-first Xiaohongshu (小红书 / RedNote) CLI for humans and AI agents — search, read, comment, interact, and publish via reverse-engineered API with structured YAML/JSON output and browser cookie auth 📕. Install: uv tool install xiaohongshu-cli . Sponsored by NiuProxy — NiuProxy Plus: 100TB $0.20/GB, 10TB $0.25/GB. PAY2: 10% off recharges. Promo: Nov 19–Dec 19, 2026. - bilibili-cli — Bilibili CLI for videos, users, search, and feeds - twitter-cli — Twitter/X CLI for timelines, bookmarks, and posting - discord-cli — Discord CLI for local-first sync, search, and export - tg-cli — Telegram CLI for local-first sync, search, and export - 🔐 Auth — auto-extract browser cookies, QR code login, status check, whoami - 🔍 Search — notes by keyword, user search, topic search - 📖 Reading — note detail, comments, sub-comments, user profiles - 🔢 Short-index navigation — open recent list results with xhs read 1 or xhs comments 1 - 📰 Feed — recommendation feed, hot/trending by category - 👥 Social — follow/unfollow, favorites - 👍 Interactions — like, favorite, comment, reply, delete - ✍️ Cr
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, automation, claude-code, cli, developer-tools, mcp
+
+---
+
+### 🌟 [bilibili-cli](https://github.com/jackwener/bilibili-cli)
+- **项目语言**: Python
+- **星标数量**: ⭐ 1,183
+- **核心概述**: A CLI for Bilibili — browse videos, users, search, and feeds from the terminal
+- **大概是做什么的**: A terminal-first Bilibili CLI for humans and AI agents — browse videos, subtitles, AI summaries, audio extraction, users, and favorites with structured YAML/JSON output and smart browser cookie auth 📺. Install: uv tool install bilibili-cli . Sponsored by NiuProxy — NiuProxy Plus: 100TB $0.20/GB, 10TB $0.25/GB. PAY2: 10% off recharges. Promo: Nov 19–Dec 19, 2026. - xiaohongshu-cli — Xiaohongshu (小红书) CLI for notes and account workflows - twitter-cli — Twitter/X CLI tooling - discord-cli — Discord CLI for local-first chat sync and search - tg-cli — Telegram CLI for local-first sync, search, and export - 🎬 Video — details, subtitles, AI summary, comments, related videos - 🎵 Audio — extract audio and split into ASR-ready WAV segments - 👤 User — profile, video list, following list - 🔍 Search — search users or videos by keyword - 🔥 Trending — hot videos and site-wide ranking - 📰 Feed — dynamic timeline from your follows - 📂 Favorites — browse favorite folders, watch-later, and watch history - 👍 Interactions — like, coin, triple (一键三连) - 🔐 Smart auth — auto-extracts cookies from C
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, automation, bilibili, bilibili-cli, claude-code, cli
+
+---
+
 ## 🕔 2026-12-07 19:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 288 个候选项目中筛选出 6 个未推荐过的新项目。
