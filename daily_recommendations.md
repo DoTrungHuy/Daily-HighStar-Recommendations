@@ -1,3 +1,67 @@
+## 🕔 2026-12-09 01:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 217 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [mainplane](https://github.com/mainplane-ai/mainplane)
+- **项目语言**: Go
+- **星标数量**: ⭐ 1,032
+- **核心概述**: 开源 AI 代理工具：Mainplane 允许您使用自己的订阅来编排机器人，在您自己的计算机上运行它们，并在桌面和移动设备上访问它们。
+- **大概是做什么的**: 在您自己的机器上运行的机器人 Mainplane 是一个开源代理工具和多机器工作区。带上您自己的 Claude、Codex 或 OpenCode Go 订阅、您自己的机器，并创建适合您的机器人。通过您的终端、浏览器或电话向他们发送消息；一切都同步。 - Organize your work into projects.一个主要机器人维护一个仪表板，让您随时了解情况，并且仅在需要时通知您。 - Hand off a whole project to a bot.它分解工作并协调子代理来完成工作。 - 通过手机访问您的项目、代理和仪表板，并具有完整的功能。 - 作为工作人员连接任何 Mac、Windows 或 Linux 计算机。当您的笔记本电脑关闭时，您的代理可以使用它并继续工作。 Each one feels local, no Tailscale required.共享内存和文件 - 所有代理在机器之间共享统一的内存和文件。将远程文件系统托管在连接的 Linux 服务器上，并将其安装在 Mac、Linux 或 Windows 上。 - 在终端中使用 Mainplane 对代理会话进行细粒度控制，例如 Claude Code、Codex 或 OpenCode。 The install prints a link
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-harness, agent-orchestration, agentic-ai, ai-agent, ai-agents, browser-automation
+
+---
+
+### 🌟 [MTools](https://github.com/HG-ha/MTools)
+- **项目语言**: Python
+- **星标数量**: ⭐ 1,398
+- **核心概述**: All-in-one, offline-first, Agent-friendly desktop toolbox with 160+ tools for image, video, audio, documents & dev, GPU-accelerated Local AI (LLM/Image/Video/Audio), OpenAI/Ollama API & MCP server. | 全能离线桌面工具箱：160+ 实用工具、本地全模态 GPU AI 与 Agent 友好 MCP 服务。
+- **大概是做什么的**: 跨平台的 Agent 原生安全工作台，支持自主 Agent、多智能体协作、实时流量分析与全平台逆向，可由 Claude Code、Codex、Cursor 等本地 Agent 驱动。 一款 全能、离线优先、Agent 友好、支持本地 GPU 加速 的跨平台开源桌面工具箱 MTools 是一个装在一个软件里的「 个人全能桌面工作站 」，把日常工作中最常反复找在线网站、装一堆零碎小软件的功能全部集成到本地： - 告别广告网站与隐私上传 ：内置 160+ 项 图片处理、音视频剪辑与超分/插帧、OCR 识别、PDF/Office 文档、开发调试与系统效率工具， 所有文件与数据默认完全在本机处理 ，开箱即用、免费开源。 - 开箱即用的全模态本地 AI ：无需折腾 Python / PyTorch 环境，直接在桌面本地运行大模型对话、多模态看图识字、AI 绘画、AI 视频、离线语音转文字/配音克隆与 AI 音乐，自动调用 NVIDIA CUDA / DirectML / Apple Metal 硬件加速。 - 随呼随用的系统级效率工具 ：常驻后台提供全局快捷键呼出的 剪贴板历史浮窗（文字+图片+自动粘贴） 、 随手记事本浮窗 与 定时提醒 ；同时内置涵盖 SSH / FTP / VNC / RDP / IPMI(BMC) / 串口通信 / Docker 的多标签远程连接与终端工具。 - 为 AI Agent 与开发者而生 ：一键把本机已安装的模型暴露为 OpenAI & Ollama 双协议本地 API ，并通过内置 MCP 服务 让 Claude Code、Cursor、OpenClaw 等 Agent 直接调用全部 160+ 项桌面工具。 林枫云 www.dkdun.cn — 提供稳定的云服务器资源，支持本项目运行 Atlas Cloud · 一个 API 接入 300+ 大模型（ https://api.atlascloud.ai/v1 ）· 配置说明 DMC dmc.cc · 国产开源大模型 API，OpenAI 兼容，适用于字幕修复与 AI 翻译 辰亥聚合 API — AI API 中转服务 · 霸天 AI — 多模型 API 中转服务 ------ --------- --------- 本地模型工作台 离线全模态 AI + 内置 Agent，免配 Python 环境，GPU 自动加速 文本对话与思考、视觉 OCR、AI 绘画（FLUX / Z-Image / SD）、AI 视频、语音合成与克隆、AI 音乐、SVG 生成、ModelScope / HF 双源市场
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent, ai, funasr, llama, llama-cpp, mcp
+
+---
+
+### 🌟 [FitDock](https://github.com/CatCatUncle/FitDock)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 463
+- **核心概述**: FitDock（原 OpenWorkBuddy）· 企业 AI 智能体搭建与私有化部署 · A self-hosted platform for building AI agents around your business workflows.
+- **大概是做什么的**: FitDock 原名 OpenWorkBuddy ，仍是同一个项目。现有安装包和 openworkbuddy 命令沿用旧名。FitDock 与腾讯 WorkBuddy 无隶属关系。 本机优先、可私有化部署的企业 AI 搭建平台。把公司的业务流程搭成公司的 AI。 给经常做周报、PPT、表格和文档的人，也给需要自托管的团队。 使用你选择的模型，查看执行过程，在成果区核对交付文件。 ▶ 做一份项目汇报 PPT · 下载安装包 · 项目网站 · 文档 · English 个人非商用、学校和公益机构免费；公司及个人商用须获 商业授权 。购买授权： contact@aijentra.com · 微信： agi smith 。模型与媒体服务的费用由所选服务商决定。 界面流程演示；首次成功耗时按下面的任务实测。 前置条件 ：一台能运行应用的电脑，以及一个可用的模型服务、已安装的本地模型或已登录的本机 CLI。用 API 时需要自己的 Key。本例用文字和简洁图形生成 PPT，不需要生图、视频、消息渠道或额外连接器；准备 PowerPoint、WPS 或 LibreOffice，方便下载后打开检查。 1. 安装并启动。 macOS / Windows 在 Releases 选择适合芯片的安装包：Windows 安装版 -win-setup.exe ，免安装版 -win-x64-portable.exe / -win-arm64-portable.exe ；macOS 用 .dmg 。Linux 用下方源码方式或 Docker 部署。 2. 连接模型。 首次启动注册账号；在「设置 → 模型」选择服务商、填写准确型号和 API 地址、添加 Key，再测试连接。已有本机 CLI 的用户也可在「设置 → 智能体」选择它。 3. 复制任务，打开结果。 选择 Craft 执行模式，粘贴下面的任务。完成后在「成果文件」预览或下载 project-update.pptx ，用演示软件打开核对四页内容，再试一句“把第 4 页的下周计划改成两列表格，保留其他页”。 成功标准 ：磁盘上有非空的 project-update.pptx ；PowerPoint、WPS 或 LibreOffice 能打开，四页内容与输入一致、文字可编辑、排版无溢出；第二次要求能更新同一份文件的第 4 页。看到聊天回复或“安装完成”，都还未达到这次任务的成功标准。可复制的任务文件：中文 / English。 计时方式 ：从开始安装计到首次打开且核对通过，分别记录下载、启动、模型配置和任务等待。“三分钟”是优化目标，实际时间
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-harness, ai-agent, ai-office-agent, byok, claude-code, claude-cowork-alternative
+
+---
+
+### 🌟 [Orca-AI-Incident-Archive](https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive)
+- **项目语言**: HTML
+- **星标数量**: ⭐ 1,030
+- **核心概述**: An open database of real-world AI agent incidents.
+- **大概是做什么的**: Orca AI 事件档案 真实世界 AI 代理事件的开放数据库 覆盖范围从 2025 年 1 月到 2026 年 12 月 07 日 — 按月排列的 469 条 AI 代理安全事件记录，以及可追溯到 2024 年 12 月 1 日的前兆。每条记录都是一个 Markdown 文件，其中包含 YAML 标头、攻击链图和至少一个可以单击的主要来源。在 469 人中，只有 193 人有确认的受害者。该档案存在的一个区别是大多数事件都列出了崩溃：实际造成损害的代理人与研究人员证明它可以造成损害的代理人不同。每条记录首先回��三个问题——是否有确认的受害者（真正的伤害），人工智能的参与是否得到主要来源确认（人工智能的参与），这是一次事件、漏洞披露、研究演示、威胁报告还是政策举措（种类）。如果没有这三个字段，“今年人工智能事件超过300起”这个数字就毫无意义。我想... 转到此处 按时间顺序阅读 所有记录 按月份 只查看实际发生的情况 关键列表 · 或过滤真正的危害：true R
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: agentic-ai, ai-agents, ai-governance, ai-incidents, ai-safety, ai-security
+
+---
+
+### 🌟 [TapCanvas](https://github.com/anymouschina/TapCanvas)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 747
+- **核心概述**: Agent-native infinite canvas for AI film, anime drama & commercial video — one-click end-to-end production (1.84M+ verified Douyin views) | 面向 AI 影视、漫剧与商业短片的 Agent 原生无限画布
+- **大概是做什么的**: 面向 AI 影视、漫剧、商业短片与多模态内容生产的 Agent 原生无限画布 一句话或小说原文进，角色锁定、分镜、配音、剪辑、完整成片出。 TapCanvas 将一句话创意、小说章节、角色与场景资产、分镜设计、配音、视频生成与最终合成收敛进同一个 可追溯、可微调的节点画布工作流 。Agents 会读取真实项目状态，自主调度 Skills、子代理与工具链完成多步生产，并以节点、资产与运行记录交付可验收的结果。 版本说明 ：本仓库为 TapCanvas 社区版（MIT） ，包含完整开源的无限画布、创作流水线、Agent Bridge 与多模型网关（自托管部署，自行配置模型渠道）；商业在线版与桌面端 TapCanvas Pro（lluban.cn） 提供本机订阅直连（Claude Code / OpenAI Codex）、AI 算力中枢、17 类本地 SOP 引擎与多平台自动发行，二者为独立产品。 大多数 AI 视频工具停留在“抽卡出 5 秒 Demo”，TapCanvas 从第一天就按 真实公域交付 设计——把角色身份锁、场景光影一致性、分镜节奏、配音字幕与自动剪辑收进同一条工作流，让创作者稳定产出 能发、能播、能涨粉 的完整成片。 以下数据直接采集自官方测试号 抖音创作者中心后台实测 （截至 2026-12-09 ，累计实发 124 条 作品；Top 3 合计播放 184.2 万+ ）： 排名 作品 题材与制作方式 播放量 互动数据（赞 / 藏 / 评 / 转） 完播率 / 2秒跳出率 单条吸粉 :---: --- --- ---: --- :---: ---: Top 1 《喜宴主菜（2）》 02:09 · 2026-11-29 暗黑西游原创动画 · 一键成片 104.8 万 3,965 赞 · 718 藏 · 60 评 · 30 转 30.34% / 19.53% +198 Top 2 《大爱仙尊（仙僵篇）- 方源借蛊（上）》 01:30 · 2026-11-10 国风仙侠漫剧 · 全篇 0 抽卡 · 20 分钟成片 70.1 万 1.8 万赞 · 2,405 藏 · 354 评 · 1,343 转 22.00% / 22.09% +884 Top 3 《大爱仙尊（仙僵篇）- 本命仙蛊狗屎运》 01:30 · 2026-11-13 国风仙侠漫剧 · 跨章角色与场景锁定 9.3 万 1,536 赞 · 238 藏 · 59 评 · 100 转 13.91% / 23.86% +76 长尾自然流验证 ：同系列《喜宴主菜（终）》播放 8.1 万 （封面点击率 100
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, ai-video, aigc, canvas, free, infinite-canvas
+
+---
+
+### 🌟 [agentic-graphrag](https://github.com/ontogr/agentic-graphrag)
+- **项目语言**: Python
+- **星标数量**: ⭐ 200
+- **核心概述**: 连接企业知识、对话历史和决策轨迹的上下文图
+- **大概是做什么的**: 连接企业知识、对话历史和决策跟踪的上下文图。文档 快速入门 概念指南 API 参考 Agentic GraphRAG 是一个开源框架，它构建一个图表，将您的企业知识与您的代理进行的对话及其做出的决策连接起来。每个决策都链接回其背后的段落和任务事件，因此代理可以使用证据查找早期决策，跨会话恢复工作，并在决策来源发生变化时对其进行审查。 - 引用和出处：每个段落都保留其源文档和位置，并且每个关系都链接到支持它的段落。特工会引用他们获取的段落，引文检查会标记出他们未阅读的任何来源。检索工具强制规定文档范围，因此代理无法在该范围之外进行读取。 - 决策跟踪：代理记录每个决策及其理由以及其背后的段落、对话事件和早期决策的链接。当源文档发生更改时，该决定将被标记为供审查，并且不会被排除在先例搜索之外，直到有人
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent, agentic-rag, ai, context-engineering, context-graph, falkordb
+
+---
+
 ## 🕔 2026-12-08 20:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 266 个候选项目中筛选出 6 个未推荐过的新项目。
