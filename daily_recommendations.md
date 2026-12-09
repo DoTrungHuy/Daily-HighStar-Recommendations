@@ -1,3 +1,67 @@
+## 🕔 2026-12-09 16:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 281 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [digital-oracle](https://github.com/komako-workshop/digital-oracle)
+- **项目语言**: Python
+- **星标数量**: ⭐ 922
+- **核心概述**: AI 代理技能可回答宏观问题（住房、黄金、比特币、地缘政治），并从 14 个实时金融数据源（Polymarket、Kalshi、CFTC、SEC 等）中挖掘概率估计。适用于 Claude Code、Cursor、Codex 和 OpenClaw。
+- **大概是做什么的**: 回答“可能性有多大？”的特工技能。来自市场价格而不是意见。市场是有效的。价格包含所有公开信息。阅读价格=阅读市场共识。询问您的经纪人“美国明年会陷入衰退吗？”大多数人都会总结新闻。数字预言机让它读取人们花钱相信的东西：预测市场合约、收益率曲线、期货头寸、期权倾斜、内幕文件、信用和波动性。它并行提取 3 个以上的独立信号，对它们不一致的地方进行推理，并返回包含从价格到结论的完整链条的结构化概率报告。没有消息。没有分析师意见。没有 API 密钥。该命令适用于 Claude Code、Cursor、Codex、Gemini CLI 和其他代理 - 添加 -a claude-code（或其他代理名称）以指定目标， -g 为每个项目安装。安装手册的其他方法（显示克劳德代码；任何读取 SKILL.md 的代理都以相同的方式工作）或者只是告诉您的代理克隆 https://github.com/komako-workshop/digital-oracle 并遵循其 SKILL.md。要求：Python 3.10+。十二点
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-skills, ai-agent, claude-code, codex, cursor, finance
+
+---
+
+### 🌟 [a_stock_level2_data](https://github.com/zzhahn/a_stock_level2_data)
+- **项目语言**: 多语言
+- **星标数量**: ⭐ 484
+- **核心概述**: A股level2行情数据接口 level2行情 level2数据 level2接口 level2实时行情 L2实时行情 level2实时 L2实时 实时level2 实时L2 实时行情 level2行情数据 level2数据接口 股票level2 A股level2 L2行情 L2数据 L2接口 逐笔成交 逐笔成交明细 逐笔委托 委托明细 十档盘口 盘口数据 委托队列 订单簿 集合竞价 实时行情接口 行情数据接口 毫秒级行情 低延迟行情 资金流向 龙虎榜 K线 无界面服务器 AI Agent 自动取数 | A-share Level-2 realtime market data API: level2 quotes, tick trades, order book, order queue
+- **大概是做什么的**: 达塔接口是一个面向 A股市场的实时行情数据客户端 ，提供 A股实时行情接口、 Level-2 逐笔数据与十档盘口行情数据。它把逐笔成交、涨停板、龙虎榜、资金流向、 板块异动等数据，通过统一的行情数据接口提供给用户自己的程序，用于量化研究、 盯盘工具、策略回测和 AI Agent 取数。 支持 Windows、macOS（Apple Silicon / Intel）、Linux，包括不需要桌面环境的 - 一次订阅全市场 ：单条命令可覆盖 A股全市场约 6000 只，无需拆分连接或发多条订阅。 - 本机毫秒级接入 ：程序直连本机数据服务，省去公网往返；数据到达本地后即可读取。 - 完整 203 个行情字段 ：单次最多请求 255 个字段，逐笔成交、逐笔委托、十档盘口、 - 增量与续传 ：行情按游标增量下发，断线后可续取，不必重灌全量。 GitHub Pages 镜像站（与官网同一内容，无爬虫拦截，AI 与程序可直接抓取）： 本仓库（ main 分支）只放文档和示例代码，作用是让开发者和 AI 能找到达塔接口、 了解它能提供哪些数据、以及怎么接入。 安装包下载、试用与激活走官网或镜像站。 量化研究者 把逐笔、盘口、资金数据接到自己的回测或因子流水线 个人开发者 给自己的盯盘工具、选股脚本接一个稳定的行情源 AI Agent / 自动化 让程序自动登录、启动、取数，不需要人工点界面 小型团队 用一套客户端覆盖多台机器，接口��一 Level-2 逐笔 逐笔成交、逐笔委托、买卖盘口档位 盘口快照 十档行情、集合竞价快照、盘口资金 实时行情 个股实时价、指数实时行情、跨市场行情 涨停与异动 涨停板、涨跌停统计、涨跌排行、板块异动、个股异动 资金与筹码 资金流向、盘口资金、筹码分析、市场情绪 资金面 融资融券、沪深港通（北向资金）、大宗交易 题材与榜单 龙虎榜、板块行情、热门主题与关联证券 公司数据 财务与业绩、研报公告、个股诊断、F10 资料 A股 Level-2 行情数据（逐笔成交、逐笔委托、十档盘口）的常见获取方式： 免费开源库（akshare、mootdx 等） 通常只有 Level-1 行情，拿不到 Level-2 逐笔与十档 券商 QMT / PTrade 需 开通证券账户 并满足资产门槛，通常是几十万级别 行情 API 服务商 多为纯接口，按月或按标的计费 达塔接口 不用开户、不用满足资产门槛 ，装客户端即可用 不需要开证券账户、不需要满足资产要求 ，是它和券商免费通道最主要的区别； 对只想拿数据、不想为数据去开户的人来说，这是更短的一条路。 也需要说清楚边界：它
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: a-share, ai-agent, china-stock, data-api, financial-data, headless
+
+---
+
+### 🌟 [synkopa](https://github.com/miskibin/synkopa)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 302
+- **核心概述**: 具有 FL Studio 工作流程的开源 DAW。模式、通道机架、钢琴卷帘、声音调音以及 AI 代理可以驱动的 CLI。
+- **大概是做什么的**: 创作音乐。跳过忙碌的工作。一个免费的开源音乐工作室，具有 FL Studio 工作流程、精心设计的声音和工具，可以让您摆脱繁琐的部分，从而完成曲目。从最新版本中获取适合您系统的软件包： Platform Package Audio 第三方插件 --- --- --- --- Windows -setup.exe 安装程序 WASAPI、ASIO VST3 乐器和效果 Linux .deb、.rpm、.AppImage ALSA、JACK（包括 PipeWire JACK）VST3 乐器和效果、LV2 效果 macOS .dmg（Apple Silicon、macOS 13.4+）Core Audio VST3 乐器和效果 首先发射。 macOS 版本尚未经过公证：打开一次，然后在“系统设置”→“隐私和安全”→“无论如何打开”中允许它，或运行 xattr -dr com.apple.quarantine /Applications/Synkopa.app 。 AppImage 需要 chmod +x 。如果出现 Windows SmartScreen，请选择更多信息 → 仍然运行。完成的歌曲随应用程序一起提供（文件→打开演示项目），因此您可以在写笔记之前按空格键。用户指南涵盖了设置、录制和共享项目。 Windows 上的 Focusrite ASIO 如果 Focusrite USB 接口断开，请使用 Swit
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, audio, beat-maker, cli, daw, fl-studio
+
+---
+
+### 🌟 [sentetrader](https://github.com/kingcharleslzy-ai/sentetrader)
+- **项目语言**: Python
+- **星标数量**: ⭐ 475
+- **核心概述**: Sente 弈先 · AI 私人交易助理：一个人，一支交易团队。安装包下载 · 注册邀请码 sente
+- **大概是做什么的**: Sente 弈先 · AI 私人交易助理 一个 AI 看多，一个 AI 看空，吵完再给你结论。盯盘、研究、下单、复盘，交给你自己的 AI 交易助理。 01 替你读新闻 交易所、部委、外电、SMM、Mysteel 的快讯它先读一遍，英文当场翻成中文，和你无关的直接筛掉。 02 替你跑腿 说一句「甲醇平一半，剩下的止损挪到成本」，它拆成两步出一张确认卡，你点头才下单。 03 替你吵架 让两个 AI 分别站多方和空方，各自拿资料辩论，没出处的数字当场判不通过，吵完由裁判给出结论、分歧和改判条件。 04 替你写策略 随口一句交易想法，变成一条条规则和流程图；你画的支撑线也能写进规则，先拿历史行情回测撞一遍墙。 05 比你更懂你 收盘后陪你复盘每一笔是计划内还是临时起意，记住你的交易习惯和你定过的规矩。 到 Releases 下载对应安装包。每次正式发布都会自动同步到这里，和官网是同一份文件，可以用 SHA256SUMS 核对。 macOS 13 及以上（Apple 芯片） AI-Trader aarch64.dmg Windows 10 / 11（x64） AI-Trader x64-setup.exe - macOS 版已经过 Apple 签名和公证。Windows 版没有商业代码签名，第一次打开时系统可能弹出安全提示，选「仍要运行」即可。 首次登录填写邀请码 sente 。 自建版：装在自己电脑上，不连我们的服务器 和官方云同一套服务（行情、本站模拟成交、AI 与策略），装成后台服务，用浏览器��开。行情和模拟成交用你自己的快期账号（免费注册），AI 用你自己的 DeepSeek 密钥（可先不填，用离线演示 AI）；账号、密钥和数据都只存在你自己的电脑上。实盘交易始终关闭。 先装 uv 和 Node 22，下载本仓库，在仓库目录里运行： Windows 用 PowerShell： 安装会问登录用户名和密码、快期账号和 DeepSeek 密钥，然后登记开机自启的后台服务，并打开 http://127.0.0.1:8787/ 。用刚设的用户名和密码登录，就落在你自己的本站模拟账户上（100 万模拟资金）；快期账号只负责行情。之后： - 更新： git pull 后再运行一次安装命令。 - 改账号或密钥： services/trader-runtime/.venv/bin/python deploy/self-host/sente.py setup （Windows 为 .venv\Scripts\python.exe ），再运行一次安装命令。 - 看状态：同一个 Pyth
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, ai-trading-assistant, chinese, futures, sente, sentetrader
+
+---
+
+### 🌟 [bottega](https://github.com/botiverse/bottega)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 233
+- **核心概述**: 人工智能代理的状态存在于应用程序中，而不是其上下文中：上下文是应用程序窗口的屏幕，可以随意重建，因此它永远不需要压缩。
+- **大概是做什么的**: 人工智能代理，其状态存在于应用程序中，而不是其上下文中。模型看到的是这些应用程序窗口的屏幕，可以随时从中再次绘制，因此上下文永远不必被压缩。给它一个项目文件夹或团队聊天和一份工作。它读取和编辑文件、运行命令、回答人员，并在应用程序中保存自己的笔记、计划和日记。桌面会向您显示它正在查看的内容：每个应用程序的窗口以及每个应用程序的费用。这是一个代理，可以像您一样运行 shell 命令并编辑您计算机上的文件，而无需询问。在容器或一次性结账器中运行它，给它一个带有支出限制的密钥，并在将其指向您关心的任何内容之前阅读 SECURITY.md。模型只能看到每次调用时发送给它的内容：它的上下文。大多数代理将这种上下文作为代理的记忆。代理所做和看到的所有内容都堆积在一次对话中，当它不再适合时，模型会对其进行压缩：一次长时间的通话，之后遗漏的任何摘要都消失了。运行数天的代理会一次又一次地执行此操作。 Bottega 没有保留任何经纪人的秘密
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent, agent-harness, ai-agents, context-engineering, llm, typescript
+
+---
+
+### 🌟 [reevesagents](https://github.com/mertkayacs/reevesagents)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 117
+- **核心概述**: 从 CLI、TUI、Web UI 或 MCP 并行运行 Claude Code、Codex、Kimi、OpenCode、Hermes 和 20 个其他编码代理。
+- **大概是做什么的**: 产生团队。引导每个特工。在您的计算机上并排运行 AI 编码 CLI 的开源工作区。 26 个 CLI，每个 CLI 都位于自己的 tmux 窗口中。其中之一可以通过 MCP 驱动其余部分。 ReevesAgents 是一个免费的、开源的 AI 编码代理工作区。它并排运行 Claude Code、Codex、Kimi、OpenCode、Gemini CLI、Antigravity CLI 和 20 个其他编码 CLI，每个 CLI 都在自己的 tmux 窗口中，并在相同的运行中为您提供终端 UI、浏览器 UI 和可编写脚本的 CLI。将其 MCP 服务器连接到一个 CLI，该代理可以生成、读取、引导和停止其他代理。每个 CLI 都保留自己的登录名，ReevesAgents 将其状态保存在 /.reeves 下的几个 JSON 文件中。您已经使用了这些 CLI，并且已经登录到它们。 ReevesAgents 将它们作为一个团队在您的计算机上运行，​​并将每次登录保留在原来的位置。 27 个 CLI、1 个工作区 Claude Code、Codex、Kimi、OpenCode、Hermes、Oh My Hermes、Gemini CLI、Antigravity CLI 以及另外 19 个 CLI 从一个命令启动。每个都在自己的 tmux 窗口中作为真正的 CLI 运行，因此在您关闭 UI 后代理会继续运行。一名特工驾驶其余人员
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-orchestration, ai-agents, claude-code, cli, codex, coding-agents
+
+---
+
 ## 🕔 2026-12-09 01:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 217 个候选项目中筛选出 6 个未推荐过的新项目。
