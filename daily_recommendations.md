@@ -1,3 +1,67 @@
+## 🕔 2026-12-10 07:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 80 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 938
+- **核心概述**: Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)
+- **大概是做什么的**: LangCore Live2D Studio 1 Character Sheet → 47-Part Live2D Rig with Nano Banana 3 · Zero-SDK WebGL2 · Local ARKit 52 Face Tracking A zero-SDK, browser-native WebGL2 Live2D Studio featuring LangCore (语核酱) — decomposed from a single character sheet into 47 pixel-aligned RGBA layers with Nano Banana 3 , driven by custom 4×4 Cubic Bézier FFD, WebGL2 Hardware Stencil masking, Physics3 coupled pendulums, and 100% local MediaPipe ARKit 52 face tracking. - Live Demo (Desktop & Mobile) : https://langcore-live2d-studio.togetherconsider.workers.dev - Demo on Bilibili : https://www.bilibili.com/video/BV1vgCez2Ekv/ - Showcase on X (Twitter) : https://x.com/misakagogogo/status/2130546112713179347 - About LangCore / Noumi : Inspired by the mascot of LangCore Tech (语核科技) — visit langcore.cn (China) or noumi.ai (Global) to explore the AI ecosystem behind her. Studio Preview (Desktop & Mobile) Desktop Studio — 47-part inspector, zoom lightbox, Physics3 & local ARKit 52 Mobile Studio — Multi-touch gestures & non-blocking sheets Desktop Pet Mode — Frameless transparent overlay with pixel click-through, C
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: 2d-animation, agent-skills, ai-agent, anime, arkit, avatar
+
+---
+
+### 🌟 [whatsapp-agentkit](https://github.com/soyenriquerocha/whatsapp-agentkit)
+- **项目语言**: Python
+- **星标数量**: ⭐ 591
+- **核心概述**: Construye tu agente de WhatsApp con IA en menos de 30 minutos. Claude Code te entrevista y escribe todo el código. Zernio o Meta Cloud API. Sin saber programar.
+- **大概是做什么的**: WhatsApp AgentKit convierte una conversación de 20 minutos en un agente de WhatsApp que atiende a tus clientes. No es una plantilla que copias y adaptas. Es un sistema de instrucciones que Claude Code lee para entrevistarte sobre tu negocio y después escribir, probar y desplegar el agente completo por ti: el servidor, la conexión con WhatsApp, la memoria de cada cliente y el prompt que le da personalidad. Tú no escribes código. Respondes preguntas. Lo hicimos porque el 90% del trabajo de montar un agente de WhatsApp no es la IA — es la plomería: webhooks, firmas, tokens, reintentos, deploy. Esa parte ya está resuelta y auditada acá adentro. Lo que queda es lo único que solo tú sabes: cómo funciona tu negocio. Es open source, licencia MIT, y está escrito en español porque se hizo para builders Después abre Claude Code y escribe el comando: Y ya. Claude Code te guía desde ahí. start.sh solo verifica tu entorno. El sistema real arranca con /build-agent , que hace que Claude Code lea CLAUDE.md y ejecute cinco fases. Fase 1 — Verifica tu entorno Chequea Python 3.11+, crea las carpetas, in
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, anthropic, chatbot, claude, claude-code, fastapi
+
+---
+
+### 🌟 [sailry-harness](https://github.com/sailry/sailry-harness)
+- **项目语言**: Go
+- **星标数量**: ⭐ 576
+- **核心概述**: Pure-Go AI agent runtime, multi-Bot engine, and native GPU app SDK (zero Electron, libp2p P2P, Flutter & QuickJS plugins)
+- **大概是做什么的**: An open-source, pure-Go AI agent runtime, multi-Bot engine, and native app SDK. Sailry Harness ( github.com/sailry/sailry-harness ) provides the shared pure-Go agent runtime, multi-Bot & Group orchestration, native GPU desktop (zero Electron) and Flutter mobile foundations, encrypted P2P networking , and public Go, Flutter, and QuickJS plugin SDKs. It runs standalone as a base app or powers downstream AI products. - Want the ready-to-use desktop & mobile app? Download Sailry Code (macOS / Windows / Linux Host / iOS / Android). - Building your own native AI desktop/mobile app in Go? Jump to Quick start and SDKs and extension points. Capability Sailry Harness (Pure Go Native) Electron AI IDEs CLI-Only Coding Agents :--- :--- :--- :--- Desktop Runtime & Footprint Pure Go + MyGo native GPU (Metal / D3D11 / OpenGL), zero Electron / Node.js Chromium + Node.js shell with heavy RAM usage Terminal-only, no visual workbench Multi-Project & Multi-Bot No noisy boards or inboxes — coordinate parallel @Bot squads with per-role models & private skills Single-window chat or manual workspace switchin
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-framework, ai-agent, flutter, go, golang, libp2p
+
+---
+
+### 🌟 [OpenABCode](https://github.com/matrixmapai/OpenABCode)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 491
+- **核心概述**: OpenABCode is a coding agent that dynamically routes development tasks to the best-suited models
+- **大概是做什么的**: OpenABCode is a coding agent that dynamically routes development tasks to the best-fit models: - Google ecosystem development tasks are routed to Gemini. - Code review and testing are routed to ChatGPT. - All other development tasks are routed to Claude. To learn more about OpenABCode: Visit openabcode.com, the project website Read the documentation Install with the hosted installer: Or use a package manager: Then start OpenABCode: To set up Route mode: 1. Run /login and configure the providers you want to use. 2. Run /route to open the unified Route configuration dashboard (or run /route on directly). - Authenticated family slots ( Claude , ChatGPT , Gemini ) and the Classifier model are automatically pre-populated with smart defaults when available. - Select any family row or Classifier model in /route to customize the bound model, then select on to enable automatic routing. When Route is on, the footer shows the configured execution models. Route works as long as at least two model families are configured — with a family missing, routing degrades to the available ones. Every compl
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai-agent, ai-agents, ai-tools, developer-tools, devtools
+
+---
+
+### 🌟 [Sico](https://github.com/microsoft/Sico)
+- **项目语言**: Python
+- **星标数量**: ⭐ 322
+- **核心概述**: An open-source Digital Worker platform for reliable execution, continuous co-evolution, and building Enterprise AI assets.
+- **大概是做什么的**: Sico: an infrastructure for symbiotic intelligence, where humans and Digital Workers co-evolve. Overview · Quick Start · Technical Report · Position Paper · Development · Contributing · Roadmap Date Type Update ------ ------ -------- 20261130 Paper Published the Sico-GUI technical report , validating Sico's Data and Model Co-Evolution method on GUI tasks. 20260916 Release Released Sico v0.5.0 , introducing multi-tenant organization management, prepared task environments, Linux workstation sandboxes, and unified main/sub-agent execution. 20260825 Release Released Sico v0.4.0 , introducing RBAC, scheduled tasks, Digital Worker management, and AgentStream. 20260722 Release Released Sico v0.3.0 , introducing multi-session chat, project context management and experience improvements. 20260708 Model Released GELab-Zero-4B-preview-Sico-Evolution , an open-source GUI foundation model on HuggingFace. https://github.com/user-attachments/assets/fd7e5155-4749-400b-9e30-016967474a3e Sico — Symbiotic Intelligence for CO-evolution— is an open-source platform for building, managing, and evolving Dig
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-evolution, agent-framework, agent-management, agent-platform, ai-agent, bpo
+
+---
+
+### 🌟 [the-architect](https://github.com/soyenriquerocha/the-architect)
+- **项目语言**: 多语言
+- **星标数量**: ⭐ 600
+- **核心概述**: A Claude Code plugin that interviews you, designs the whole architecture, and writes a self-contained blueprint another Claude Code instance builds from with zero context — EARS acceptance criteria and a runnable verify command on every build step. 14 project shapes, greenfield and brownfield. EN/ES.
+- **大概是做什么的**: A Claude Code meta-agent that designs complete software blueprints. Describe what you want to build. Get a complete blueprint. Let Claude Code build it for you. tododeia.com &middot; What is The Architect? Imagine you want to build a house. Before anyone picks up a hammer, you need a blueprint — a detailed plan that shows every room, every wall, every pipe, and every wire. Without it, the builders wouldn't know what to do. The Architect does this for software. It does not write application code. It designs systems and produces blueprints — self-contained markdown files that a different Claude Code instance, with zero prior context, can build from without asking you a single question. Plugin (recommended) Two commands, inside any Claude Code session: Then type /architect — in any directory . Your blueprints are written to ./blueprints/ in whatever folder you're working in, never inside the plugin. Clone (still works, exactly as in v1) Claude Code reads CLAUDE.md and becomes The Architect. Same interview, same gates, same output — blueprints land in ./blueprints/ inside the clone. The
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agentic-coding, ai-agent, ai-coding-assistant, anthropic, automation, blueprint
+
+---
+
 ## 🕔 2026-12-09 16:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 281 个候选项目中筛选出 6 个未推荐过的新项目。
