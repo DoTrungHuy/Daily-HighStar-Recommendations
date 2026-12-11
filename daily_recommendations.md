@@ -1,3 +1,67 @@
+## 🕔 2026-12-11 03:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 154 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [reverse-engineer-marketing](https://github.com/dansugc/reverse-engineer-marketing)
+- **项目语言**: HTML
+- **星标数量**: ⭐ 1,553
+- **核心概述**: Paste a link, get the whole marketing machine behind it: paid ads, organic social, SEO, Reddit, founders, funnel — evidence-cited. CLI, MCP server and a local web app that uses your Claude Code or Codex plan.
+- **大概是做什么的**: REM: Reverse Engineer Marketing Paste a link. Get the whole marketing machine behind it, with the evidence for every claim. What you get · Quick start · Web app · What it finds · SEO · MCP · FAQ REM is a free, open-source competitor marketing analysis tool. Give it a website, App Store or Google Play link and it collects the public evidence of how that company gets customers: ad libraries (which ads have run for months, i.e. the winners), tracking pixels, SEO page templates and rankings, organic social, founders, funnel and every homepage repositioning. Then it writes the playbook. Every fact cites the evidence it came from, and everything REM couldn't see is listed as unknown, with a link to check it yourself. Not to be confused with the reverse-engineer-marketing skill in marketingskills; REM is a standalone collector + MCP server. Found their winning ads? Make your own. REM is built by DansUGC: 7,500+ UGC clips filmed by real creators, ready for paid ads and organic, from $9 a clip. Copy the hooks, skip the creator hunt. Browse the clip library → · Let your agent buy clips (MCP) O
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ad-library, ai-agents, claude-code, codex, competitor-analysis, growth
+
+---
+
+### 🌟 [dimos](https://github.com/dimensionalOS/dimos)
+- **项目语言**: Python
+- **星标数量**: ⭐ 4,815
+- **核心概述**: Dimensional is the agentic operating system for physical space. Command humanoids, quadrupeds, drones, and other hardware platforms in natural language and build multi-agent systems that work seamlessly with physical input (cameras, lidar, actuators).
+- **大概是做什么的**: The Agentive Operating System for Physical Space dimTELE: Remote Teleop • Dimensional is the open-source operating system for general robotics. We are a runtime, SDK, and operating system that natively supports robotics primitives like navigation, manipulation, perception, spatial memory, and agentic control across all types of hardware (humanoids, drones, manipulators, quadrupeds). With Dimensional, your agent can control robots by tool calling our primitives for classical use cases in real time while using a model (VLA, LLM, frontier robotics models, etc) for learned policies. Dimensional also offers teleoperation and data management tools as hosted services or locally to help developers collect data and train policies. Navigation and Mapping Agentive Manipulation Agentive Control, MCP Agentive Control, Drone Swarm &nbsp;Unitree&nbsp;Go2&nbsp;pro/& 8288;air &nbsp;· &nbsp;Deep&nbsp;Robotics&nbsp;Lynx&nbsp;M20 &nbsp;· &nbsp;Boston&nbsp;Dynamics&nbsp;Spot &nbsp;Unitree&nbsp;G1 &nbsp;· &nbsp;Galaxea&nbsp;R1&nbsp;Pro &nbsp;UFactory&nbsp;xArm&nbsp;6/& 8288;7,&nbsp;Lite6 &nbsp;· &nbsp;Agi
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, embodied-ai, humanoid, llm, manipulation, mcp
+
+---
+
+### 🌟 [deskduet](https://github.com/fcwu/deskduet)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 4,217
+- **核心概述**: A desktop for humans and AI, in harmony. Ubuntu and Debian desktops in the browser, with an agent API and MCP for AI agents.
+- **大概是做什么的**: A desktop for humans and AI, in harmony. DeskDuet is a Docker image with an Ubuntu or Debian desktop that a person uses in the browser while an AI agent drives it through an HTTP API or MCP; set AGENT API=true for the agent. The desktop is Xfce, GNOME with the Ubuntu look, or labwc on Wayland. DeskDuet was called docker-ubuntu-vnc-desktop until 6.x. Those images stay at ghcr.io/fcwu/docker-ubuntu-vnc-desktop and get no updates; pull ghcr.io/fcwu/deskduet instead. The container runs one Rust program, vncd , as its entrypoint. It starts the VNC server and the desktop, keeps them running, and serves the browser client, the VNC WebSocket bridge and a small HTTP API. See ARCHITECTURE.md. - Environment variables - Wayland desktops: video and sound - Running behind a reverse proxy - Troubleshooting and FAQ Run the container and open port 6080 : Browse http://127.0.0.1:6080/ The toolbar floats at the top center of the page. It slides away two seconds after the pointer leaves it and leaves a small handle; touch the handle with the pointer to bring it back, or click the pin to keep it. Two set
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, computer-use, docker-image, mcp, ubuntu-desktop, vnc
+
+---
+
+### 🌟 [pallas-agent](https://github.com/deemo0666/pallas-agent)
+- **项目语言**: Swift
+- **星标数量**: ⭐ 411
+- **核心概述**: A personal AI agent with phone calls, app control, and on-device Linux. Hand off tasks across iPhone, iPad, and Mac.
+- **大概是做什么的**: A personal AI agent for iPhone, iPad, and Mac — handles chores in your signed-in apps, on the web, and over the phone. Website · Join the TestFlight beta · Download for Mac · Set up phone control · 简体中文 Pallas Agent (pallas-agent.com) is a native Swift and SwiftUI personal AI agent for iPhone, iPad, and Mac . Each of your devices has its own Pallas: talk to it in one ongoing Main Chat that carries on from day to day, and track everything it handles under Tasks . Ask Pallas to operate your signed-in iPhone apps without giving up passwords, place real AI phone calls with instant human takeover, fill forms in its built-in web browser, add events to Calendar, or coordinate tasks and files across iPhone, iPad, and Mac in end-to-end encrypted device group chats. Execution, signed-in app sessions, long-term memory, and authorized files stay on your own devices. Model inference goes directly from your device to the provider you choose (ChatGPT sign-in, DeepSeek sign-in, or any OpenAI-compatible API). The mobile-adapted DeepSeek Harness engine runs locally on device. - Guides & comparisons: H
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, ai-assistant, ai-phone-call, byok, ios, ipad
+
+---
+
+### 🌟 [scholar-board](https://github.com/Donglai-Wang/scholar-board)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 575
+- **核心概述**: 懂你课程的 AI 学习副驾 · AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows & macOS)
+- **大概是做什么的**: 成绩、课表、作业、笔记、练习和升学规划，放进一个桌面应用。数据只存在你自己的电脑上。 国际高中生的学习信息散在好几个地方：成绩在 Canvas，作业通知在微信群和 AP Classroom，笔记在纸上。每到周日晚上，要翻三个地方才知道明天交什么；想知道期末要考多少分才能拿 A，还得自己按学校规则手算。 Scholar Board 把这些放在一起，再让 AI 帮你行动：整理通知、整理笔记、出题、分析错题、排复习、规划升学。 学年 GPA、待办、逾期和下一节课一行看完。AI 简报给出一句话结论和最多 4 条要点，点一下就打开对应任务。已上完的课自动折叠。 按学校的分项权重、字母线和绩点表合成学段和学年成绩，算出加权 / 未加权 GPA。 目标计算器 告诉你：想拿 A，每个分项平均要达到多少。 课表从课程名里的节次自动解析，作业截止时间和 AI 安排的复习时段都显示在周视图里。把老师的微信通知或截图粘贴进“AI 识别通知”，它会拆成带课程和截止时间的待办，你确认后再添加。 拍照转笔记会识别文字，把手绘图裁下来插在原位；AI 还能整理笔记、生成思维导图，并根据笔记出 AP 风格的选择题。做错的题进入错题本，AI 分析错因，找出薄弱点。 Scholar AI：说一句话，它帮你排好复习 Scholar AI 是一个能调用 11 个工具的智能体：先查你的课表、待办、成绩、笔记、薄弱点和升学档案，再回答。需要新增待办、安排复习时段或加入路线图时，它只给出建议卡片， 你点确认后才会写入 。 把 GPA、AP、标化成绩、活动和荣誉整理成申请档案。AI 推荐学校，按透明规则分为冲刺 / 匹配 / 稳妥（不给录取概率）；院校数据标明“AI 估计”，可以粘贴官网文字核实。路线图按学期排到申请截止，临近的里程碑自动进入待办。文书只给思路和修改意见， 不代写 。 Windows 和 macOS，浅色和深色 Windows 10 / 11（x64） ScholarBoard-x.y.z-setup.exe macOS 13 及以上（Apple 芯片和 Intel 通用） ScholarBoard-x.y.z-mac-universal.dmg - Windows ：如果提示“Windows 已保护你的电脑”，点“更多信息 → 仍要运行”。安装包没有代码签名。 - macOS ：把 Scholar Board 拖进“应用程序”。应用没有经过 Apple 公证，第一次打开会被拦截：到“系统设置 → 隐私与安全性”，在底部点“仍要打开”。macOS 13、14 也可以按住 Control 点按应用，
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, ap-courses, canvas, college-admissions, deepseek, electron
+
+---
+
+### 🌟 [9routerx](https://github.com/yanstd888/9routerx)
+- **项目语言**: Go
+- **星标数量**: ⭐ 339
+- **核心概述**: Self-hosted LLM gateway in one Go binary: 395 providers, 245 free models. Use Claude Code, Cursor, Codex & Cline: auto-failover, token saver, reversible compaction, per-key budgets. 9Router / LiteLLM alternative.
+- **大概是做什么的**: 9RouterX — FREE AI Router & Token Saver (Single Binary) High-performance local AI gateway and OpenAI/Anthropic-compatible LLM router compiled into a single Go binary. Cut tool-output token consumption by 20–40% , automate multi-tier failover ( Subscription → Cheap → Free ), and route across 399 AI providers and 245 free models with zero Node.js runtime overhead. 9RouterX is the self-hosted 9Router & LiteLLM alternative — one native Go binary you own: per-key financial governance, semantic cache, and 245 free models (24 keyless) running locally on port 20128 . If 9RouterX helps your workflow, please give the repository a star — it helps other developers discover the project. Quick Start • Why 9RouterX? • Comparison • Key Features • What's New • Supported Clients • Free Providers • Database Sharing • Screenshots • Setup Guide • Architecture Matrix • FAQ • Docs • Wiki Read this README in: English • Bahasa Indonesia • 中文 • 日本語 399 Built-in Providers · 35 OAuth-category Entries · 33 Free-category Entries · 245 Cataloged Free Models ( 24 Keyless) · 5 Build Targets · 1 Binary 9RouterX (9Rou
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: 9router, ai-agents, ai-gateway, anthropic, claude-code, cline
+
+---
+
 ## 🕔 2026-12-10 07:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 80 个候选项目中筛选出 6 个未推荐过的新项目。
