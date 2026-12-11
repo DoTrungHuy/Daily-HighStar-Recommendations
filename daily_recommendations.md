@@ -1,3 +1,67 @@
+## 🕔 2026-12-11 18:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 117 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [creatorhub](https://github.com/3441293738/creatorhub)
+- **项目语言**: Python
+- **星标数量**: ⭐ 4,948
+- **核心概述**: 本地优先的 11 平台 AI 创作与矩阵工作台：采集监控与增长预警 → AI 文案拆解 → 视频二创无限画布 → 矩阵群发（支持指纹浏览器与 MCP）。覆盖抖音/小红书/海外小红书(RedNote)/快手/视频号/哔哩哔哩/TikTok/YouTube/Instagram/X(Twitter)/Facebook | Local-first AI Creator Studio
+- **大概是做什么的**: 本地优先的 11 平台 AI 创作与矩阵运营工作台，支持 抖音 / 小红书 / 海外小红书 (RedNote) / 快手 / 视频号 / 哔哩哔哩 / TikTok / Instagram / X (Twitter) / Facebook / YouTube 。 一站打通 多平台账号矩阵与 AdsPower 指纹托管 、 关键词与首页个性化推荐流采集 、 主页作品 / 评论 / 弹幕监控与爆款增长预警 、 三层视频图文文案提取与 AI 爆款拆解 、 节点式 AI 生图生视频无限画布与视频二创工坊 、 跨平台错峰矩阵群发与私信互动 ，以及 内置流式 AI 助手与本地 MCP Server 。账号登录态、SQLite 数据库与媒体文件 100% 保存在本机，各平台详细能力以使用指南为准。 在线预览使用脱敏示例数据，仅展示界面与交互；真实登录、采集、下载、二创和发布需要在本地运行。 采集与选题洞察 11 平台关键词采集、 首页个性化推荐流采集与选题去重 、无水印视频/图集/原图封面与命令行下载 关键词采集 · 推荐流采集 监控与增长预警 主页作品 / 评论 / 弹幕秒级监控、 作品播放量与点赞量滑动窗口增长监控与预警 、飞书 / 钉钉 / Bark / Telegram / Webhook 推送 主页监控 · 增长预警 · 通知中心 文案提取与 AI 拆解 原生字幕直读 / ASR 语音转写 / 视觉 OCR 三层流水线，融合高赞评论输出结构化拆解，支持 TXT / SRT / Markdown / Excel 与旁路归档 文案提取与拆解 AI 二创与无限画布 节点式 AI 生图生视频无限画布 ���原生接入即梦 Seedance / 海螺 H3 / 可灵 / 中转网关）、 持久化角色/产品/场景资产库 、爆款结构复刻、FFmpeg GPU 编译与剪映草稿导出 视频二创与画布 矩阵群发与互动 11 平台一键/错峰矩阵群发、本地与平台双草稿箱、自定义封面、全平台聚合私信、自动评论与先审后发 发布与群发 · 矩阵与私信 环境隔离与 AI / MCP 独立 Profile / 代理池 / AdsPower 指纹浏览器免扫码托管 、可配置风控中心、全局流式 AI 助手 与本地只读 MCP Server 浏览器与 AdsPower · AI 助手与 MCP 抖音 主页作品 / 评论 / 弹幕监控、关键词与推荐流采集、抖音官方 CLI 增强、下载、发布与私信管理 小红书 主页笔记 / 评论监控、关键词与推荐流采集、下载、图文/视频发布（支持存草稿）与私信管理 海外小红书 四域名隔离（
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, ai-video, bilibili, content-monitoring, douyin, facebook
+
+---
+
+### 🌟 [deepclaude](https://github.com/aattaran/deepclaude)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 2,296
+- **核心概述**: 将 Claude Code 的自主代理循环与 DeepSeek V4 Pro、OpenRouter 或任何与 Anthropic 兼容的后端结合使用。相同的用户体验，便宜 17 倍。
+- **大概是做什么的**: 将 Claude Code 的自主代理循环与 DeepSeek V4 Pro 、 OpenRouter 或任何 Anthropic 兼容的后端结合使用。相同的用户体验，便宜 17 倍。想要 0 美元 API 计费（无 API 密钥）吗？查看 subagents-mcp — 在 claude.ai 中使用 DeepSeek / Qwen / GLM (local Ollama) 、 Kimi Code 、 Gemini ( agy + gemini ) 、 Codex 和 Claude ，并在 1 个命令中使用 Claude Code ( claude mcp add subagents -- npx -y github:aattaran/subagents-mcp )。为什么 DeepSeek 作为您的构建者？ （126 次运行的实时基准测试）：在 8 个模型和 4 个提供商中，DeepSeek Flash（每次构建 0.03 美��，平均 118 秒）与 pass@1 上的顶级模型相匹配，并将其与跨家庭审阅者配对，运行速度比顶级构建器 + 廉价审阅者快 2.8 倍，捕获的实际错误最多增加 3 倍（数据和图表）。 Claude Code 是最好的自主编码代理，但每月费用为 200 美元，有使用上限。 DeepSeek V4 Pro 在 LiveCodeBench 上的得分为 96.4%，输出代币成本为 0.87 美元/M。 Deepclaude 在保留身体的同时交换大脑：一切正常：文件读取、编辑、bash 执行、子代理生成、自主多步编码循环。唯一的区别在于哪个模型思考。
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, anthropic, claude-code, deepseek, mcp, openrouter
+
+---
+
+### 🌟 [nanolize](https://github.com/NVlabs/nanolize)
+- **项目语言**: Python
+- **星标数量**: ⭐ 952
+- **核心概述**: 将任何存储库纳米化为纳米存储库。代码减半，并保留所有（选定的）行为。不和谐：https://discord.com/invite/dfVuTAB4GD
+- **大概是做什么的**: 💡 TLDR：nanolize 将存储库从头开始重写为 Nano 存储库。一半的令牌，并保留所有（选定的）行为。代理每天都会编写更多的代码，并且代码库会不断膨胀。膨胀是认知负荷。代理每次读取、编辑或运行代码时都会用代币付费。 nanolize 重写了代码，以便每一项任务的成本都更低。安装一次 nanolize，命名一个存储库，然后您已使用的编码代理将进行重写。 🎬 在 YouTube 上观看 nanolize 视频。 nanolize 需要 Python 3.11+、Git 和已登录的编码代理。克劳德·科德和双子座跑者还需要bwrap（泡泡纸）。 1. 安装运行时并将 nanolize 放在代理启动的 PATH 上：不带 uv（ pipx 或标准 venv ） 2. 将插件添加到您的代理（或直接在任何其他 MCP 客户端中使用 nanolize 服务启动 MCP 服务器）： 将您的存储库放在一行中 在干净的 Git 签出旁边开始对话并调用 nanolize ：将打开一个本地页面，您可以在其中选择要保留的功能并按 Submit 。附加scope=all unattended=on 以在没有交互的情况下端到端运行。右
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, claude-code, codex, coding-agents, llm, mcp
+
+---
+
+### 🌟 [kivio](https://github.com/kivio-app/kivio)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 647
+- **核心概述**: 适用于您已使用的编码 CLI（Claude Code、Codex、OpenCode 等）的开源桌面工作区，以及 Rust 代理、翻译和屏幕问答。
+- **大概是做什么的**: macOS / Windows 本地多 CLI 编排工作台 · 纯 Rust Agent 引擎 · 屏幕级 AI 助手 简体中文 · English · 发行说明 · 更新日志 下载安装 · 本地 CLI 编排 · Rust 引擎实测 · 翻译与 Lens · 默认热键 · 开发指南 · QQ 群 1104450740 不必替换本机已装好的 Claude Code、Codex 或 Antigravity——Kivio 用一个 33 MiB 的原生桌面应用，把 10+ 本地编码 CLI 调度与跨代理派工 、 纯 Rust 内置 Agent 循环 ，以及常驻托盘的 翻译 / 截图 OCR / Lens 视觉问答 收进同一个工作区。无需注册账号，自带订阅或 API Key，对话与资料均保存在本机。 欢迎通过 GitHub Issues 或 QQ 群 1104450740 联系赞助合作。 感谢 Crab-ai 赞助本项目。Crab-ai 提供统一的大模型聚合 API，可通过一个 API Key 接入多款主流模型。 注册 Crab-ai → 只要本机安装并登录了对应的编码 CLI，无需二次配置即可在同一个工作台中切换调用、审查代码改动，并让不同 CLI 互相协同。 - 支持 10 款外部 CLI 代理 — 自动探测本机 Claude Code 、 Codex CLI 、 Antigravity 、 Gemini CLI 、 OpenCode 、 Grok CLI 、 Kimi CLI 、 Pi 、 Hermes 、 DeepSeek Harness ；支持导入既有原生会话，绑定原工作目录无缝续聊。 - 不污染原生配置的独立环境 — 支持从 cc-switch 导入或单独指定第三方供应商与环境变量， 仅对 Kivio 拉起的进程生效 ，不修改本机原有的 /.claude 、 /.codex 等配置文件。 - 跨 CLI 派工与语音编排 — 内置 Kivio-server 本机 MCP 服务，可在 Codex 对话中直接让 Antigravity 独立审查代码（子对话自动归组在父对话下）；支持通过实时语音编排跨项目派发任务，以及跨设备配对委派。 - Git Worktree 隔离与右侧审查 Dock — 支持按项目与独立 Git Worktree 隔离多代理并行修改，每轮回复自动生成变更文件卡片，一键联动右侧文件树、行级 Diff、分支提交与内置终端。 2. 纯 Rust 内置 Agent 与轻量控制 除编排外部 CLI 代理外，Kivio 内置自研纯 Rust 引擎 kiv
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, byok, claude-code, desktop-app, macos, mcp
+
+---
+
+### 🌟 [sleepytoken](https://github.com/erkamyaman/sleepytoken)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 858
+- **核心概述**: 在您睡觉时花费剩余的 AI 代币，将笔记中的想法转化为项目。
+- **大概是做什么的**: 你睡觉吧。你的代理人没有。您的 AI 使用量会在凌晨 3 点重置，仍有 40% 未使用。 sleepytoken 会花费它。它会读取您的笔记和代理会话，挑选您从未接触过的想法，然后您的编码代理会在一夜之间构建它们。没有提出任何问题。安装·发布·代理·创意来源·土耳其制造的安全🇹🇷，作者：erKam Yaman·❤️赞助我一个示例之夜（文档/演示之夜），通过 sleepytoken 重放进行播放。阅读您的 Claude、Codex、Gemini 和其他代理会议、您的笔记、TODO 评论和问题，并对您不断回顾的想法进行排名。一名特工阅读了排序后的想法并选择了今晚的工作：未完成的、值得做的、以及在几个小时内独自完成的。每个想法一次只能做出一个决定，代理会根据您自己的笔记自行回答每一个问题。结果是 SPEC.md 。每个代理并行工作。当一个达到极限时，下一个会从NOTES.md 接管任务。当窗口重置时，该代理就会回来。无论您是否使用，您的订阅都会重置。 Claude Pro 和 Max、ChatGPT Plus 和 Pro (Codex)、Gemini、Grok、Cursor 和 Copilot
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai, ai-agents, automation, claude-code, cli, codex
+
+---
+
+### 🌟 [open-factory-spec](https://github.com/warpdotdev/open-factory-spec)
+- **项目语言**: 多语言
+- **星标数量**: ⭐ 598
+- **核心概述**: Open Factory Spec 是用于构建软件工厂的开放式声明性规范。
+- **大概是做什么的**: 将软件工厂定义为代码的开放规范。什么是开放工厂规范？开放工厂规范是一个声明性的、版本控制的规范，用于描述软件工厂的架构和行为，独立于运行它的基础设施。软件工厂将代理系统集中到一个共享配置中，以构建高质量的软件。这意味着从每个贡献者计算机上的本地化代理设置发展到单一定义，以便团队可以一起构建、测量和改进代理输出。开放工厂规范定义了使这成为可能的基础设施。它是一个由代理、工作流、触发器、执行环境、治理控制和评估循环组成的协调系统，定义为结构化 Markdown 和 YAML 文件：这些文件共同编码了工程组织如何构建软件： - 蓝图：工作如何在代理、人类和系统之间移动。 - 工人和技能：代理职责、说明、可重复使用的手册以及模型或线束配置。 - 自动化和网络钩子
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agentic-ai, ai-agents, coding-agents, developer-tools, factories-as-code, open-specification
+
+---
+
 ## 🕔 2026-12-11 03:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 154 个候选项目中筛选出 6 个未推荐过的新项目。
