@@ -1,3 +1,67 @@
+## 🕔 2026-12-12 09:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 155 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [pebrel](https://github.com/Kuddev/pebrel)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 4,104
+- **核心概述**: 快速、GPU 加速的跨平台终端、SSH 工作区和 AI CLI 工作流程的本机主页，用 Rust 编写。
+- **大概是做什么的**: 快速、GPU 加速的跨平台终端、SSH 工作区和 AI CLI 工作流程的本机主页。使用 Rust 和 GPUI 构建，适用于 Windows、macOS、Linux 和 Android。 English · 简体中文 · 日本语 特别感谢AIAPI对本项目的赞助！ AIAPI致力于构建网络上最稳定的AI模型中继，为独立开发者、技术团队和企业提供统一的API。我们提供全功率、无节流的 Claude 和 GPT 模型——零脑白质切除术、零稀释和 100% 纯原生性能。凭借动态多路由调度的高可用性、完全透���的延迟和计费以及始终为您提供支持的顶级售后支持，AIAPI 与官方费率相比，将 API 成本降低了 40%–98%。如需商务合作或赞助，请联系：fickleheartkeys@163.com Pebrel微信社区 用微信扫一扫即可加入。 2026 年 12 月 16 日之前有效。单击图像可查看大图。 Pebrel（以前称为 Nebula）将本地 shell、远程 SSH/SFTP 主机、项目文件和 AI 编码 CLI 统一到跨桌面和桌面的本机 GPU 加速工作区中。
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, ai-terminal, android, claude-code, codex, cross-platform
+
+---
+
+### 🌟 [poe2brain](https://github.com/lifan-builds/poe2brain)
+- **项目语言**: Python
+- **星标数量**: ⭐ 306
+- **核心概述**: 代理原生 Path of Exile 2 (1.0) 智能引擎和实时网络工作台：无头 LuaJIT PoB2 脱水、353 个卧铺构建、Trade2 升级、制作 EV 和 2AM 过滤器（45 个 CLI+MCP 工具、GPL-3.0）
+- **大概是做什么的**: -38bdf8?style=flat-square) Give Claude Code, Cursor, Antigravity, Codex, or Cherry Studio real Path of Exile 2 (PoE2) math — zero PoE1 hallucinations, zero POESESSID . 中文玩家请直接点这里： 简体中文完整说明 ( README ZH.md ) ｜ Windows 零编译保姆安装 ｜ AI 客户端接入与提示词 不会命令行？ 直接把仓库地址 https://github.com/lifan-builds/poe2brain 发给你的 AI 助手（Claude Code / Cursor / Codex / Antigravity），说一句 「帮我把 poe2brain 克隆下来并按 README ZH.md 装好依赖、初始化 PoB2 并接入 MCP」 即可全自动完成！ Inspiration & Shoutout: Inspired by 流放降临-某雷 and exilemoulei/pob4agents for pioneering agentic Path of Exile 1 workflows. poe2brain is an independent clean-room engine built from the ground up specifically for Path of Exile 2 (PoE2) — if you play PoE1, go check out pob4agents ! General-purpose LLMs constantly hallucinate Path of Exile 1 mechanics onto Path of Exile 2 — quoting 75% Block caps, Scouring Orbs, Crafting Bench mods, removed Homogenising Omens, or fake PoB-warrior DPS inflated by unsustainable flasks and 100% Shock. poe2brain replaces guesswork with a single typed Python 3.12+ engine exposing 61 MCP tools ( poe2brain-mcp ) and 96 CLI commands ( poe2 ... --json
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, loot-filter, mcp, mcp-server, path-of-building, path-of-exile-2
+
+---
+
+### 🌟 [codex-threadripper](https://github.com/Wangnov/codex-threadripper)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 395
+- **核心概述**: 使 Codex 线程历史记录与一个提供者存储桶保持一致。
+- **大概是做什么的**: Keep Codex thread history in one provider bucket. Homebrew · npm · crates.io · cargo-binstall · GitHub Release 你有没有遇到过这种情况：在 Codex 里切到另一个 model provider，然后发现之前的会话全不见了？打开 Codex.app，列表空空如也；执行 codex resume ，什么都恢复不了。 会话其实还在，只是 Codex 的 SQLite 状态库里每条线程记录了创建它的 provider，切换 provider 之后 Codex 只会显示当前 provider 的线程，其他的就像蒸发了一样。 codex-threadripper 就是为了解决这件事而生的。它会把 Codex 的 SQLite 状态库和 rollout JSONL 首行里的 provider 字段统一收敛到你当前用的那个，这样不管你来回怎么切， codex resume 、Codex.app 和 app-server 客户端都能看到完整的历史记录。 - 你会在同一个 Codex 里频繁切换不同的 model provider - 你希望所有历史会话在任何 provider 下都能打开和续接 - 你不想每次切完 provider 之后手动处理这个问题 本项目链接并认可 LINUX DO 社区。欢迎在社区讨论帖中交流使用体验、问题和改进建议。 从 最新 GitHub Release 下载对应平台的压缩包、安装脚本或 MSI 安装器。 - status ：查看当前 provider、SQLite 里各 provider 的线程分布，以及后台服务的运行状态 - sync ：立即执行一次收敛。执行前会在 SQLite 状态库旁边的 backups/ 目录里写一份带时间戳的备份；如果 rollout 首行需要改写，也会写 compact journal - bucket switch ：把全部历史切到指定 provider 可见桶；首行有 padding 时原地 patch，Legacy 模式下旧的冷 rollout 需要扩容时会安全重写并补 padding；分页历史需要扩容时会保持 rollout 和对应 SQLite 行不变并返回部分成功，避免破坏 Codex 的历史偏移 - bucket prepare ：检查 rollout 首行 padding；需要扩容首行的文件会被跳过，避免替换仍可能被 Codex 写入的日志文件 - watch ：持续监听 config.toml
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, cli, codex, developer-tools, openai-codex, worktree
+
+---
+
+### 🌟 [creative-director-skill](https://github.com/smixs/creative-director-skill)
+- **项目语言**: Python
+- **星标数量**: ⭐ 346
+- **核心概述**: 世界级创意总监的技艺。方法论驱动的构思（SIT、TRIZ、横向思维、双联）+ 戛纳国际创意节评估引擎，由 571 个传奇获奖案例库提供支持。
+- **大概是做什么的**: 人工智能没有创造力。有胜利者的方法论。 Креатива в AI нет。 Есть методологии победителей。 🎬 创意总监技能 🇷🇺 Читать на русском 🌐 完整的方法分解，所有 20 种技术和流程 → cd-skill.com 与 Paul Deadcough 合作创建。一位 AI 创意总监使用世界一流的方法生成广告概念，根据 Cannes/D&AD 校准标准对其进行评分，递归细化直至达到质量阈值，并根据 571 个传奇活动的库校准每个想法，以检测饱和度并确保原创性。不是头脑风暴玩具。一个结构化的创作过程，反映了顶级机构（Droga5、Wieden+Kennedy、Mother）的实际工作方式——洞察先于想法，方法论高于自由联想，诚实评估高于奉承，与标准校准高于从零开始发明。 - 571 个案例库，每张卡上都有完整的洞察力/机制/为什么起作用/窃取结构 - 17 轴 frontmatter 模式 - 每张卡都标记为模式 (P01-P18)、行业、格式、情感（第 1/2 层）
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: advertising, agent-skill, ai-agent, ai-creative, brainstorming, cannes-lions
+
+---
+
+### 🌟 [docs](https://github.com/dapr/docs)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 1,015
+- **核心概述**: Dapr 用户文档，用于构建 docs.dapr.io
+- **大概是做什么的**: 如果您想探索 Dapr 文档，请访问文档网站：https://docs.dapr.io 此存储库包含生成上述网站的 markdown 文件。请参阅下文，了解有关在本地环境中运行以对文档做出贡献的指南。 Dapr 文档处理分支的方式与大多数代码存储库不同。每个分支都被标记为匹配运行时版本的主要版本和次要版本，而不是拥有主分支或主分支。目前维护以下分支： 分支网站说明 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- v1.19（主要） https://docs.dapr.io 最新 Dapr 发布文档。拼写错误修复、澄清和大多数文档都位于此处。 v1.20（预发布）https://v1-20.docs.dapr.io/ 预发布文档。仅适用于 v1.20+ 的文档更新请移至此处。有关更多信息，请访问 Dapr 分支结构文档。贡献指南 做出贡献之前
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, cloud-native, cncf, dapr, dapr-workflow, distributed-systems
+
+---
+
+### 🌟 [open-asm](https://github.com/oasm-platform/open-asm)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 316
+- **核心概述**: 开源攻击面管理。发现资产。识别暴露情况。拥有您的安全数据。
+- **大概是做什么的**: 开放攻击面管理 (OASM) 开源攻击面管理。发现资产。识别暴露情况。拥有您的安全数据。 OASM 是一个可自托管的开源攻击面管理平台。它盘点面向互联网的资产，通过可插拔连接器运行分布式扫描，并使用 AI Studio（一种直接处理该数据的安全代理）跟踪一个工作区中产生的漏洞。安全团队不再将电子表格、一次性扫描仪和仅限托管的工具拼凑在一起。 📖 文档 → docs.oasm.io - 社区和资源 外部攻击面的增长速度超出了团队的追踪速度：被遗忘的子域、暴露的端口、过时的框架、泄露的 URL、配置错误的云资产。点扫描仪一次回答一个问题；托管的 ASM 工具可以回答这些问题，但将您的资产数据保留在其他人的基础设施上。攻击面管理 (ASM) 实际上意味着三个循环： 1. 发现 — 枚举暴露的内容（域、IP、端口、服务、技术、URL、TLS 证书）。 2. 评估——针对这些资产运行扫描仪，也不
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, attack-surface-management, cybersecurity, easm, oasm, open-asm
+
+---
+
 ## 🕔 2026-12-11 18:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 117 个候选项目中筛选出 6 个未推荐过的新项目。
