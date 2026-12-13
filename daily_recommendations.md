@@ -1,3 +1,67 @@
+## 🕔 2026-12-13 15:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 153 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [alethe-agents](https://github.com/Kc1t/alethe-agents)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 1,276
+- **核心概述**: Local-first desktop workspace for running Claude Code, Codex, Copilot and shells side by side, with real PTYs, split panes, persistent layouts and session history.
+- **大概是做什么的**: The multi-agent coding workspace. Run Claude Code, Codex, Copilot and your shells side by side — in one local-first desktop app. Video: Stop Using One AI Agent at a Time: Orchestrate AI Agents Author: Kauã Miguel · YouTube @kc 1t On a Mac? Alethe for macOS is a separate native SwiftUI app: Kc1t/alethe-agents-mac . This repository builds the Windows and Linux app. Alethe is an early public release. The desktop app is free, open source, and local-first, not local-only: update checks and provider usage polling are on by default, while other network features are optional or action-triggered. Manual GitHub Gist Sync is already available; first-party hosted sync or cloud backup may be offered separately later. See the privacy and data-flow guide. https://github.com/user-attachments/assets/e5e52485-51e8-476c-acf3-4a5a5400dacf One agent in one terminal is easy. Five agents across three repositories is the actual job — and that is where terminal tabs stop working: sessions get lost, MCP servers drift out of sync between agents, and nobody knows which agent is doing what, where. Alethe is a de
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, claude-code, codex, mcp, tauri, terminal
+
+---
+
+### 🌟 [open-second-brain](https://github.com/itechmeat/open-second-brain)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 652
+- **核心概述**: Shared memory 🧠 for your AI agents across every machine you use. A nightly 😴 dream pass turns repeated corrections into confirmed rules, while agents search past decisions and post questions for you on a live board. Connects to Claude Code, Codex, Hermes, with an MCP server for anything else.
+- **大概是做什么的**: Open Second Brain is a program that runs on your machine and connects to the AI coding agents you use: Claude Code, Codex, Grok and others. It keeps the corrections, decisions and notes your agents save, turns corrections that repeat into rules, and lets later sessions, in the same agent or a different one, use those rules. You correct an agent, and the next session makes the same mistake. You switch agents, and the new one knows nothing the old one learned. With Open Second Brain connected, an agent can save a correction through its tools, and every connected agent can read the rules that come out of saved corrections. Every record names the agent that wrote it. Once a day a background pass, called dream, makes a rule of a correction that keeps coming back. A rule stays while agents record that they applied it; it is retired when that record goes stale, when agents report it outdated, or when you reject it. An example. You tell your agents a few times not to use internal abbreviations, and they save it each time: On hosts with a session-start hook, such as Claude Code and Codex, eac
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-memory, ai-agents, bun, claude-code, codex, coding-agents
+
+---
+
+### 🌟 [GemBridge](https://github.com/mingzi206-gh/GemBridge)
+- **项目语言**: Python
+- **星标数量**: ⭐ 573
+- **核心概述**: Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up.
+- **大概是做什么的**: English 简体中文 繁體中文 日本語 Español 한국어 Security Policy Changelog GemBridge is a local MCP server ( /mcp , OAuth 2.1 + Bearer) and async task gateway ( /v1/ , /jobs ) that lets cloud AI web clients like Gemini Web , Claude Web , and Meta Muse work directly on your local repositories over HTTPS. Even when a cloud client has no native Windows/desktop app and runs inside an isolated cloud VM that cannot reach localhost , GemBridge bridges it straight to your local project files, test runners, and existing local stdio MCP servers with automatic pre-mutation snapshots and 1-click rollback. It requires no custom domain, runs with two Python dependencies ( starlette , uvicorn ), and includes a local web control console (loopback-only by default, with opt-in token-authenticated LAN/Tailscale mode for headless Linux) for managing workspaces, permissions, checkpoints, one-time pairing codes, and both local stdio and remote Streamable HTTP MCP servers. - Native Remote MCP ( /mcp ) : Streamable HTTP ( 2025-11-25 , including notifications/progress SSE keepalive streaming when progressToken is supplied)
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, antigravity, developer-tools, gemini, mcp, oauth2
+
+---
+
+### 🌟 [FlowX](https://github.com/AIpRoBuilder/FlowX)
+- **项目语言**: Python
+- **星标数量**: ⭐ 449
+- **核心概述**: The execution layer for AI agent capabilities. Turn complex procedures into interactive, executable workflows that agents can build, invoke, reuse, and evolve. Build once. Invoke anywhere. Evolve through use.
+- **大概是做什么的**: FlowX — Build capabilities your Agent can call. Turn repeatable procedures into interactive, executable workflows your agent can invoke, reuse, and evolve. 🧩 Agent Capability · FlowX helps AI agents build, invoke, interact with, and evolve Agent Capabilities —saved, executable workflows with explicit steps, checks, versioned artifacts, and a local service runtime. Under the hood, FlowX is a Workflow Compiler ( WorkflowBuilder ) paired with a local Service Manager ( ServiceManager ): FlowX does not call an LLM itself; it sends contracts to your coding agent, audits and tests what comes back, publishes versioned workflows, and runs them so your host agent can call them again through MCP, the Python SDK, or CLI scripts (and build them through A2A). Describe → Build & Verify → Invoke → Interact → Evolve → Reuse Original upstream: AIpRoBuilder/FlowX · Attribution notice · Source provenance and verification. FlowX remains Apache-2.0 licensed; compliant forks and reuse are welcome. - [2026.11.26] 🔍 Workflow input inspection. Added describe workflow (MCP, SDK, and skill CLI) plus GET /api/
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-control-plane, agent-workflows, ai-agents, ai-agents-automation, ai-agents-framework, blender
+
+---
+
+### 🌟 [dsh-design-studio](https://github.com/OrderG-X/dsh-design-studio)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 319
+- **核心概述**: DeepSeek Harness AI 设计工作台｜一句话出三版，点选编辑，逐像素比对转代码。155 套模板、168 个组件、1,506 个图标、9 种代码目标。AI design studio for DSH with live previews, visual editing and pixel-checked code handoff.
+- **大概是做什么的**: DeepSeek Harness 右侧栏里的 AI 设计工作台 一句话看三个方向，选中一版做全套。在画布上改细节，转成代码后逐屏比对。 快速上手 · 动效 · 交付 · 更新 · 答疑 · 文档 演示录自 DSH，使用脚本回放 AI 生成的设计稿。 设备框里的三版首页 导出的整套展示图 1. 在 DSH 打开 插件 → 添加插件 ，输入 dsh-design-studio ，安装后点 立即启用 。 2. 新建会话选 设计模式 ，把下面这句话发给模型。普通会话也可以点输入框左下角的 设计台 。 3. 在画布上对比三个方向，点 用这版 生成其余页面。选中元素或按 P 画圈，把修改要求加入对话再发送。 给社区健身房做一款会员 App。先给我三版首页，让会员一眼看见今天的课和下次预约。 手动调参消耗 0 Token。 在本地设计里调「元素样式」，点「保存」写回文件。「加入对话」只生成草稿，由你发送。 在 素材库 → 模板 搜索作品名。四套模板各有四屏，交互无需脚本。绒语集另用动态 WebP 呈现小熊猫的表情。 绒语集 · MochiLang 打卡时小熊猫探头眨眼，完成微课后眯眼笑。 纸片集 · Cardfolio 16 张名片在卡包、3D 螺旋等五种布局间切换。 密纹黑胶 · Miwen Vinyl 换唱片时唱臂抬起，下一张转起来再落针。 步单 · PaceSlip 小票分十步吐出，签名后沿锯齿撕下。 素材库还提供 1,506 个图标 （110 个离线内置）、 18 款字体 和 64 张 AI 占位图 。设计规范可新建、编辑、复制、删除，也能从现有项目提取。 14 种载体与自定义外壳 · 9 个代码目标 界面 · 网页、App、微信小程序、平板、桌面软件、DSH 插件、嵌入式屏幕。 内容与数据 · 海报、幻灯片、邮件、简历、单据证书、数据大屏、路线图与导图。另可用 framed 套用自定义外壳。 在 转成代码 里选目标、目录和页面。模型按 HANDOFF.md 逐屏实现，用 compare design 标出设计稿和实现之间的像素差异。 Web React · Vue · Next.js · HTML 本地页面或开发服务器截图 跨平台 Flutter Flutter Web 预览 小程序 uni-app · 微信原生 uni-app 比对 H5，原生用微信开发者工具查看 嵌入式 LVGL (C) · Qt Quick / QML 本机渲染或提供模拟器、板端截图 直接交付设计稿 · 导出 PNG、PDF、可点击 PPT、离线 HTML 或 ZIP，也可以扫码在手机上试用原
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, ai-design, canvas, code-generation, dashboard, deepseek
+
+---
+
+### 🌟 [clawket](https://github.com/p697/clawket)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 372
+- **核心概述**: Open-source mobile app for your AI agents: OpenClaw, Hermes, Codex, Claude Code, Pi and DeepSeek Harness
+- **大概是做什么的**: Your agents. Always with you. Clawket is an open-source iOS and Android app for the AI agents running on your own computer or server: OpenClaw, Hermes Agent, Codex, Claude Code, Pi, and DeepSeek Harness. Chat with your agents, follow their tool calls, approve the next step, and manage their work from your phone. Android · Google Play The screenshots above show Clawket 3.0. Store versions may differ. Clawket 4.0 in development. Open a conversation on your phone or desktop, select an agent by its avatar, and jump to a chapter in a long reply. Questions and approvals stay visible until you handle them. Open Clawket Web to continue selected chats for up to 30 minutes. Access starts read-only. See the desktop and browser guide and interface design in Chinese. - Keep your agents together. One roster for agents across your connections, with recent activity and quick access to conversations. - Follow the work as it happens. Streaming replies and detailed tool calls live alongside the conversation. - Switch sessions with context. Find and resume sessions, including those created through chann
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, claude-code, codex, hermes-agent, mobile-app, openclaw
+
+---
+
 ## 🕔 2026-12-13 00:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 155 个候选项目中筛选出 6 个未推荐过的新项目。
