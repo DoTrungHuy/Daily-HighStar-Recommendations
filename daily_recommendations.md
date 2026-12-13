@@ -1,3 +1,67 @@
+## 🕔 2026-12-13 00:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 155 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [SkillOpt](https://github.com/microsoft/SkillOpt)
+- **项目语言**: Python
+- **星标数量**: ⭐ 19,874
+- **核心概述**: SkillOpt is a text-space optimizer that trains reusable natural-language skills for frozen LLM agents through trajectory-driven edits, validation-gated updates, and deployable best_skill.md artifacts.
+- **大概是做什么的**: SkillOpt: Executive Strategy for Self-Evolving Agent Skills Train agent skills like you train neural networks — with epochs, (mini-)batchsize, learning rates, and validation gates — but without touching model weights. 🧭 SkillOpt is part of the AgentOpt series , which covers each part of an agent system: SkillLens · SkillOpt · Resource2Skill · EnvOpt · EvalOpt · Freehand. See the AgentOpt series page. 📖 For installation, data preparation, training/eval commands, configuration, and framework internals, start with the versioned SkillOpt documentation. A concise rendered overview is available in the Documentation & Reproduction Guide, and longer-form engineering analysis appears on the Technical Blog. We also maintain a Changelog for released and unreleased changes. - [2026-12] ⭐ Thank you, stargazers! See everyone who starred SkillOpt on the new stargazers page. - [2026-11] 🎤 SkillOpt is accepted to NeurIPS 2026 as a Spotlight! See you in Sydney! - [2026-11] 🏆 SkillOpt won 1st Place in the Executive Challenge at the Microsoft Global Hackathon 2026 (badge, issued by The Microsoft Gar
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-skills, agentopt, ai-agents, llm-agents, prompt-optimization, self-evolving-agents
+
+---
+
+### 🌟 [hi-harness](https://github.com/hi-harness/hi-harness)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 351
+- **核心概述**: Turn Codex, Pi, or OpenClaw into a personal agent that remembers the plan and follows up for you.
+- **大概是做什么的**: Turn the Harness you already use into a proactive personal assistant. Open Source · Bring Your Own Harness · Proactive AI Try the interactive demo → Codex, Pi, and OpenClaw can already do a lot once you ask. But between conversations, it’s usually up to you to spot a change, remember where you left off, and start the next round of work. We built hi harness because an assistant should be able to notice what changed, keep a goal moving, and learn how you work. When a decision needs your attention, it should bring you in. hi harness gives the Harness you already use that ability. hi bot is your desktop companion in hi harness. It keeps you up to date, brings important changes to your attention, and lets you weigh in without keeping a chat window open. https://github.com/user-attachments/assets/757df03d-48fa-49c3-8b6f-0ae78d23bb04 Explore the interactive demo → Channel plugins connect hi harness to Feishu, DingTalk, and desktop notifications. Use Composio to connect Gmail and other apps. A separate Decision Model weighs each incoming event against your context, goals, and progress. It ca
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-harness, ai-agents, codex-cli, desktop-app, openclaw, personal-agent
+
+---
+
+### 🌟 [Awesome-Robot-Use-Agent](https://github.com/kairunwen/Awesome-Robot-Use-Agent)
+- **项目语言**: Python
+- **星标数量**: ⭐ 335
+- **核心概述**: A curated collection of papers, research blogs, open-source tools, benchmarks, and community demos for robot-use agents, including demos powered by GPT-6 Astra. —— Explore our searchable website.
+- **大概是做什么的**: Awesome Robot Use Agent (RUA) Articles · Papers · Projects · Benchmarks · Social Demos · Learning Resources · Blogs A robot-use agent is an AI system that reasons about user-specified goals, plans actions, and acts in the physical world by using robots as tools through available skills and perception/control interfaces. It uses observations and execution feedback to assess progress, adjust plans, and attempt recovery from failures. A curated collection of articles, papers, open-source projects, community demos, and benchmarks for robot-use agents . Explore how AI agents connect to robots, use perception and control tools, generate executable code, and learn from execution feedback to carry out tasks in simulation and the physical world . - Methods & Frameworks - Systems & Frameworks - Environment & Sandbox - Learning Resources 🤝 Contributing · 📖 Citation - Understand: Start with Robot-Use Agents and Surveys for an overview. - Explore: Discover approaches in Methods & Frameworks. - Build: Find Systems & Frameworks, Tools & Utilities, and Environment & Sandbox for your project. - Eva
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, awesome-list, robot-use
+
+---
+
+### 🌟 [agent-sim](https://github.com/Developing-Gamer/agent-sim)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 729
+- **核心概述**: MacOS & iOS simulators for AI agents, on Linux VMs (No GPU).
+- **大概是做什么的**: iOS simulators for AI agents, on ordinary Linux machines. No Mac, no GPU. Safari on Apple's iOS runtime, on a Linux VM, recorded at 60 fps (the GIF is 15). agent-sim is built on x86Sim by designgears. x86Sim is what runs Apple's iOS simulator on Linux, and it has done that since its first release. agent-sim is the agent layer on top of it. If agent-sim is useful to you, star x86Sim too. agent-sim takes the iOS simulator that x86Sim runs on an x86-64 Linux VM and gives agents what they need to test iOS apps: install an .ipa , read the screen as text, tap, type, scroll, and watch it live in a browser. One command line for scripts and CI, and an MCP server for Claude Code, Cursor, Codex and other agents. Status: early. It works end to end; expect rough edges, and see what does not work yet. On an x86-64 Linux machine with Ubuntu 24.04 (8+ CPUs, 16 GB of memory, 60 GB of free disk): From a checkout instead: cargo build --release , then scripts/setup-vm.sh and target/release/agent-sim . agent-sim setup --fidelity high --device hifi adds a phone that looks exactly like Apple's simulator (3
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, claude-code, ios, ios-simulator, linux, mac
+
+---
+
+### 🌟 [opencorvus](https://github.com/yangheng95/opencorvus)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 308
+- **核心概述**: Open-source multi-agent harness for multi-hour engineering, research, and verified delivery. MIT & self-hosted.
+- **大概是做什么的**: Autonomous engineering and research, verified end to end. Open-source multi-agent harness for multi-hour work: hand OpenCorvus one full specification, and coordinated expert squads carry it through primary-source investigation, implementation, independent adversarial audit, automatic self-repair, and verified delivery. 122 Expert Squads · Live Quant Terminal · Play Obsidian Bastion 6h 31m 94.8% 122 87 --- --- --- --- Uninterrupted multi-squad run 42 sessions · 2,411 turns · 18 lossless compactions · 0 aborts KV prompt-cache hit rate Measured across 312.06M input tokens ( 95.3% steady-state) Signed Expert Squads Quant, full-stack engineering, peer review, security audit & shipping Native model providers MIT & self-hosted across desktop, CLI, and 13 chat channels Interactive coding copilots excel at five-minute local edits, and raw agent SDKs require you to build your own persistence, context compaction, and review state machines. OpenCorvus delivers the turnkey runtime, desktop workbench, and adversarial verification loop for work that spans hours. Dimension Interactive Coding Copilot
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-framework, agent-orchestration, agent-team, agent-team-harness, agent-teams, agentic-workflow
+
+---
+
+### 🌟 [kalshi-ai-trading-bot](https://github.com/ryanfrigo/kalshi-ai-trading-bot)
+- **项目语言**: Python
+- **星标数量**: ⭐ 676
+- **核心概述**: A Kalshi trading bot and the tools to build your own: API and WebSocket clients, risk governor, guarded orders, paper trading, edge measurement, CLI and MCP server.
+- **大概是做什么的**: Kalshi AI trading bot A trading bot for Kalshi that runs out of the box, and the tools to build your own. The bot ships with 2 run modes, an LLM directional strategy and a maths-only NO-side strategy, and both start in paper or dry-run mode. Underneath it is a toolbox: an async API client, a WebSocket stream, a risk governor with a kill switch, guarded order placement, paper trading, edge measurement, a CLI and an MCP server. A custom bot is one file on top of those parts; examples/06 custom bot.py is 105 lines. I don't claim any shipped strategy makes money. Run them to see a full bot work, then put your own rule in. demo replays two bots through 30 days of generated markets (none of it is Kalshi data) against a simulated exchange. Every order passes the real risk governor and order guards. The first bot has a model that is better than the price and ends up $53.41 ahead on $1,000. The second buys YES on everything at 100,000 contracts an order: the guards cut each order to 10% of equity and block new buys on 19 of the 30 days, and it still loses $537.67, because the governor stops n
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agentic-ai, ai-agents, ai-trading, automated-trading, edge-measurement, kalshi
+
+---
+
 ## 🕔 2026-12-12 09:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 155 个候选项目中筛选出 6 个未推荐过的新项目。
