@@ -1,3 +1,67 @@
+## 🕔 2026-12-14 06:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 197 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [freebuff](https://github.com/CodebuffAI/freebuff)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 14,687
+- **核心概述**: 适用于桌面、终端 (CLI)、浏览器和全栈应用程序部署的免费无限 AI 编码代理 — 以及 Buffy 个人 AI 助手。超过 100 万开发者使用。
+- **大概是做什么的**: 最大的免费人工智能编码代理，超过一百万开发人员使用。免费无限制地使用由广告资助的强大编码模型 - 无需订阅、信用卡或 API 密钥。 Freebuff 将专门的编码代理、全栈 Web 部署和前沿模型（包括 DeepSeek V4.1 Flash，在基准测试中执行 Claude Opus 5 级别）引入到您的桌面、浏览器、终端和手机上，以及 Freebuff 的免费无限个人 AI 助手 Buffy。由 Codebuff 背后的团队构建并得到 Y Combinator 的支持。选择您的 Freebuff 产品 用途 入门 Freebuff Desktop 在 macOS、Windows 和 Linux 上本地运行并行编码代理 从���面、手机或编辑器旁边的任何终端下载 Freebuff Desktop Freebuff 代码和 CLI 代码 ( npm install -g freebuff ) 探索 Freebuff 代码 Freebuff 浏览器工作区代码，构建和部署应用程序，并在浏览器中与 AI 聊天，零安装 在浏览器中打开 Freebuff 网站和应用程序生成器 通过登录和内置数据库免费构建和托管全栈应用程序和网站 构建网站 Freebuff Cha
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, ai-coding-agent, app-builder, autonomous-agents, cli, code-generation
+
+---
+
+### 🌟 [Game-Anything](https://github.com/HKUDS/Game-Anything)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 7,162
+- **核心概述**: 游戏一切：玩游戏。学习任何东西
+- **大概是做什么的**: 游戏一切：玩游戏。学习任何内容 利用人工智能，将您想学习的任何内容变成互动游戏。 AGX：用于学习的代理原生游戏平台 [ ][node-requirement] [ ][python-requirement] [ ][ci-workflow] [ ][project-license] 通过玩来学习 · 构建您自己的游戏 · 探索 GameHub · 快速入门 · AI 实践 通过玩来学习，并将您的知识应用到现实的交互式游戏环境中。 - 🎮 通过决策来学习：直接应用概念而不是死记硬背。 - ⚡ 获取即时反馈：查看每个选择如何影响结果。 - 🔁 通过重玩来改进：实验、适应并尝试不同的策略。 - 🧠 没有被动测验：知识嵌入在游戏规则中。算法 → Big-O 仓库 选择排序方法并通过实际比较体验最佳情况、最坏情况以及 n log n 复杂度。音乐理论 → 街头乐队 选择和弦并探索主音、次属音和主音如何塑造旋律。法庭证据 → 反对！通过法庭游戏识别传闻、引导性问题和相关性。你能学到什么
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agentic-ai, ai-agents, browser-games, edtech, game-based-learning, game-development
+
+---
+
+### 🌟 [officedex](https://github.com/officecli/officedex)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 1,067
+- **核心概述**: 开源 AI 桌面工作区，用于在 macOS 和 Windows 上创建和编辑 Word (DOCX)、Excel (XLSX) 和 PowerPoint (PPTX) 文件。
+- **大概是做什么的**: 开源 AI 桌面工作区，用于在 macOS 和 Windows 上创建和编辑 Word (DOCX)、Excel (XLSX) 和 PowerPoint (PPTX) 文件。 OfficeDex 是由 OfficeCLI 命令行引擎提供支持的 GPL-3.0 开源桌面工作区。它将本机 Word (.docx)、PowerPoint (.pptx) 和 Excel (.xlsx) 创建、内置编辑和选择感知 AI 工作流程引入一个本地优先的桌面应用程序中 — 无需安装 Microsoft Office。 - 端到端的本机 Office 文件 — 直接在 OOXML 中生成和编辑 Word (.docx)、PowerPoint (.pptx) 和 Excel (.xlsx)，无需绕行 HTML 导出或手动重新格式化。 - 内置多选项卡编辑器 — 在同一窗口中并排打开、检查和编辑 Word 文档、PowerPoint 演示文稿和 Excel 电子表格。 - 选择感知 AI (Dex) — 突出显示句子、幻灯片或单元格范围，并要求 Dex 重写、重组或分析它。 - 视觉上下文和实时任务流 - 粘贴屏幕截图或附加参考文件，观看流式处理进度，并在运行中回答澄清问题。 - 灵活的模型设置——带上你自己的L
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent, ai, ai-agent, desktop-app, document-generation, docx
+
+---
+
+### 🌟 [modelsphere](https://github.com/modelsphere/modelsphere)
+- **项目语言**: Shell
+- **星标数量**: ⭐ 646
+- **核心概述**: ModelSphere 是一个开源 LLM 推理基础设施，旨在使生产级模型服务变得简单、高效且持续优化。
+- **大概是做什么的**: LLM 推理的生产级基础设施 ModelSphere 是一个开源 LLM 推理平台，旨在使生产级模型服务变得简单、高效且持续优化。它提供跨异构加速器的即时部署，通过灵活的推理架构为最新模型做好准备，并根据实际工作负载不断提高服务性能。 - 智能自动缩放。根据实时业务需求动态调整推理副本和计算资源，同时优先为高优先级模型分配资源，提高GPU整体利用率。 - 质量感知动态节流。根据 TTFT 和输出速度等实时服务指标动态控制流量，超越传统的 RPM/TPM 限制，在不断变化的工作负载下保持服务质量。 - 先进的服务架构。支持高级推理架构，例如预填充/解码分解和统一的 L3 KV 缓存池，从而实现跨服务实例的高效缓存共享和更高的资源利用率。 -
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ansible, ascend, gpu, helmfile, inference, kubernetes
+
+---
+
+### 🌟 [iran-mcp](https://github.com/sepehr071/iran-mcp)
+- **项目语言**: Python
+- **星标数量**: ⭐ 326
+- **核心概述**: 为 AI 代理提供伊朗网络的 MCP 服务器：Digikala、Torob、Divar、Snappfood、Alibaba、Raja、SnapTrip、Neshan、Paziresh24、Jobinja、Aparat、Telewebion、Cinematicket、Kilid、波斯语维基百科、天气、道路、法律、税务、加密货币、股票、新闻等。在 托曼 的价格。
+- **大概是做什么的**: 伊朗 MCP 服务器：iran-mcp 为您的 AI 代理提供伊朗网络。 94 个非官方、开源波斯语网络 MCP 服务器，适用于 Digikala、Torob、Divar、Snapfood、Jabama、MrBilit、阿里巴巴、Neshan、Balad、Paziresh24、Taaghche、Jobinja、Bama、Aparat、Raja、SnapTrip、Kilid、波斯语维基百科、德黑兰证券交易所、Codal、中央银行、伊朗加密货币交易所、税务部门、 qavanin.ir 法律等，以及 ExirYab、Pasavard 和 SwapWallet 的官方法律。在 VS Code 或任何 MCP 客户端中搜索、比较 Toman 的价格，查找来自 Claude、Cursor、GitHub Copilot 的免费老虎机和今日优惠。将它们安装为具有技能的 Claude Code 插件，或安装为 Codex、Cursor、Antigravity 和 Grok Build 的代理技能。网络目录（波斯语）：mcpfarsi.ir，波斯语 MCP 市场。新功能 · 快速入门 · 服务器 · 用于 AI 代理 · 所有工具 · 常见问题解答 - 波斯诗歌：ganjoor-mcp 添加了 18 个工具，用于查找诗歌和引用的诗句、阅读对联含义以及探索诗人、韵律和朗诵。 - 购物：恢复了 Digikala 类别、卖家、交易和新鲜产品阅读。斯纳普
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: agent-skills, ai-agents, claude, claude-code-plugin, cursor, digikala
+
+---
+
+### 🌟 [kiro2cc-proxy](https://github.com/TsinHzl/kiro2cc-proxy)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 375
+- **核心概述**: Kiro proxy for Claude Code and Codex. Supports all the models kiro supports. Kiro代理到Claude Code与Codex，支持kiro支持的所有模型，支持前缀缓存，支持的模型如Claude Fable5.2/5.1 Opus5.5、Sonnet5.5/5、Haiku5.5、GPT-5.6、Kimi K3、Grok-4.7等
+- **大概是做什么的**: 将 Anthropic Claude API 请求转换为 Kiro API 请求的 Rust 代理服务 🇺🇸 English 🇨🇳 中文 如果您觉得不错，欢迎给项目一个 Star ^ ^ ✅ 支持模型 ：Claude Sonnet 5.5 · Claude Sonnet 5 · Claude Sonnet 4.5 · Claude Sonnet 4.6 · Claude Opus 5.5 · Claude Opus 5 · Claude Opus 4.5 · Claude Opus 4.6 · Claude Opus 4.7 · Claude Opus 4.8 · Claude Haiku 5.5 · Claude Haiku 4.5 · Claude Fable 5.2 · Claude Fable 5.1 · DeepSeek 3.2 · GLM-5 · MiniMax M2.1 · MiniMax M2.5 · Qwen3-Coder-Next · Kimi K3 · Grok 4.7 · Amazon Ergo · GPT-5.6 Sol · GPT-5.6 Terra · GPT-5.6 Luna · GPT 6.2 Astra · GPT 6 Luna 🚀 快速开始 ・ 📦 预编译包部署 ・ 🍎 macOS 部署 ・ 🪟 Windows 部署 ・ 🐧 Linux 部署 ・ 🔑 获取账号 ・ ⚙️ 配置详解 ・ 🤖 接入 Claude Code ・ 🧬 接入 Codex CLI ・ 🔌 API 端点 ・ 🗺️ 模型映射 ・ 🛡️ Admin 面板 ・ ❓ 常见问题 ・ ⚠️ 注意事项 本项目仅供研究使用，Use at your own risk，使用本项目所导致的任何后果由使用人承担，与本项目无关。本项目与 AWS/KIRO/Anthropic/Claude 等官方无关，不代表官方立场。 🔌 Anthropic API 兼容 完整支持 Anthropic Claude API 格式 🧬 OpenAI 兼容 / Codex CLI 提供 /v1/chat/completions 与 /v1/responses 端点，可直接接入 Codex CLI 及任意 OpenAI SDK 客户端 📡 流式响应 支持 SSE (Server-Sent Events) 流式输出 🔍 WebSearch 内置 WebSearch 工具转换逻辑，即支持CC中网络搜索功能 ��� Token 自动刷新 自动管理和刷新 OAuth Token
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: anthropic, api-proxy, claude-api, claude-code, codex, kiro
+
+---
+
 ## 🕔 2026-12-13 15:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 153 个候选项目中筛选出 6 个未推荐过的新项目。
