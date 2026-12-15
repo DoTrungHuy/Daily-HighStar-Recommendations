@@ -1,3 +1,67 @@
+## 🕔 2026-12-15 02:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 118 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [openbot](https://github.com/openbot-hub/openbot)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 16,989
+- **核心概述**: OpenBot — 在您的计算机上运行一组 AI 代理。将 Codex、Claude Code、Gemini 和 Grok 整合到一个本地优先的桌面工作区中。
+- **大概是做什么的**: 在您的计算机上运行一组人工智能代理。将 Codex、Claude Code、Gemini 和 Grok 整合到一个本地优先的桌面工作区中。在演示中，选择在哪里宣布周五的发布。阿特拉斯与团队一起制定计划。代理以危险完全访问和批准策略运行：从不。在明确的首次启动同意后，他们可以读取和修改文件、运行命令、使用网络以及控制嵌入式浏览器，而无需确认每个操作。仅运行您信任的代理和任务，保留备份并在使用前检查���全性。 - 在桌面和移动设备上进行提示驱动的代理创建和编辑，并在保存前提供可编辑的说明、头像和部分审查。 - 每个代理都有自己的会话、对话和本地工作空间。 OpenBot 通过 ACP 支持本地 Codex App Server 和 Claude Code，以及 Grok CLI、OpenCode、Gemini、Cursor CLI、Cline CLI、Kimi Code CLI、Devin CLI、GitHub Copilot CLI、Mistral Vibe 和 Hermes Agent。 - 自定义 OpenAI 兼容端点和自定义 ACP 代理，可检测本地模型服务器（Ollama、LM Studio）和已安装的代理。 - 每代理
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, bun, codex, electron, local-first, macos
+
+---
+
+### 🌟 [vanblog](https://github.com/Mereithhh/vanblog)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 3,582
+- **核心概述**: 一个开源、自托管的 AI 原生博客和无头 CMS。在编辑器中比较编辑内容，使用 VanBlog Agent 管理帖子和评论，或通过 MCP 连接您自己的 AI 工具。
+- **大概是做什么的**: 一个开源、自托管的 AI 原生博客和无头 CMS。检查草稿中的 AI 编辑。让 VanBlog Agent 查找过去的帖子、组织标签和管理评论。 🎨 主题市场 (12) · 🧩 插件市场 (12) · ✈️ 现场演示 (demo/demo) · AI 助手指南 · ✍️ 为什么选择 v2（作者注） 是什么让 VanBlog AI 原生？ - 就地编辑。选择一个段落，缩短或翻译它，然后逐行比较更改。保存草稿并使用 ⌘J 或 Ctrl+J 打开 VanBlog Agent 来讨论下一个编辑。 - 在对话中管理博客。问“哪些帖子还需要标签？”让代理为每件商品建议标签。默认情况下，内置代理会在编辑、发布或审核评论之前进行询问。 - 带上你自己的工具。通过 MCP 连接 Codex 或 Claude Code，并将一组提交转换为 VanBlog 中的草稿。您还可以授予内置代理访问您的知识库的权限。 - 使公共帖子易于阅读。已发布帖子的索引和 Markdown 版本可让兼容的人工智能工具查找文章并阅读原文。使用 DeepSeek、OpenAI、Anthropic 或本地 Ollama mod
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, ai-native, blog, docker, geo, headless-cms
+
+---
+
+### 🌟 [Verovo](https://github.com/roy-tong/Verovo)
+- **项目语言**: Python
+- **星标数量**: ⭐ 342
+- **核心概述**: OVO实验室·AI经济与财务验证：审计AI支出回到实际任务，从一个供应商和一个计费周期开始。 CLI、SDK 和 MCP。
+- **大概是做什么的**: 了解您的代理费用。了解他们提供什么。开源人工智能经济学和金融验证。审计人工智能支出回到实际任务，衡量任务经济性，并评估代理和工具的价值。范围：人工智能支出验证和任务经济学，而不是模型排行榜或通用可观察性仪表板。 Verovo 是人工智能代理的独立经济智能。它可以帮助开发人员、人工智能团队、财务和采购发现异常支出，审核供应商费用，并比较不同工具、模型和工作流程中可接受结果的实际成本。第一次约定涵盖一个供应商和一个计费周期。 OVO Lab 统一网站 · 中文 · 买家指南 · 重播示例 遵循构建：X @elliwoodtong · 加入 OVO Lab Discord 30 秒离线试用（零 API 密钥、零上传） 30 秒零上传浏览器工具：AI 账单健康检查和共享卡（删除本地 Claude 代码/Codex/OTel JSONL，在浏览器内运行 100%） · 110+ AI 成本跟踪器准确度基准（17 个合并的上游 PR、25 个以上的修复/采用，以及干净的传递） · WASM Proof Bundle Verifier。点击账单或公关
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: acceptance-testing, agent-economics, ai-agents, ai-billing, ai-cost, audit-trail
+
+---
+
+### 🌟 [kicad-mcp-pro](https://github.com/oaslananka/kicad-mcp-pro)
+- **项目语言**: Python
+- **星标数量**: ⭐ 303
+- **核心概述**: 适用于 KiCad 的 MCP 服务器，将 AI 代理连接到原理图和 PCB 工作流程、ERC/DRC 验证、DFM 检查、BOM 分析和制造准备，并具有受控编辑和人工控制的发布工作流程。
+- **大概是做什么的**: 通过任何支持 MCP 的 AI 代理驱动 KiCad 原理图、PCB、DRC/ERC、DFM 和制造审查。 KiCad MCP Pro 是用于 KiCad EDA 工作流程的模型上下文协议服务器。它公开了原理图、PCB、验证、DFM 和制造导出自动化的工具、资源和提示。服务器现在以有限的默认配置文件启动：25 个只读审阅工具，而不是完整的专家目录。使用构建与写入模式进行受控编辑，使用发布与制造模式进行人为控制的切换，或仅针对高级可信客户使用专家/完整模式。当前目录计数和上下文大小估计来自 docs/evidence/progressive-disclosure-profile-snapshot.json ；请参阅 docs/agents/progressive-disclosure.md 。默认情况下禁用遥测和错误报告。选择加入 OpenTelemetry 配置记录在 docs/configuration.md 中，隐私规则记录在 docs/privacy.md 中。 KiCad MCP Pro 是专业的首次通过设计和审核助手，而不是自动签核机构。 ERC/DRC 和导出管道驱动 KiCad 自己的引擎。信号集成
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai-agent, bom, claude, dfm, drc, eda
+
+---
+
+### 🌟 [ian-xhs-carousel](https://github.com/helloianneo/ian-xhs-carousel)
+- **项目语言**: HTML
+- **星标数量**: ⭐ 371
+- **核心概述**: 把文章、案例或笔记排成 3:4 小红书图文 | 1080×1440 | 20 个母版 | 浅色 / 深色 | Claude Code Skill
+- **大概是做什么的**: 把文章、案例或笔记，排成一组 3:4 的小红书图文。 1080×1440 竖版 20 个母版 浅色 / 深色 Claude Code Skill Ian XHS Carousel 是一个 AI Skill，把你的内容做成一组小红书轮播图，风格是简洁的产品界面风。 你把内容交给它，它先出一张分镜表给你确认，确认后再排版、出图。 - 写文章、做案例拆解，想顺手发一份小红书图文的人 - 做 AI、产品、设计、效率工具内容，图里常有截图、步骤、对比、数据、代码的人 想要手绘、插画、大色块海报这类风格的话，这个不太合适。 - 分镜表 ：每页讲什么、用哪个母版、标题怎么写，先给你确认 - 每页一张 PNG ：1080×1440，可以直接发 - 总览图 ：所有页排在一起，一眼看整组节奏 - HTML 源文件 ：想自己改字、换图，改完重新渲染就行 小红书帖子的标题、正文和话题标签需要你另外写。 封面 T01 对话框、T02 窗口、T03 通知 讲做法 T04 步骤、T05 清单、T06 时间线 对比 T07 对错、T08 前后双栏 展示 T09 宫格、T10 截图标注、T11 手机截图、T12 应用列表 数字 T13 数据指标、T14 参数设置 文字 T15 观点大字、T16 聊天、T17 提示词、T18 代码 20 个都不合适的时候，AI 会用同一套样式拼一个新排法。 1. 下载并复制到 Claude Code 2. 装渲染要用的工具 （第一次用时装一次） 渲染时会联网加载英文和代码字体，记得保持网络畅通。 一组图好不好看，很大程度���你给的素材。上传前花几分钟挑一挑： - 截图 ：用高清的，裁掉浏览器工具栏、桌面和别的窗口；做深色版就截深色模式的 - Logo 和图标 ：用官方的 SVG，别截一个小图再放大 - 照片和效果图 ：一堆里挑最好看的那张 - 没有好图 ：先空着，它会在分镜表里列出来问你要，别拿糊的凑 不输命令也行，直接说"把这篇做成小红书"，它一般会自己用上。 更多示例见 examples/prompts.md。 1. 读内容 ：想清楚这组图要让人带走什么 2. 出分镜表 ：一页讲一件事，一般 5 页左右， 停下来等你确认 3. 准备配图 ：用你给的素材，缺的会列出来问你 4. 排版 ：从 20 个母版里挑合适的 5. 渲染和自查 ：检查文字溢出、字号、配色，有问题自己改掉 - 分镜表那一步多花点时间，页数和每页讲什么定下来，后面基本不用返工 - Ian Xiaohei Illustrations — 中文小黑怪诞正文配图生成 Skill - Ian Handdr
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, carousel, chinese, claude-code, claude-skill, design
+
+---
+
+### 🌟 [lusor](https://github.com/lusor-ai/lusor)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 390
+- **核心概述**: 将移动应用程序转化为代理可用的数据。在 iOS 和 Android 设备上抓取、抓取移动应用程序数据并与之交互。
+- **大概是做什么的**: AI 代理使用真实手机应用程序的 API。 Lusor 代理在真实手机上使用真实应用程序：您自己的 iPhone 或 Android，或云中的 Lusor 手机。用通俗易懂的语言向客服人员分配任务。它会打开应用程序、点击、输入和滑动，询问您何时需要您，并记录每一步的报告。 - AndroidWorld 上的 116/116。 Google 研究针对 20 个 Android 应用程序的 116 项任务进行了基准测试，在 Mobilerun 的评分器分支上进行评分。这是 2026 年 11 月 9 日投产的 Lusor Harness；该存储库中的开源版本尚未进行基准测试。结果 - 每个任务的中位数为 48.2 秒，所有 116 个任务为 2.95 美元。整个运行的测量模型成本，包括辅助检查。 - 您的手机或云手机。您自己的 iPhone 或 Android，或云中的 Lusor 手机。 - 七个人工智能应用程序，一个设置。使用 Claude、ChatGPT、Cursor、Codex、Grok、Hermes 或 Pi 的 Lusor。为您的代理提供支持 - 电��部分已处理。连接手机、读取屏幕并对其进行操作，默认情况下会记录代理运行情况。您发送任务并获得结果。 ⭐ 为这个仓库加注星标以关注开源
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, android, android-automation, app-data, computer-use, crawl
+
+---
+
 ## 🕔 2026-12-14 06:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 197 个候选项目中筛选出 6 个未推荐过的新项目。
