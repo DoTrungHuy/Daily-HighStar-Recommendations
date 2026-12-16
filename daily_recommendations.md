@@ -1,3 +1,67 @@
+## 🕔 2026-12-15 22:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 80 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [freefall](https://github.com/walidboulanouar/freefall)
+- **项目语言**: Python
+- **星标数量**: ⭐ 6,797
+- **核心概述**: OpenAI Skydive 的排名第一的开源替代方案。说话，咔哒一声。适用于 macOS 的语音 + 屏幕代理，适用于任何型号。
+- **大概是做什么的**: OpenAI Skydive 的第一个开源替代品。说话，咔哒一声。 Freefall 是适用于 macOS 的语音和屏幕代理，适用于任何模型：OpenAI、Anthropic、Google Gemini、OpenRouter 或在您自己的计算机上运行的模型。它会传输您的屏幕和声音，在您说话时开始行动，并将快速判断交给快速决策模型，以便大模型只进行计划。 macOS 14 或更高版本。 Windows 和 Linux 处于预览阶段：Windows MSI（尚未签名）和 Linux AppImage 位于发布页面上。终端中的一行（在安装任何内容之前检查 SHA-256，无需 sudo）：从源代码（需要命令行工具、 xcode-select --install 、无 Xcode、Python 3.11+ 或 uv）：首先打开 DMG。 Freefall 尚未使用 Apple Developer ID 进行签名，因此 macOS 会阻止首次打开： 1. 将 Freefall 拖至“应用程序”并打开一次。 macOS 表示无法检查。 2. 打开“系统设置”“隐私和安全”，然后单击“仍然打开”（在 macOS 14 上，您可以右键单击该应用程序并选择“打开”）。一次就够了。一行安装程序会跳过此步骤：它会检查下
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai-agent, claude, computer-use, gemini, llm, macos
+
+---
+
+### 🌟 [opensky](https://github.com/saadkamal/opensky)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 878
+- **核心概述**: 适用于 macOS、Windows 和 Linux 的 OpenAI Skydive 的最佳开源替代方案。使用 ChatGPT 或 Gemini Live 通过语音或文本控制您的桌面，或使用 Ollama 和 Whisper 离线运行。
+- **大概是做什么的**: OpenAI Skydive Opensky 的开源替代方案可让您在 macOS、Windows 和 Linux 上通过语音或文本控制桌面。在使用不熟悉的工具栏进行视频通话时？尝试“指向静音按钮”。浏览画廊？尝试“下载带有戒指的那个”。 Opensky 可以打开应用程序、单击、键入并跨窗口工作。 OpenAI 的 Skydive 演示中引起我注意的是速度。如果我能在助手响应之前找到按钮并点击它，我就会直接使用鼠标。我开始 Opensky 作为一个实验，看看我能与公共 API 有多接近。我在 Codex 中使用 GPT-6.3 Astra 构建了 Opensky。 Astra 编写了应用程序和测试，帮助我缩短了延迟并打包了所有三个平台的构建。您在运行时选择模型。 Opensky 0.7.0 · SHA-256 校验和 · 从源代码构建 桌面下载 首次启动 macOS · Apple Silicon Mac 安装程序 (.dmg) · ZIP 打开 DMG 并将 Opensky 拖至应用程序。 Windows · x64 Windows 安装程序 (.exe) · ZIP 运行安装程序。对于 ZIP，解压整个文件夹并打开 Opensky.exe 。 Linux · x64 AppImage · tar.gz 安装桌面
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, chatgpt, codex, computer-use, desktop-agent, desktop-automation
+
+---
+
+### 🌟 [xibe](https://github.com/xibe-ai/xibe)
+- **项目语言**: C++
+- **星标数量**: ⭐ 567
+- **核心概述**: 终端中的 AI 结对编程 — 一个静态二进制文件、亚毫秒级启动、任何模型
+- **大概是做什么的**: 适用于您的终端的代理线束。空闲时可输入 47 毫秒，21 MB 内存。一个小的本机二进制文件。使用您已付费的 Claude、ChatGPT 或 Copilot 计划，或任何模型，甚至是本地模型。什么是代理线束？ · 当前版本的真实会话，从终端重播。锡伯族很代理。相同的程序，新名称。 xibe 第一次运行时，您的 /.agentty 被移动到 /.xibe （旧路径保留为链接）， $AGENTTY 变量和 .agentty/ 项目文件夹仍然被读取，并且 agentty 命令仍然有效。无事可做。模型中的细节决定做什么；线束是它周围的一切：它可以调用的工具、它们运行的​​沙箱、进入其上下文的内容、哪个模型处理哪个回合，以及您引导它的界面。 xibe 就是那个工具，用 C++26 编写并作为单个静态二进制文件发布。 - 一个小的二进制文件。大约 23 MB，以毫秒��单位启动，无 Node、Python 或 Electron，无 npm install 。下载并运行它。 - 任何型号。使用您已有的 Claude Pro/Max、ChatGPT、GitHub Copilot 或 Kimi 计划登录，使用 O 的 API 密钥
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: agentic-coding, ai-agent, anthropic, claude, claude-code, claude-code-alternative
+
+---
+
+### 🌟 [droidpod](https://github.com/HyunSeob/droidpod)
+- **项目语言**: Java
+- **星标数量**: ⭐ 380
+- **核心概述**: 给你的人工智能代理一部真正的手机。将备用 Android 变成远程 MCP 服务器 — 一个 APK，无需 PC，无需 root。
+- **大概是做什么的**: 给你的人工智能代理一部真正的手机。一个 APK。没有电脑。无根。将备用 Android 手机变成远程 MCP 服务器。您的客服人员可以打开本机应用程序、阅读屏幕并回复通知。安装并连接 · 探索所有三个演示 · 模拟演示 · 客服人员找到晚餐预订并在 WhatsApp 家庭聊天中分享。与配对的代理一起尝试这些提示。这些示例取决于您手��上的应用程序和帐户。询问您的代理人 Android 上会发生什么“我离开时错过了什么？”代理会读取最近的通知并对其进行总结。 “回复米娜，我会迟到十分钟。”如果应用程序提供通知的内联回复，它会使用通知的内联回复。 “找到今晚的预订并将地址发送给家人。”它读取预订，切换到聊天应用程序并发送详细信息。 “在我订购之前，比��两张优惠券并显示总数。”它检查购物车并报告折扣价格。 “安装了哪些日历应用程序？”它会搜索可启动应用程序的列表，而不打开它们。对于事件驱动的工作流程，通知 Webhook 可以转发来自以下位置的新警报：
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: accessibility, ai-agent, ai-agents, android, android-automation, mcp
+
+---
+
+### 🌟 [AutoInternshipClaude](https://github.com/pqthangv/AutoInternshipClaude)
+- **项目语言**: Python
+- **星标数量**: ⭐ 411
+- **核心概述**: Claude 和 ChatGPT（测试版）技能可用于寻找实习机会、定制简历、填写申请并跟踪申请
+- **大概是做什么的**: AutoInternshipClaude 申请与 Claude 一起实习：为每个职位量身定制简历、为您填写表格、跟踪每个申请。两项克劳德技能和一个 Chrome 扩展程序可以查找帖子、为每个帖子定制一页简历、填写表格并跟踪每个申请。您审查并提交，或要求克劳德填写所有内容（包括同意框和签名）或为您提交。它既便宜又快速，足以在 4 天内完成 400 份申请。实习申请 从公开列表中查找实习机会，裁缝并检查您的简历（背面或文字），在表格有位置的地方写一封求职信，填写申请表并记录所输入的内容。实习跟踪器 使 tracker.xlsx 保持最新的状态、跟进和面试准备。 autointernship AutoInternship Chrome 扩展程序。立即从您保存的个人资料中填写可预测的字段（姓名、联系方式、学校、链接、是或否问题、下拉菜单、您选择的自我识别答案），无需使用克劳德。克劳德完成了剩下的事情。 - 付费克劳德计划（专业版或更高版本）。
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-skills, ai-agent, autofill, automation, chatgpt, chrome-extension
+
+---
+
+### 🌟 [remote-control](https://github.com/Peteroooooooo/remote-control)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 351
+- **核心概述**: 免账户跨平台远程桌面、终端和AI Agent控制（Windows、macOS、Linux、Android、iOS）。
+- **大概是做什么的**: 开源、免账号的跨平台远程桌面、终端与 AI Agent 控制工具 基于 Rust & iroh · Windows / macOS / Linux 三端互控 · 144 fps / 4:4:4 · 双向文件传输 · 虚拟屏 / 隐私屏 / Xbox 手柄 · 支持自建中转 更新须知 ：大版本迭代 不保证向后兼容 。升级时请将 所有 Windows / macOS / Linux 电脑端、Android / iOS 端及自建中转（ rc-relay ）同时更新到最新版本 ，新旧混用可能导致连不上或中途断连。 - 高刷高清、跨平台互控 ：Windows、macOS（测试版）与 Linux（测试版，支持 X11 / Wayland 及无头服务端）均可互控，最高 144 fps、4:4:4 清晰文字和无损音质，支持双向文件剪贴板与跨屏拉窗；Windows 被控另支持无屏建虚拟屏、按屏独立缩放、多屏独立副窗、游戏鼠标与锁屏控制。 - 双向文件与文本传输 ：Windows / macOS / Linux / Android / iOS 全端支持直传文件、文件夹与文本，支持断点续传、离线队列投递、接收确认/拒收与自定义保存目录；锁屏或撤权时实时中断保护。 - 隐私屏 ：远控时一键遮住对方屏幕并锁住本地键鼠，防旁人偷看，支持连上自动开、断开自动锁屏（支持 Windows 与 macOS 被控）。 - 手机 / 平板导播台 ：Android 与 iOS（测试版）都能控 Windows、macOS 与 Linux，连上就能实时预览桌面与所有窗口；支持触控板 / 直触双模式、悬浮键盘和外接键鼠；Android 另有原生多点触控与虚拟手柄（Android 指南）���iOS 另有画中画与 Apple Pencil（iOS 指南）。 - Xbox 手柄 ：Windows 被控支持实体手柄直通与 Android 屏幕虚拟手柄（最多 4 个、带震动）。 - 原生 AI Agent 与命令行 ：一键装 Skill，让 Claude Code、Codex 直接跨电脑跑命令、传文件、截屏并操作桌面软件。 - 轻量免账号 ：Windows 单个约 28 MB exe 双击即用，macOS 为原生 App（macOS 指南），Linux 提供桌面版与无头服务版 .deb / .tar.gz ，免注册登录，支持自定义主题与扫码连接。 - 弱网稳定、可自建中转 ：全程端到端加密，基于 QUIC 抗丢包，热点和跨境也稳；直连不通时可自建中转，支持多中转自动择优和一键网络诊断。 维度 Remote Control
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, android, gamepad, ios, iroh, linux
+
+---
+
 ## 🕔 2026-12-15 02:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 118 个候选项目中筛选出 6 个未推荐过的新项目。
