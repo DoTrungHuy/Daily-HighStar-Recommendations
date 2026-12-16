@@ -1,3 +1,67 @@
+## 🕔 2026-12-16 08:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 116 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [dsh-drawai](https://github.com/fourzkw/dsh-drawai)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 1,113
+- **核心概述**: 🎨 DeepSeek Harness 的 AI 原生视觉创作工作台。与 AI 在同一份可编辑工程中绘图、制作 MG 动画、剪辑视频，支持 SVG、PNG、MP4 和剪映草稿导出。
+- **大概是做什么的**: DeepSeek Harness 的 AI 原生视觉创作工作台 官网试改海报 · 快速安装 · 24 秒演示 · 作品展示 · 使用指南 · English 用对话画流程图、做动画、剪视频，再亲手调整细节。你和 AI 编辑同一份 .drawai 工程。比如你把海报上的「第二杯半价」改成「全场八折」，再让 AI 只放大这一行，店名、日期和插画都留在原位。 先安装并启动 DeepSeek Harness（DSH）。在终端运行与你使用的版本对应的 一条 命令。 完全退出并重启 DSH ，打开一个会话。右侧栏的 DrawAI 画布 用于新建或打开工程。在支持全局面板的版本中，还可以从左侧 DrawAI → 学习中心 开始练习。 - 更新桌面版用 dsh plugin --profile desktop update dsh-drawai@latest ，Web 版将 desktop 换成 web 。 - 找不到入口时，先确认安装的 profile。桌面版与 Web 版分开管理插件，仅刷新页面不会重新加载服务端插件。 - 支持 DSH 0.3.x，已在 0.3.0-rc.1 验证。0.1 和 0.2 系列的具体范围见 package.json 的 engines.dsh 。 - 从 GitHub 安装、打开旧画布与常见问题见完整安装指南。 流程图、架构图、海报 拖动节点、双击改字、调整连线和图层，或让 AI 只改选区 SVG、PNG 图片矢量化 导入位图，生成可编辑的 SVG 复刻，与原图对照修改 SVG、PNG MG 动画、产品演示 先看分镜和关键帧，再调整某个镜头、节奏或风格 MP4、剪映草稿 实拍剪辑、录屏混剪 在多轨时间轴上调整剪��、字幕、旁白、配乐和转场 MP4、剪映草稿 点击封面进入放映室，播放样片、查看风格参数和参考提示词。 :---: :---: :---: 海上咖啡馆 · 等轴 2.5D 猫爪下的红线 · 逐帧手绘 屋顶追星记 · 像素动画 雨过荷香 · 水墨 周末散步提案 · 拼贴 TARGET ACQUIRED · 赛博 HUD 风格放映室 收录 15 支样片。选中喜欢的风格，点 用此风格创作 ，填入自己的主题、画幅和时长。 在左侧 DrawAI → 学习中心 选一门课，点 开始实战 。插件会新建独立练习画布。每一步都有快速体验、标准创作、专业制作三版提示词，选一版发到当前会话，核对结果后再继续。 作品案例 支持离线预览 15 支样片，点分镜时间段即可回看。 我的创作 保留本会话最近打开的 24 份画布。首次打开的欢迎窗可以从 公告 或 文件 → 欢
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, ai-drawing, ai-video, animation, canvas, deepseek
+
+---
+
+### 🌟 [omega](https://github.com/future-agi/omega)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 1,082
+- **核心概述**: 用于长期运行、自我改进的自主 AI 代理和代理团队的下一代开源框架 (Apache-2.0)
+- **大概是做什么的**: 文档·安装·快速入门·代码示例·评估·比较·架构·为什么总是Omega·Cookbook许多代理框架都是围绕单个请求和响应构建的：您提示，代理回答，然后流程结束。跨越数小时或数天的工作、在崩溃中幸存、跨会话记忆或涉及专家团队的工作需要的不仅仅是这些。欧米茄 (Omega) 专为此类工作而打造；为什么 Omega 将其与其他框架进行比较，包括它们的领先地位。 Omega 是下一代开源 TypeScript 框架，适用于长期运行、主动、持续运行的代理团队，旨在实现目标和自我完善。为代理或整个自治组织提供一个目标，连接您的工具和记忆，让他们进行计划，根据时间表和实时事件主动采取行动，在崩溃中坚持下去，作为团队协作，根据已验证的结果进行自我改进，并持续推动真正的结果。 Python：代理、工具和团队在 TypeScript (Node.js 22.18+) 中定义。从 Python 中，使用零依赖 omega-client 调用服务的 Omega 代理（ pip install omega-client ，
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-framework, ai-agents, autonomous-agents, mcp, multi-agent, open-source
+
+---
+
+### 🌟 [pollinations](https://github.com/pollinations/pollinations)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 5,377
+- **核心概述**: 您友好的开源 Gen-AI 平台
+- **大概是做什么的**: 为制造者提供开源人工智能。 Pollinations.ai 是一个开源 AI 平台：一个用于图像、文本、视频、音频、3D、实时和嵌入模型的 OpenAI 兼容 API，以及游乐场、SDK、CLI 和 MCP 服务器。随用随付。生态系统 · 参与其中 · Playground · 社区应用程序 · API 文档 · 探索代码 名称 说明 作者 ------ ------------- -------- 📚 两个框架 将相机对准岩石、树叶或建筑物。授粉视觉模型解释了它是什么以及需要注意什么，然后大声朗读。每次��话都使用您自己的余额。 @rekty 🖼️ Asuragen Asuragen — AI Studio 为您提供了一个黑白工作区，用于与 AI 模型聊天并并排或一次生成一张图像。用授粉 ai 制作。 @red444ytchess-jpg ✍️ 拉伸 — 任何网页的拉伸文本 任何网页的拉伸文本：单击一个句子，授粉模型会将其增长到位，再次单击以深入，单击减号芯片以折叠。读者用自己的花粉付费。 @agapovpavel387-code 🖼️ Design Darbaar Design Darbaar 创建 AI 菜单封面、餐厅海报、标志
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, ai-api, generative-ai, image-generation, javascript, llm
+
+---
+
+### 🌟 [ontology-anything](https://github.com/gogoymh/ontology-anything)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 990
+- **核心概述**: 将任何数据（文本、PDF、Office、HWP、图像、音频、视频）转换为经过验证的、基于模式的本体，其来源为无状态 Rust CLI、HTTP 和 gRPC 引擎。
+- **大概是做什么的**: 将任何数据转变为经过验证的本体论 文本、文档、图像、音频和视频成为基于模式的实体和关系，每个事实都来自一个无状态 Rust 微服务。三部曲  ·  代理  ·  输入  ·  管道  ·  格式  ·  基准  ·  本体为领域提供了一个共享模型：存在什么类型的事物、它们如何关联以及它们遵循哪些规则。来自适合该模型的不同来源的数据连接成一个知识图，人们和程序可以查询、检查和推理，并且同一图充当长期代理记忆和 RAG 的基础上下文。然而，它的事实分布在文档、图表、录��和视频中，将它们转化为结构化数据通常意味着将媒体预处理器、临时提示、重复数据删除脚本和模式检查粘合在一起。 Ontology Anything 通过一个命令完成全部工作，或者当您将其作为服务运行时在一个端点后面完成所有工作。本体三部曲 Ontology Anything 是本体三部曲第一章：三开
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, entity-extraction, grpc, information-extraction, json-ld, knowledge-graph
+
+---
+
+### 🌟 [physical-ai](https://github.com/autonomous-ai/physical-ai)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 614
+- **核心概述**: 物理人工智能代理的“Android”。一个开源操作系统，为 Claude Code、Codex、Hermes 和其他人工智能代理提供眼睛、耳朵、声音和身体。
+- **大概是做什么的**: https://github.com/user-attachments/assets/c3d3083c-ef1f-4012-be53-89b2b9959f87 物理 AI 代理的“Android”。为 Hermes、Claude Code、Codex 和其他人工智能代理提供他们可以控制的眼睛、耳朵、声音和身体。与这些代理合作 与这些机器人合作 · 自带机器人 使用 pai 发现您的机器人、读取其传感器并调用其服务。台灯就是一个例子。您也可以跟随模拟器进行操作。在新的 Python 3.10+ 虚拟环境中安装该套件。另一个 Python 包还安装了一个名为 pai 的模块，因此请使用单独的环境。这将从 PyPI 安装候选版本 3。要测试未发布的签出，请从存储库根目录使用 pip install ./sdk/python 。获取 Python 3.10+ 的其他方法：Python 设置。连接机器人。将电脑和机器人置于同一网络并启用SDK桥接。在台灯上，在其应用程序中打开台灯并选择 → 连接 SDK 。运行 pai robots 查看名称���种类和地址。较旧的桥梁可能显示未知。使用您的机器人地址代替下面的示例。 CLI 和 Python 都读取 R
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agentic-ai, ai-agents, claude-code, embedded, embodied-ai, llm
+
+---
+
+### 🌟 [AijentraWork](https://github.com/CatCatUncle/AijentraWork)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 468
+- **核心概述**: 艾景特工作（又称艾景特办公）Aijentra Work · 原 OpenWorkBuddy｜本地 AI 办公智能体，交付可编辑的 PPT、Word、Excel，支持企业私有化部署与商业授权 · Self-hosted AI office agent
+- **大概是做什么的**: 艾景特工作 · Aijentra Work 艾景特工作 也叫 艾景特办公 ，英文名 Aijentra Work，原名 OpenWorkBuddy 。现有安装包和 openworkbuddy 命令沿用旧名。Aijentra Work 与腾讯 WorkBuddy 无隶属关系。 本地优先的 AI 办公智能体，支持 Mac、Windows 和企业私有化部署。 读项目资料、整理表格、写周报，交付能继续编辑的 PPT、Word 和 Excel。 可接本机模型、云 API 或已有的 Codex、Claude Code。使用远程服务时，任务所需内容会发给相应服务商。 ▶ 做一份项目汇报 PPT · 下载安装包 · v0.23.0 更新说明 · 企业方案 · 产品指南 · 文档 · English 源码可查看 · 个人非商业使用免费 · 企业仅限评估且未用于实际业务时最长免费 30 天。 商业授权条款 · 整理企业需求与询价 界面流程演示；首次成功耗时按下面的任务实测。 前置条件 ：一台能运行应用的电脑，以及一个可用的模型服务、已安装的本地模型或已登录的本机 CLI。用 API 时需要自己的 Key。本例用文字和简洁图形生成 PPT，不需要生图、视频、消息渠道或额外连接器；准备 PowerPoint、WPS 或 LibreOffice，方便下载后打开检查。 1. 安装并启动。 在 Releases 下载：Windows 选 -win-setup.exe ；Mac 打开「关于本机」，Apple 芯片选 -mac-arm64.dmg ，Intel 选 -mac-x64.dmg 。Linux 用下方源码方式或 Docker 部署。 2. 连接模型。 首次启动注册账号；在「设置 → 模型」选择服务商���填写准确型号和 API 地址、添加 Key，再测试连接。已有本机 CLI 的用户也可在「设置 → 智能体」选择它。 3. 复制任务，打开结果。 选择 Craft 执行模式，粘贴下面的任务。完成后在「成果文件」预览或下载 project-update.pptx ，用演示软件打开核对四页内容，再试一句“把第 4 页的下周计划改成两列表格，保留其他页”。 成功标准 ：磁盘上有非空的 project-update.pptx ；PowerPoint、WPS 或 LibreOffice 能打开，四页内容与输入一致、文字可编辑、排版无溢出；第二次要求能更新同一份文件的第 4 页。看到聊天回复或“安装完成”，都还未达到这次任务的成功标准。可复制的任务文件：中文 / English。 计时方式 ：从开始安装计
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-harness, ai-agent, ai-office-agent, byok, claude-code, claude-cowork-alternative
+
+---
+
 ## 🕔 2026-12-15 22:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 80 个候选项目中筛选出 6 个未推荐过的新项目。
