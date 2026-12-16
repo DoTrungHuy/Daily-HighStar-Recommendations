@@ -1,3 +1,67 @@
+## 🕔 2026-12-16 18:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 116 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [open-skydive](https://github.com/Anil-matcha/open-skydive)
+- **项目语言**: Python
+- **星标数量**: ⭐ 3,777
+- **核心概述**: Open-source voice-and-screen agent. Say it, your Mac does it.
+- **大概是做什么的**: Say what you want. Your Mac does it. Open Skydive is an open-source voice-and-screen agent. It watches your screen, listens to you (or reads what you type), and drives the mouse and keyboard to get the job done. It works with the model you already have: an API key from OpenAI, Anthropic, Google, OpenRouter or DeepSeek, a model running on your own machine, or your existing ChatGPT or Claude subscription through the Codex and Claude Code command-line tools, with no API key at all. macOS 14 or later, Apple silicon. 1. Download OpenSkydive-macOS.dmg from the latest release and drag the app to Applications. 2. The app is not notarized yet, so macOS blocks the first launch. Open System Settings Privacy & Security and choose Open Anyway (or right-click the app and pick Open ). You only do this once. 3. Follow onboarding: grant Screen Recording, Accessibility and Input Monitoring, pick a model, and run the dry run. From source (Command Line Tools and Python 3.11+ or uv ; no Xcode needed): Pick one in onboarding or Settings, or on the command line with --provider vendor:model : A ChatGPT plan
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, anthropic, chatgpt, claude, computer-use, deepseek
+
+---
+
+### 🌟 [awesome-llm-wiki](https://github.com/gavischneider/awesome-llm-wiki)
+- **项目语言**: Astro
+- **星标数量**: ⭐ 333
+- **核心概述**: A curated list of foundational blueprints, functional frameworks, and technical guides for building compounding, AI-compiled knowledge bases.
+- **大概是做什么的**: A curated list of foundational blueprints, functional frameworks, and technical guides for building compounding, AI-compiled knowledge bases. Inspired by a paradigm shift in software development engineering, this architecture treats large language models not as ephemeral chat engines, but as stateful knowledge compilers. Instead of parsing fragmented document partitions dynamically at runtime via traditional RAG loops, these systems leverage autonomous agents to read static source files and systematically construct an interlinked, persistent Markdown knowledge topology. - Articles and Guides - Conceptual Primers and Foundations - Comparative Analyses (Wiki vs. RAG) - Codebase and Developer Context - Digital Gardens and Public Notes - Scaling and Enterprise Systems - Tutorials and Setup Guides - Case Studies and Retrospectives - Personal Second Brains and Workflows - Domain-Specific Implementations - Team and Enterprise Deployments - Comparative Audits and Architecture Trials - Specifications and Standards - Open Knowledge Format (OKF) - Yet Another Notes Project (YANP) - Libraries an
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, awesome, awesome-list, claude-code, karpathy, knowledge-base
+
+---
+
+### 🌟 [knowledge-compiler](https://github.com/GoogleCloudPlatform/knowledge-compiler)
+- **项目语言**: Python
+- **星标数量**: ⭐ 315
+- **核心概述**: Give AI coding agents persistent, local memory across sessions: compile decks, PDFs, docs, and chats into an OKF v0.3 Markdown wiki and 3D WebGL graph.
+- **大概是做什么的**: Give your AI coding agent persistent, inspectable memory saved across sessions. Turn slide decks, PDFs, Office docs, and long working sessions into a clean, local-first Markdown library ( OKF v0.3 ) with a built-in 60 FPS 3D WebGL graph viewer. Live 3D Demo & 8599; &middot; Discussions &middot; OKF v0.3 Strict &middot; Python 3.10+ &middot; How It Works &middot; 60-Second Demo &middot; OKF v0.3 Interoperability &middot; WebGL Workbench &middot; Skills &amp; CLI &middot; Benchmarks &middot; Optional MCP Server &middot; Recorded directly against examples/starter-vault/ &mdash; click to explore the live interactive 3D Starter Vault in your browser & 8599; How It Helps in Day-to-Day Work If you work with AI assistants on complex projects, you have probably hit the same walls: uploading 100-slide decks and PDFs into chat quickly hits context limits, details inside tables and diagrams get lost in chunking, and lessons you spent hours figuring out disappear the moment you open a new conversation. Knowledge Compiler fixes that by giving your AI agent a structured, local Markdown memory that
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-memory, agent-skills, ai-agents, antigravity, gemini-cli, knowledge-base
+
+---
+
+### 🌟 [localix-code](https://github.com/localixai/localix-code)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 510
+- **核心概述**: Your coding agents on your machines. Run Claude Code, Codex or any ACP agent on your own computer, from the Mac, a browser, Android, VS Code or Chrome.
+- **大概是做什么的**: Your coding agents on your machines Run Claude Code, Codex or any ACP agent on your own computer, and work with them from the Mac, a browser, Android, VS Code or Chrome. Your code stays on your machine. Open in a browser · A work session on the Mac: the project's files, the agent's edit and its chat Your machines Agents run where your code is. Your projects, terminals and the agents' sign-ins stay on that machine: Localix Code has no model of its own and keeps no copy of your code. The agents you already use Claude Code, Codex or any ACP agent, on the plan you already pay for. A session per task Each task gets its own chat beside its terminals, files and changes. Run several at once; their questions and finished work collect under one bell. Every device Start on the Mac, look in from a browser or your phone. A new device joins by a code you approve, and what passes between your devices is end-to-end encrypted. Free and open MIT-licensed, from a small lab without investors. 1. Download Localix Code for Mac and open it. It sets up localixd, the small program that runs your agents on th
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: acp, ai-agents, android, chrome-extension, claude-code, codex
+
+---
+
+### 🌟 [localdive](https://github.com/EschatiaLabs/localdive)
+- **项目语言**: Python
+- **星标数量**: ⭐ 306
+- **核心概述**: The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Talk to your computer. A decision model picks each action,Deixis points and clicks, listens, VoxCPM or a local voice talks back and language model answers. Use all four parts or only the clicker.
+- **大概是做什么的**: The fully local, free and open source alternative to OpenAI Skydive. Talk to your computer. It listens, answers and does the task, with local models on your own machine. English &nbsp;&nbsp; Deutsch &nbsp;&nbsp; Español &nbsp;&nbsp; Français &nbsp;&nbsp; Português (Brasil) &nbsp;&nbsp; العربية &nbsp;&nbsp; Kiswahili &nbsp;&nbsp; Install &nbsp;&nbsp; Duplex voice &nbsp;&nbsp; How it works &nbsp;&nbsp; Want to support us? For sponsorship inquiries: founders@eschatialabs.com . We also accept GPU sponsorships. Real interface, scripted session. Watch the narrated demo. Install and start Ollama 0.12.11 or newer for the default model profiles. The decider reads first-token logprobs. Then install localdive. The easiest start on any OS is npm. It needs Node.js 18 or newer and either uv or pipx on PATH : To keep the localdive command, install it globally instead: npx localdive and npm install -g localdive need the localdive npm release. Until it is published, use the Homebrew, Scoop, uv, or pipx commands below. Homebrew installs uv for you. With Node.js, run npx localdive or npm install -g loc
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai-agent, computer-use, decision-model, desktop-automation, gui-agent, linux
+
+---
+
+### 🌟 [heartbeat2](https://github.com/electricsheephq/heartbeat2)
+- **项目语言**: Python
+- **星标数量**: ⭐ 425
+- **核心概述**: Give your Hermes agent a working life between messages: wakes, watchers and roles, within daily turn and message caps.
+- **大概是做什么的**: Give your Hermes agent a working life between messages: wakes, watchers and roles, within daily turn and message caps. No model runs until there's work: plain code checks every wake and watcher, and the agent gets a turn only when something is due or a watcher's condition is met. /pulse shows what's next; /pulse why lists an item's recent triggers with their states and reasons. https://github.com/user-attachments/assets/135d08af-36e8-46d5-bc7f-7ac5e5326c03 It needs Hermes ≥ 0.21.6 with a messaging gateway (Telegram, Discord, Slack, WhatsApp and the other gateway platforms), or Hermes 0.23+ for Desktop and TUI sessions on macOS or Linux, with Python ≥ 3.11. No API keys, and nothing to install beyond what Hermes already ships. Next, allow it to start turns and try it: 1. Allow it to start turns. Add this Hermes core key to your profile's config.yaml (it is kept outside the plugin's own settings on purpose), restart the messaging gateway, and send /pulse in your DM. It should say injection is allowed; if not, it shows the exact YAML to add. 2. Ask for something soon. In the same DM, wri
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, ai-agents, heartbeat, hermes, hermes-agent, hermes-plugin
+
+---
+
 ## 🕔 2026-12-16 08:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 116 个候选项目中筛选出 6 个未推荐过的新项目。
