@@ -1,3 +1,67 @@
+## 🕔 2026-12-16 23:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 173 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [spec-kitty](https://github.com/open-kitty/spec-kitty)
+- **项目语言**: Python
+- **星标数量**: ⭐ 1,785
+- **核心概述**: Open-source CLI for spec-driven development with AI coding agents. Keeps specs, plans, work packages, reviews and merge decisions in your Git repository and runs agents in parallel in isolated worktrees. Works with Claude Code, Codex, Cursor, Gemini, Copilot, Windsurf, OpenCode and more. The operational core of Open Kitty.
+- **大概是做什么的**: Spec-driven development for AI coding agents, multi-agent workflows, and governed software factories. Spec Kitty is an open-source CLI for turning product intent into a repo-native AI coding workflow: Use it to build a governed software factory around Claude Code, Codex, Cursor, Gemini, GitHub Copilot, Windsurf, OpenCode, and other AI coding agents. Spec Kitty keeps specs, plans, work packages, acceptance criteria, review state, and merge decisions in your repository, then gives agents isolated git worktrees so implementation can happen in parallel without branch chaos. Latest release candidate: 4.0.0rc9 main carries the 4.x release-candidate line. To try the latest candidate, install it through the release index: Then run spec-kitty upgrade in each project and commit the result. What changed and what to do is in the 4.0.0rc9 release notes. Release candidates are for qualification; stable launch acceptance is still pending. A normal install without a version still selects the latest stable release. Bright Software Factory, Not a Black Box Spec Kitty is for teams building software fac
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-factory, agentic-coding, ai-agents, ai-coding-workflow, ai-progress-tracking, ai-workflow
+
+---
+
+### 🌟 [claude-multi-desktop](https://github.com/jackson-cmd/claude-multi-desktop)
+- **项目语言**: Shell
+- **星标数量**: ⭐ 630
+- **核心概述**: Run multiple Claude Desktop accounts at the same time on Mac: separate sign-ins, one shared Claude Code setup, sessions that message across accounts, and a free menu bar item with live usage per account, account switching and one-click Claude updates. brew install jackson-cmd/tap/claude-multi-desktop
+- **大概是做什么的**: claude-multi-desktop Run several Claude Desktop accounts at the same time on one Mac. Each window keeps its own sign-in, all of them share one Claude Code setup ( /.claude ), and a Claude Code session in one account can send a message to a session in another. A free menu bar item shows every account's usage live and updates Claude for all of them in one click. One bash script · no dependencies · never modifies Claude.app · macOS Unofficial, for legitimate use only. It is built for one person with a personal and a work Claude account (see who it is for). Do not use it to get around usage limits or to share accounts; using several accounts to abuse usage quotas is not supported. See the disclaimer. On this page: Quick start · What it does · Menu bar · Sessions across accounts · What is shared · Commands · Install · Sign-in and updates · Other tools · FAQ · Website You need macOS and Claude Desktop in /Applications . You now have Claude Work and Claude Main in /Applications , where Spotlight, Launchpad and the Dock find them. Click whichever account you want; both stay open side by side
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: account-switcher, ai-agents, anthropic, bash, claude, claude-ai
+
+---
+
+### 🌟 [swapper-toolkit](https://github.com/swapperfinance/swapper-toolkit)
+- **项目语言**: 多语言
+- **星标数量**: ⭐ 852
+- **核心概述**: DeFi toolkit for AI agents and coding assistants — deposit funds, execute trades, and manage crypto wallets. Works with Claude Code, Cursor, Windsurf, OpenClaw, CrewAI, AutoGPT, and other AI agent frameworks.
+- **大概是做什么的**: Swapper AI Agent Toolkit Swapper helps perp DEXs, prediction markets and other onchain apps onboard new users faster and turn more of them into funded accounts. Now for your AI agent Before an agent can trade, place a bet, or open a position, its account needs funds. This toolkit gives your agent a way to fund it: the agent generates a Swapper deposit link, you confirm it, and the funds arrive where the agent needs them. Works with Claude Code, Cursor, Windsurf, OpenClaw, GitHub Copilot, CrewAI, AutoGPT, and any AI agent framework that supports the open skills standard. Powered by Chainlink CRE, Chainlink CCIP, and Mastercard. /swapper-deposit — Direct Deposit Deposit and bridge funds into wallets and trading accounts. Card, wallet, or crypto transfer — straight to the address where the funds are needed. - Direct deposits to any wallet address - Cross-chain bridge transfers via Chainlink CCIP - Account funding — top up a trading account or wallet before a trade, bet, or position - Fiat on-ramp — Mastercard, Visa, Apple Pay, Google Pay (170+ countries) - User asks to deposit, fund, to
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, ai-agent-tools, ai-coding-assistant, autogpt, autonomous-agents, blockchain
+
+---
+
+### 🌟 [flyx](https://github.com/enwove/flyx)
+- **项目语言**: C++
+- **星标数量**: ⭐ 350
+- **核心概述**: FLYX is a Zero-dependency local LLM inference engine in a ~50 MB binary — native long context, tuned per GPU, built-in speculative decoding and web dashboard.
+- **大概是做什么的**: FLYX is a zero-dependency local LLM engine that fits in a single 87 MB Windows .exe — fast speculative decoding, native long context, tuned per GPU, no setup required. Run supported GGUF models as they are and serve them to your browser, scripts, and coding agents over OpenAI- and Anthropic-compatible APIs. - v0.4.0 — Gemma 4, gpt-oss-20b/120b, Inkling-2 LoRA, unified paged offload & planner, major Qwen4/Blackwell kernel speedups, System telemetry strip, and updated RTX 5060 / 5060 Ti / 5090 tuning tables. - v0.3.1 — Qwen4-35B-A3B on 16 GB: faster prompts, loads and MTP, plus causal DFlash2 at 205–210 tok/s. - v0.3.0 — CPU/host offload for models larger than the GPU, day-0 Qwen4 support, and Flash-Next at 352K context. - v0.2.3 — Faster long context, .flyx packs, Qwen4Exp, image input for Inkling-2-Mini, and document input. - v0.2.2 — EAGLE-4, DSpine and DFlash drafters, LoRA adapters, and a tighter VRAM fit. - v0.2.1 — Speeds verified on four GPUs, Inkling-2-Mini with DSpark, and image input. - v0.2.0 — Initial open-source release: zero-dependency .exe / tarball, full-context GGUF &
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: anthropic-api, cpp, cuda, gguf, inference, llm
+
+---
+
+### 🌟 [opendesign-tv](https://github.com/nexu-io/opendesign-tv)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 469
+- **核心概述**: 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.
+- **大概是做什么的**: 🎬 Open-Source Alternative to Higgsfield &amp; LibTV — 💸 Cut AI Video Cost 10×, 🚀 Ship 1M-View Viral Hits &amp; $100K Dramas Workspace · Quick Start · Agents · Showcase · Why OpenDesign TV · Platforms &amp; Roadmap · Setup &amp; MCP · Community English · 简体中文 · 日本語 · 한국어 📺 Introducing OpenDesign TV ✨ OpenDesign TV is the open-source, local-first alternative to Higgsfield & LibTV — and the best open-source tool to both make and watch hit short dramas & motion comics for ReelShort, DramaBox, PineDrama, and Hongguo at 💸 1/10 the production cost . - 🤖 Native BYOA — Direct Full Short Dramas with Your Coding Agent. Drive script breakdown, infinite-canvas DAGs, keyframes, video, lip-sync, and FFmpeg mastering straight from GPT-6.3 Astra (frame reading / 3D / subtitles), Codex , Claude Code , DeepSeek (DSH) , Antigravity , or WorkBuddy over 41 Headless MCP tools . - 🎬 210+ One-Click Remixable Short Drama Workflows. Start from 210+ built-in short drama, motion comic, lip-sync ad, and A/B templates — swap cast, art style, voices, and languages in minutes. - 🌍 Make One Short Drama, Monet
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: agent-skills, ai-agents, ai-video, claude-code, codex, deepseek
+
+---
+
+### 🌟 [reposwarm](https://github.com/reposwarm/reposwarm)
+- **项目语言**: Python
+- **星标数量**: ⭐ 325
+- **核心概述**: Open-source multi-repo architecture discovery for AI coding agents. Analyze repositories, generate standardized .arch.md files, and keep them in a central results hub for agent context, onboarding and architecture reviews. GitHub, GitLab, CodeCommit, Azure DevOps and Bitbucket. Apache-2.0.
+- **大概是做什么的**: How do you give AI coding agents context across multiple repositories? RepoSwarm analyzes repositories and generates standardized .arch.md architecture files. It commits the results to a shared hub repository that coding agents can read as context. Add that hub to your agent's workspace so it can consult architecture documentation across repositories. Architects and developers can use the same output for onboarding and architecture reviews. Generated findings need human review. - Git providers: GitHub, GitLab, AWS CodeCommit, Azure DevOps and Bitbucket. - Model backends: Anthropic API, Amazon Bedrock or a LiteLLM proxy. - Updates: checks repository commits, branches and prompt versions to decide when to re-analyze. - Caching: reuse prompt results stored in DynamoDB or local files; repository-level update checks use DynamoDB. - Runs with Temporal workflows. Local setup requires running Docker, Docker Compose and Git. - License: Apache-2.0. See generated output · Install and run · How agent context works AI-powered multi-repo architecture discovery platform 📦 Previously loki-bedlam/re
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-context, ai, ai-agents, architecture, architecture-documentation, claude
+
+---
+
 ## 🕔 2026-12-16 18:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 116 个候选项目中筛选出 6 个未推荐过的新项目。
