@@ -1,3 +1,67 @@
+## 🕔 2026-12-17 09:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 203 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [openknowledge](https://github.com/inkeep/openknowledge)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 5,027
+- **核心概述**: 漂亮的 AI 原生 Markdown IDE 和 LLM wiki
+- **大概是做什么的**: 此存储库和文档位于即将推出的 V1 版本中；稳定的桌面应用程序下载，网站仍保持在 v0.1 版本。有关 v0 文档和源代码，请参阅 v0 分支和 v0 文档。 OpenKnowledge 是一个用于知识库、维基、规范和注释的 Markdown 编辑器。免费使用本地大脑，或在云端协作。   •     •     •     •   - 完全真正的所见即所得，因此编辑 Markdown 文件就像编辑 Google 文档或概念页面一样。 - 桌面应用程序（macOS、Windows、Linux）���带有文件导航器、搜索、选项卡、图形 wiki 链接查看器等的 Web UI。 - 与 Claude、Codex、OpenCode、Pi 等集成并行 AI 编辑。可通过 MCP/CLI 与任何线束/代理一起使用。 - 开箱即用的 MCP、技能和 LLM Wiki、第二大脑和知识图的代理搜索。 - 可嵌入的 HTML 和丰富的组件，用于编写工程规范和可视化报告。 - macOS (Apple Silicon)：打开 DMG 并将 OpenKnowledge 拖至“应用程序”。 - Windows 10+ (x64 / Arm64)：运行安装程序。它安装后供您使用
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: 2nd-brain, agent-skills, claude, codex, company-brain, docs
+
+---
+
+### 🌟 [DeepPaperNote](https://github.com/917Dhj/DeepPaperNote)
+- **项目语言**: Python
+- **星标数量**: ⭐ 1,577
+- **核心概述**: 将一篇厚厚的论文变成值得保留的黑曜石笔记：阅读其领域阅读它的方式，链接到您的金库中已有的论文，并针对您自己的研究。 Claude Code、Codex、Cursor 以及任何支持技能的代理的代理技能。
+- **大概是做什么的**: 将一张复杂的纸张变成您真正想要保留的黑曜石笔记。深入阅读一篇论文。向您的学术维基添加一页持久页面。当你学习一篇重要的论文时，困难的部分很少是阅读。它将你所理解的内容转化为你以后仍可以使用的笔记。查找来源、将数字与文本匹配、复制数字以及追踪方法通常会花费一天的大部分时间。你读过的论文最终散落一地，相互之间没有任何联系。 DeepPaperNote 是一种代理技能，可在 Claude Code、Codex、Antigravity 以及任何其他支持技能的代理中运行。递给它一篇论文，它会阅读全文，写出一篇带插图的深度阅读笔记，将其保存到您的黑曜石保险库中，并将其链接到您读过的其他论文。你阅读的每一篇论文都会让你的学术维基百科有所增长。 - 🚀 一句话，一注。无需学习提示，无需设置模板。说“为本文生成深度阅读笔记”，并带有标题、DOI、arXiv ID 或 PDF，它会找到该论文，全文阅读，提取数字，并将笔记保存到
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: academic, agent-skills, ai-agents, arxiv, claude-code, codex
+
+---
+
+### 🌟 [grad](https://github.com/Gradiated/grad)
+- **项目语言**: Python
+- **星标数量**: ⭐ 1,350
+- **核心概述**: 面向开发人员的开源后期培训堆栈。训练、评估和交付特定于任务的模型。
+- **大概是做什么的**: 将生产痕迹转化为能出色完成一项工作的小型模型。 Trainers & RL · grad 是一个开源的训练后堆栈，用于构建特定于任务的模型。在正确的上下文中训练的小型模型（100M-27B 参数）的性能优于 Astra / Fable，但成本和延迟仅为一小部分，通常便宜 100-1000 倍。这使您可以在生产中使用它们来处理前沿模型过于昂贵或缓慢的用例，例如模型路由、安全分类器、决策模型或嵌入。 grad 使训练和部署这些模型变得容易。它通过提供 CLI 来管理培训作业以及可以应用于生产数据以将其转换为有用模型的配方来实现这一点。您可以在本地运行它 ( grad local )、在 Kubernetes 上自托管或使用 Gradiated。您保留您的数据并拥有您的模型，您可以自己提供服务，也可以让我们为您提供服务。 Beta：grad 正在积极开发中，目前处于测试阶段。 API、CLI 标志和配方可能会在不同版本之间发生变化。如果您遇到错误或有反馈，请提出问题。本快速入门训练一个小型模组
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai, fine-tuning, llm, lora, machine-learning, mlops
+
+---
+
+### 🌟 [whiteboard-ai-tutor](https://github.com/molly554/whiteboard-ai-tutor)
+- **项目语言**: HTML
+- **星标数量**: ⭐ 624
+- **核心概述**: 开源白板人工智能导师：它一边解释一边画画，学生可以打断，就像 OpenAI 的 Skydive 中的屏幕绘图一样，作为一种开放的教学协议。 Claude、Gemini 和 DeepSeek 对 288 次运行和 64 个盲审板进行了比较。
+- **大概是做什么的**: 一位在白板上授课的开源人工智能导师——也是法学硕士最擅长的基准。它一边解释一边写、画、擦，学生可以打断。一个冻结的提示。六种型号。 288代运行。 64 个盲审板。 ▶ 观看演示 ​​· 比较两个模型 · 探索基准 · 亲自运行 Gemini 4 Argon 证明毕达哥拉斯定理。模型只写了JSON；玩家���它变成了手写体。以 3 倍速播放。如需您自己的 PDF、讲座和视频中的学习笔记、抽认卡和测验，请探索 Lynote AI Notes。同样来自 Lynote 团队的还有 AI Tutor，这是一种在行动之前进行询问的学习代理。一项代理技能，其权限是一个表格，是 19 个模型在学生要求移动考试、擦除历史记录或只是给出答案时所做操作的基准。人工智能导师（或人工智能教师）在说话时在白板上书写、绘画和擦除，并让学生插话，看起来就像是一种模型能力。事实并非如此。它是一个小型协议：模型将绘图指令作为 JSON 传输，浏览器将它们作为手写内容播放，当需要时
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: ai-teacher, ai-teaching, ai-tutor, ai-tutoring, ai-whiteboard, claude
+
+---
+
+### 🌟 [opentv](https://github.com/nexu-io/opentv)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 742
+- **核心概述**: 🎬 开源 Higgsfield 和 LibTV 替代方案 — 200 多个病毒式短剧和动态漫画模板，具有一键可重新混合的工作流程。 🤖 专为 20 多个编码代理（Claude Code、Codex、DeepSeek）而构建，具有 0 美元本地和 1/10 成本模型。 🌍 在 ReelShort、DramaBox、ShortMax、PineDrama、红果和 TikTok 上发布 100 万次观看和 10 万美元的电视剧。
+- **大概是做什么的**: 🎬 Higgsfield 和 LibTV 的开源替代方案 — 💸 将 AI 视频成本削减 10 倍，🚀 发布 100 万次热播视频和价值 10 万美元的电视剧 工作区 · 快速入门 · 代理 · 展示 · 为什么选择 OpenTV · 平台和路线图 · 设置和 MCP · 社区 英语 · 简体中文 · 日本语 · 한국어 📺 OpenTV 简介 ✨ OpenTV 是 Higgsfield 和 LibTV 的开源、本地优先替代品，也是为 ReelShort、DramaBox、PineDrama 和 Hongguo 制作和观看热门短剧和动作漫画的最佳开源工具，制作成本是💸 1/10。 - 🤖 Native BYOA — 与您的编码代理一起导演完整的短片。直接从 GPT-6.3 Astra（帧读取/3D/字幕）、Codex、Claude Code、DeepSeek (DSH)、Antigravity 或 WorkBuddy 超过 41 个 Headless MCP 工具驱动脚本分解、无限画布 DAG、关键帧、视频、口型同步和 FFmpeg 母带处理。 - 🎬 210 多个一键可混音短剧工作流程。从 210 多个内置短剧、动作漫画、口型同步广告和 A/B 模板开始 - 在几分钟内交换演员表、艺术风格、声音和语言。 - 🌍 制作一部短剧，在全球范围内获利：🎨 Crea
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: agent-skills, ai-agents, ai-video, claude-code, codex, deepseek
+
+---
+
+### 🌟 [mirabase](https://github.com/mirabase/mirabase)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 429
+- **核心概述**: 代理 Dropbox。文件输入，内存输出：人和人工智能代理在一个地方共享文件、知识和内存，每个代理都可以获得精确的上下文。
+- **大概是做什么的**: Mirabase is everything you need to give your agents better context: one open-source engine for versioned files, a knowledge base, long-term memory, and the Context Compiler—coherent across your agent network. Claude Code、Codex 和其他客户端通过 MCP 或 REST API 共享一个 Space，每个客户端都有自己的权限。 Try it locally · Connect an agent · Deploy on a server · See how we measure it The memory graph in the local console ( mirabase web ), with sample data from an invented team. Install packages, connect an agent, check builds and join the community Deployment and release verification TypeScript integrations on npm Python integrations on PyPI MCP servers and agent tools Connect to Mirabase Cloud Builds and contributions English · 简体中文 · Español · 日本語 · 한국어 · Deutsch · Français Website · Docs · Roadmap · Engineering Overview Suppose your team changes the release date in launch.md from Friday to Monday.下一个代理可以搜索最新版本，检查差异并调用 POST /v2/retrieval/context 以获取令牌预算内引用的段落。连接语言模型进行提取
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: agent-memory, agentic-ai, ai-agents, ai-memory, claude-code, context-engineering
+
+---
+
 ## 🕔 2026-12-16 23:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 173 个候选项目中筛选出 6 个未推荐过的新项目。
