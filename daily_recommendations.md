@@ -1,3 +1,67 @@
+## 🕔 2026-12-17 14:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 173 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [dictator-win](https://github.com/sarvarbekabdupattoyev/dictator-win)
+- **项目语言**: Python
+- **星标数量**: ⭐ 1,298
+- **核心概述**: Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.
+- **大概是做什么的**: English O'zbekcha Русский Dictator for Windows Dictator is a free, open-source AI agent for Windows. Ask it to work with desktop apps, Chrome and files, summarize a Telegram chat, or run a task on a schedule. Hermes Agent runs directly on your PC or in an isolated Docker environment. You can give it tasks from the desktop chat or your own Telegram bot. What Dictator can do Capability What you can do Windows and Chrome control Work with files, interact with apps using Windows UI Automation, and search the web in Chrome. You can also check your Outlook calendar and manage reminders and notifications. Fast app control The agent does a whole task in one call (up to 12 steps, stopping at the first failure), finds a button by its name and reads what changed from the action's own answer, so it asks the model far less often. An optional native engine written in Rust handles the dictation shortcut, the microphone and UI Automation. Isolated execution Run Hermes in a Debian container through Docker Desktop, with a separate workspace and configurable network access. Native mode runs with your W
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-memory, ai-agent, computer-use, desktop-automation, dictation, docker
+
+---
+
+### 🌟 [agentbus](https://github.com/StaysUp/agentbus)
+- **项目语言**: Go
+- **星标数量**: ⭐ 769
+- **核心概述**: Cross-vendor middleware for coding agents: every model call, its cost and the full conversation, through one gateway.
+- **大概是做什么的**: Control every AI agent in a single place. Quickstart &nbsp;&bull;&nbsp; Demo &nbsp;&bull;&nbsp; Docs &nbsp;&bull;&nbsp; Principles &nbsp;&bull;&nbsp; Cockpit &nbsp;&bull;&nbsp; Releases This page is for you, the person who uses AgentBus. An agent in a turn reads /docs/llms.txt , a script reads /api/v0/openapi.json , and anyone changing the code reads AgentBus runs the coding agents you already have: Claude Code, Codex, Antigravity, OpenCode or any OpenRouter model. It sits between them and the model vendors, and it records every step. - Your agents work together. Claude can ask Codex, or any agent from any vendor, to answer a question, take on a task or check its work. The answer comes back into the same session. The map shows who asked whom, live. - Talk to a busy agent. A message reaches it while it works, at its next step. You don't wait for the turn to end. - You see every model call and what it cost: exactly what each model was sent, piece by piece, and what it answered. - Copy: the agent can only change its own copy; your code changes only through Apply. Sandbox is Copy with yo
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai-agents, claude-code, codex, golang, llm, middleware
+
+---
+
+### 🌟 [Aletheore](https://github.com/Aletheore/Aletheore)
+- **项目语言**: Python
+- **星标数量**: ⭐ 760
+- **核心概述**: Open-source code intelligence for AI agents and PR review. Scans a repo into evidence-backed context: dependency graph, change impact, vulnerabilities, secrets. MCP server, GitHub Action and live dashboard. AGPL-3.0.
+- **大概是做什么的**: See what a change will break before you merge it. Aletheore scans a repository once into a graph of imports, symbols, tests and owners. You and your coding agent query that graph instead of guessing from a diff. Deterministic, runs locally, no account or model API key. 13 languages. Watch the walkthrough · Explore the evidence · Good first issues · Used by RustingStrata , a pure-Rust inference engine for GGUF models. Watch the 95-second developer walkthrough → https://github.com/user-attachments/assets/91b58344-d5b7-4be5-b71f-32f1da8499ed With background music and on-screen explanations. Follow a scan of Aletheore's own CLI source, inspect dependencies and related tests, then see how the evidence connects to MCP and PR review. The walkthrough separates captured local output from explanations of hosted features. Requires Python 3.11–3.14 and pipx. Run these commands from a repository you want to inspect: Open the dashboard at the local URL printed in your terminal. The scan writes .aletheore/air.json , a compact .aletheore/air.toon , and history snapshots. The deterministic scanner do
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai-agents, ai-code-review, call-graph, claude-code, cli, code-intelligence
+
+---
+
+### 🌟 [ael](https://github.com/0xff-ai/ael)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 508
+- **核心概述**: An open, machine-checked representation of a repository's intent, architecture, behavior, and reasoning, bound to source code.
+- **大概是做什么的**: Agentic Engineering Language (AEL) AEL is an open, machine-checked representation of a repository's intent, architecture, behavior, and reasoning that binds coding agents, so people and agents can work on fast-moving codebases with clarity and rigor. Help shape AEL. We're building a common language for agentic engineering, and there's a lot left to discover. We're moving fast, experimenting with new ideas, and learning from every codebase people try AEL on. Tell us what you're doing with AEL. If you hit a bug or a rough edge, ask your coding agent to file an issue with a small example. Changelog Roadmap How AEL evolves AEL is versioned alongside the code itself, living under .ael/ . You can think of it as a typed KCL overlay where components, boundaries, invariants, and design decisions bind directly to code via file globs, AST symbols, @ael-label sections, and test verifiers. - Explore the system. Open the Workbench ( ael serve ) to see the system map, forbidden dependencies, health checks, and spec side by side. Read decision history with ael history and review contract changes wit
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ael, agentic-engineering, ai-agents, architecture, kcl, rust
+
+---
+
+### 🌟 [maiyulao-cad](https://github.com/daugf2527/maiyulao-cad)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 384
+- **核心概述**: Draw, edit, inspect and measure DWG/DXF | 卖鱼佬看图王 · AI 绘图、改图、算量与审图。Pure Rust MCP server & CLI for Claude Code, Cursor, Codex and Gemini. No AutoCAD or ODA required. BOM, dimensions, vector PDF, diff, GIS tiles | QQ群 450053762
+- **大概是做什么的**: 🐟 Maiyulao CAD (卖鱼佬看图王) Draw, edit, measure and review DWG and DXF files with your AI agent No AutoCAD · No ODA · Standalone Rust Binary · Local Offline Runtime · Native Built-in MCP Server 免装 AutoCAD / 免 ODA · 一个纯 Rust 单文件 · 原生绘图与编辑 / 算量 BOM / 抓假尺寸审图 / 矢量 PDF / 红线对比 English 简体中文 (完整中文推广版) What's new in v11.4.0 Exact curve-containment topology, associative HATCH writeback, scale-adaptive geometry & full 24-bit True-Color extraction. Plus all v11.3.1 scratch-drawing ( annotate --create ) and selective quantity-takeoff ( measure --only blocks lengths ) capabilities: Change the output suffix to .dxf for DXF. MCP exposes cad annotate and Python exposes create drawing . For edits, query a snapshot first and save the result to a new file. Floor plan JSON · Detail sheet · Drawing and editing guide - Request just the quantities you need. Use measure drawing.dwg --only blocks for block counts or measure drawing.dwg --layout Model --only lengths for Model lengths. Both skip area solving. - Reuse geometry on repeated requests. Default Model measurements, loops and audits can share work in one
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, architecture, autocad, bom, cad, claude-code
+
+---
+
+### 🌟 [aiconnect](https://github.com/tensorpass/aiconnect)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 309
+- **核心概述**: AI Connect, TensorPass's open source SDK, runs a site's AI chat, a search bar that answers or an AI mode on each visitor's own ChatGPT, Claude, Gemini or OpenRouter account. Visitors connect with the AI Wallet extension or the TensorPass app for iPhone and iPad. The SDK works with React, Web Components, MCP and OpenAI, Anthropic and Vercel AI SDKs.
+- **大概是做什么的**: AI Connect: the SDK for website AI that runs on your visitors' AI accounts Add an AI chat to your website that answers on each visitor's own ChatGPT, Claude or Gemini plan. Your site pays nothing per answer and holds no provider key. Try it live · Open in StackBlitz · Docs · AI Wallet for Chrome · AI Wallet for Firefox · TensorPass for iPhone and iPad Try it in one minute 1. Add AI Wallet to your browser from the Chrome Web Store (Chrome, Edge, Brave, Opera) or Firefox Add-ons. On an iPhone or an iPad, install the TensorPass app from the App Store, which adds AI Wallet to Safari. 2. Connect an AI account in the wallet: ChatGPT, Claude, Gemini, Grok, OpenRouter, an API key, or TensorPass's own plan. 3. Open https://tensorpass.app and ask the chat a question. The answer runs on your account and reads the docs through the site's MCP server. One script tag and one element add a chat to any page, with the script served from npm by jsDelivr: The example in examples/web-components runs this chat on a bookshop page with its own MCP server, in your browser on StackBlitz. AI Wallet reaches the
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai-chatbot, ai-sdk, ai-wallet, anthropic, browser-extension, byok
+
+---
+
 ## 🕔 2026-12-17 09:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 203 个候选项目中筛选出 6 个未推荐过的新项目。
