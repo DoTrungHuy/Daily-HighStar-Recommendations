@@ -1,3 +1,67 @@
+## 🕔 2026-12-17 19:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 259 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [awesome-webmcp-sites](https://github.com/LF3551/awesome-webmcp-sites)
+- **项目语言**: CSS
+- **星标数量**: ⭐ 515
+- **核心概述**: Live websites that expose tools to AI agents with WebMCP, verified in a real browser and re-checked every week.
+- **大概是做什么的**: Awesome WebMCP Sites Live websites that expose tools to AI agents with WebMCP, each one verified in a real browser and re-checked every week. ⭐ If this list saves you time, star it: stars help other people find it. For the maintainer's other lists and new ones, follow @LF3551. WebMCP is a proposed web standard that lets a page register tools for AI agents: a name, a description, a JSON Schema and a function. An agent calls search products instead of guessing which button to click. This list collects real sites that already do it, so you can see what good tools look like and test your agent against them. Search the sites and every tool they expose , or take them all as sites.json. - Why list your site - Online shops and brands - Travel, events and local services - Finance, jobs and business - Developer platforms and docs - Tools and utilities - Agent readiness and WebMCP tooling - Publications and personal sites - Demos and playgrounds - Developers building and testing agents look for live sites with real tools. - A pull request with one line is merged automatically within minutes whe
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agentic-web, ai-agents, awesome, awesome-list, browser-agents, llm-tools
+
+---
+
+### 🌟 [muse-xkit](https://github.com/Jonnyhlkw/muse-xkit)
+- **项目语言**: Python
+- **星标数量**: ⭐ 482
+- **核心概述**: Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.
+- **大概是做什么的**: muse-xkit — free, login-free X toolkit for Muse & AI agents 让你的 AI Agent 免费读 X：不用 X API 密钥、不用账号 cookie。读帖全文、看评论、扒账号时间线、关键词搜索，一条命令一个入口；每条能力背后是多通道回退链（FxEmbed、Nitter 公开实例、本地 SearXNG、Exa 语义索引、RSSHub、浏览器兜底），哪条通道死了自动落下一条，status 命令一键看全部通道死活。 English summary: xkit gives an AI agent free, read-only access to X (Twitter) without an X API key and without account cookies. Read posts, read comments, scrape timelines, search X, track X trending topics and keyword velocity, and pull Chinese-platform hot lists through one CLI; every capability sits on a fallback chain of public channels (FxEmbed, public Nitter instances, local SearXNG, Exa semantic index, RSSHub), so when one channel dies the next one takes over. A status command probes every channel at once. Python 3 standard library only — no dependencies. 也可以 pip install . 装成本机 xkit 命令（零依赖，pyproject 已备；PyPI 发布待账号）。 每条命令末尾打印 [xkit] channel=... elapsed=... ，告诉你这次实际走的哪条通道、花了多久。 使用 scrape --json 或 search --json 时，成功后 stdout 只输出一个 JSON 对象，通道和耗时写入 stderr。 能力 通道链（按顺序试，失败落下一条） read 读帖 FxEmbed v2 status → FxEmbed v1 → 可选 syndication 助手 → 浏览器兜底 comments 读评
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-skills, ai-agent, claude, cli, mit, nitter
+
+---
+
+### 🌟 [manina](https://github.com/Manina-AI/manina)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 275
+- **核心概述**: AI phone use that just works. Control real iPhones and Android phones with Manina's own phone-use model (Manina-4B-Lite) — one phone or many, for you or your AI agents.
+- **大概是做什么的**: AI phone use that just works. Control one real phone or many with Manina's own phone-use model — sign in and use it yourself, or hand it to coding and personal agents ( manina skill install ). Try Manina-4B in browser → manina.ai/llm manina.ai · English · 简体中文 Real runs on an iPhone 15 driven by Manina-4B-Lite (sped up): comparing prices across four stores and adding the fastest-delivery pick to cart. Quickstart: locate an element in 5 lines Get an API key at manina.ai/llm, then send a screenshot and a plain-language target to POST /v1/locate : point is the tap point in the pixels of the screenshot you sent; don't tap when on screen is false . $0.0003 per answered call, errors free, $0.10 signup credit. Full reference: Locate API. Manina looks at a live video of the phone's screen, not at screenshots, and acts with a model trained for phones. Manina Screenshot-based phone agents adb screencap, WebDriverAgent / XCUITest Android screen H.264 video stream (scrcpy's server): about 40 ms a frame adb screencap : 400 to 1400 ms a screenshot Android taps A touch screen of its own (UHID): tap
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: agent, airplay, android, android-automation, claude-code, cli
+
+---
+
+### 🌟 [a0lite](https://github.com/agent0ai/a0lite)
+- **项目语言**: Python
+- **星标数量**: ⭐ 307
+- **核心概述**: Agent Zero Lite - the most efficient AI agent.
+- **大概是做什么的**: Agent Zero Lite - smaller than Pi, more extensible Agent Zero’s extension system, plugins and code execution, rebuilt into the smallest possible terminal agent. - One tool, the terminal. More efficiency, freedom, power. - Zero runtime dependencies. A0 Lite runs on the Python standard library. - Extensible all the way down. Extensions can wrap or replace core functions and extend each other. - Settings at every level. Configure globally, per folder or per chat. The closest setting wins. - Zero telemetry. Your agent, not ours. Watch the launch YT video . A0 Lite running in a desktop terminal and on an iPhone 17 via Pocket Distro. Fully functional, no jailbreak required. Or with Python 3.12 or newer: Or clone the repository and run install.sh : On Windows, run the same commands inside WSL. Then run a0 or a0lite . Contributing with plugins Explore community plugins or publish your own. Metric A0 Lite 0.10.0 Pi 1.10.0 External dependencies (direct / total) 0 / 0 17 / 109 Default tools 1 4 Extensibility 187 extensible functions 41 event hooks System prompt tokens (tools and skills included
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent, artificial-intelligence, development
+
+---
+
+### 🌟 [UnbiasedStrata](https://github.com/robertkarl/UnbiasedStrata)
+- **项目语言**: C++
+- **星标数量**: ⭐ 314
+- **核心概述**: Strata minus the bullshit. clone, rsync to prod, compile and go
+- **大概是做什么的**: The engines are PolyStrata's, by VecSzn and contributors, built on Strata by Niko1221. The front end is built from llama.cpp / ggml's server, common and mtmd code. Qwen3.8-Flash-Next and Qwen3.6-35B-A3B are by the Qwen team; the IQ3 XXS GSQ-RCO file is ISTA-DASLab's, the Qwen3.6 files are Unsloth's. Upstream's full credits: docs/HOW IT WORKS.md. MIT License (LICENSE); some parts and every model have their own licenses UnbiasedStrata 2 - note from a human. Issues with Strata / PolyStrata: piping instructions from markdown into agent == bad idea replacing components at build-time or runtime isn't great desired: clone; submodule init; make; situation UnbiasedStrata aims to be the suckless (dwm) variant of Strata. It's been vetted in a few ways: agents went through and verified kernels to the difference between CPU/GPU within llama.cpp full a run of Qwen 3.8 Flash Next over Bob-bench wide test set with a high score. This wouldn't exist without llama.cpp. without Niko's Strata. Without PolyStrata either. Use at your own risk. Works on my machine. For Qwen4-35B-A3B on CUDA, make qwen4 CUDA
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: llm, qwen3-8-flash-next, strata
+
+---
+
+### 🌟 [GeoCode-Release](https://github.com/zzhonglei/GeoCode-Release)
+- **项目语言**: Python
+- **星标数量**: ⭐ 201
+- **核心概述**: A desktop AI assistant for geoscience data processing
+- **大概是做什么的**: A desktop AI assistant for geoscience data processing English &nbsp;·&nbsp; 简体中文 🌳 Upstream OpenCode Tackle complex geoscience data processing through conversation — empowering anyone to analyze the planet 🌏... Capability Scope Examples --------------------------- -------------------------------------------------------------- ----------------------------------------------------------------- 🗺️ QGIS All hundreds of algorithms in QGIS Processing Spatial analysis, vector/raster batch processing, format conversion, accessibility analysis... 🛰️ Google Earth Engine Full GEE Python API — any remote sensing task you can express Temporal compositing, classification, change detection, land surface temperature, image download... 🐍 Python Run arbitrary Python scripts in an isolated env, full scientific computing stack Geospatial processing, thematic mapping, deep learning... ✨ Skill On-demand capability packs that let GeoCode grow as you need Pull community-built packs anytime, build the geoscience ecosystem together... 1. What environment do you need? No complex setup required. Before inst
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent, googleearthengine, qgis, qgis-processing, qgis-processing-toolbox, skills
+
+---
+
 ## 🕔 2026-12-17 14:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 173 个候选项目中筛选出 6 个未推荐过的新项目。
