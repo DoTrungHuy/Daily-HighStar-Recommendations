@@ -1,3 +1,67 @@
+## 🕔 2026-12-18 05:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 118 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [muse4ai](https://github.com/andrew-babo/muse4ai)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 2,716
+- **核心概述**: Muse4AI — open-source desktop app that gives your Muse accounts lasting AI employees (identity, memory, skills) and lets Claude, ChatGPT, Cursor and other agents brief them over MCP, REST or CLI. Local-first. Windows + experimental Linux. Not affiliated with Meta.
+- **大概是做什么的**: One founder. An entire AI workforce. Muse4AI is a free, open-source desktop app that turns each of your Muse accounts into a named AI employee with its own identity, memory and skills — and lets Claude, ChatGPT, Cursor or any MCP or REST agent brief and manage them. Muse4AI 2.0 is in public beta. Windows is tested with real Muse; the Linux build is experimental. Independent research project, not affiliated with Meta or Muse. It works with your own Muse account, and following Muse's terms is your responsibility. Not for commercial use. 2.1.1-beta.3: GitHub EXE · ZIP · Linux. Muse Video 2 & Image 2. Your agent, same workflow. Muse is taking a new creative step. Muse4AI connects your agent to Muse through your own account — including Muse Video 2 and Muse Image 2 when available to you. Brief your agent, keep working, get the files back. Meta announces clips up to 30 seconds with synchronized audio in Muse Video 2. Availability and actual duration depend on your Muse account and request; Muse4AI does not select the model or guarantee 30 seconds. Earlier Muse4AI samples were 8–10 seconds.
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: agent-skills, ai-agents, ai-employees, ai-workforce, automation, cli
+
+---
+
+### 🌟 [CanvasAnvil](https://github.com/CodingFeng101/CanvasAnvil)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 1,091
+- **核心概述**: CanvasAnvil is an open source AI diagram maker and flowchart generator - an infinite-canvas diagram editor and self-hosted drawio alternative that writes editable .drawio files. Text to diagram, then fix nodes, layout and labels in place. Also AI presentations, interior design CAD/BOM, posters and infographics.
+- **大概是做什么的**: 面向图表绘制、室内设计、PPT 演示与图片创作的 AI 多画布平台。 https://github.com/user-attachments/assets/bbb01650-569e-4823-8a8c-dd71fa8ed582 ⭐ 如果 CanvasAnvil 对你有帮助，欢迎给仓库点个 Star，也可以 Fork 一份继续扩展你自己的画布工作流。 CanvasAnvil 把图表、室内设计、PPT 制作和自由的图片创作整合在一个工作区里，界面支持中英文。 感谢 DMXAPI（大模型 API）赞助本项目！ DMXAPI 一个 Key 用全球大模型，为 1000 多家企业用户提供全球大模型 API 服务。 充值即开票 · 当天开票 · 并发不限制 · 1 元起充 · 7×24 在线技术辅导 GPT / Claude / Gemini 全部 6.8 折，国内模型 5～8 折。 CanvasAnvil × Infistar 无限星河 AI ｜Claude、GPT、Gemini、Grok、DeepSeek 等全家桶，一个 Key，官方价的零头。 💥 低至官方 0.1 折，省 99%：同样的模型，只花官方价的零头 ✅ 官方渠道，100% 官方纯血模型：不降智、不掺水，每个模型都能验真 ⚡ 上千线路安全冗余自动切换：一条线出问题马上换下一条，不再总是报错 🧩 200+ 个模型、16 个品牌：文本、图片、视频一个 Key 全搞定 🏆 100+ 顶级开源项目都在推荐，最高 10 万+ Star 🎯 流程图、架构图、PPT 和平面图多画布同时生成，不再心疼模型额度 🎁 CanvasAnvil 用户专属： 通过专属链接注册直接送 ¥5 感谢 88API Token聚合平台赞助了本项目！ 88API 是一家由香港企业运营并且主要面向开发者、创作者与 AI 应用用户的一站式多模型 API 平台，通过统一接口接入文本、图片、语音和视频模型，覆盖 AI 编程、智能翻译、内容创作、配音、图像生成、视频生成等常见工作流。 可在 CC Switch 中完成 Provider 添加并切换，支持国际主流付款方式，可提供发票，提供企业级稳定服务。 【A6API｜Token 源头网 · 全网模型比价网】 打造万家竞价的 Token 交易市场，冲击全网最低价！GPT 倍率低至 0.01，让每一笔预算更耐用！ 严查模型掺水、假冒与 Token 虚标，让低价与品质同行！ 智能路由，多渠道灵活切换，省钱、省心，接入更便捷！ 通过此链接注册注册每日赠送 1,000万Token 将结构化提示快速转成清晰图
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, ai-diagram, ai-presentation, bom, cad, canvas
+
+---
+
+### 🌟 [MyAgentIsSchizophrenic](https://github.com/AhmadHassan-BTed/MyAgentIsSchizophrenic)
+- **项目语言**: Python
+- **星标数量**: ⭐ 1,388
+- **核心概述**: Therapy for AI agents that forget your rules, invent functions and fake 'all tests pass'. A Claude Code skill built on how clinicians treat schizophrenia.
+- **大概是做什么的**: MyAgentIsSchizophrenic Your AI agent forgets, hallucinates and lies about tests. We treat it like a patient. -blueviolet.svg?style=flat-square) A Claude Code skill. It takes the treatments psychiatrists use for schizophrenia and gives them to your agent. The joke is the robot, never people. Schizophrenia is a real illness. We only steal the cure. Your agent… Diagnosis Cure Stolen from imports utils.net , which has never existed Hallucination Tags every fact Observed / Inferred / Assumed . Can't use it until it's Observed. CBT for psychosis test fails, so it edits the test Delusion Two theories, one check, then touch code. Evidence wins. Metacognitive Training forgets "never overwrite" after the chat gets summarised Memory loss Writes every rule into CHART.md . Re-reads it. After a memory wipe, reads it first . Compensatory Cognitive Training asked for a rename, refactored your whole file Wandering off Scope fence. Other problems go on a list, not in your diff. Cognitive Adaptation Training TODO: implement Giving up Every requirement stays on the Chart. Stubs fail the final check. Cog
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-reliability, ai-agents, claude-code, claude-code-plugin, claude-skill, context-engineering
+
+---
+
+### 🌟 [open-skydive](https://github.com/Valen-Team/open-skydive)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 332
+- **核心概述**: Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text with local ASR, OCR and click approval.
+- **大概是做什么的**: Control your desktop as you speak. Speak in English or Mandarin, or type a request. Speech recognition runs locally and you review each click. English · 简体中文 News · Download · Try it · Run from source · Setup guide · MCP Open the 32-second GIF · Download the 80-second demo with sound (MP4, 12 MB) Edited desktop footage with synthetic speech, automated approvals and a scripted poster edit. - v0.6.0 · 2026-12-17 — Connect a vision model from the start screen, open a URL directly, and opt into a single approval for consecutive keyboard input. - v0.5.0 · 2026-12-17 — You can pause or correct a target mid-command in Mandarin. Windows now handles high-DPI screenshots and input focus more reliably. - v0.4.1 Preview · 2026-12-16 — Choose Single or Dual at startup, or open the offline practice canvas without an API key. - v0.4.0 · 2026-12-15 — Added Moon Beat, guided speech pack installation and a model connection test. Install Open Skydive 0.6.0 and choose Open practice canvas . Offline text exercises need no API key or desktop permissions. Platform Installer First launch macOS · Apple silic
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, chatgpt, codex, computer-use, computer-use-agent, deepseek
+
+---
+
+### 🌟 [T0-office](https://github.com/OWWZO/T0-office)
+- **项目语言**: Java
+- **星标数量**: ⭐ 333
+- **核心概述**: 本地优先的 AI 演示文稿生成与表达平台，支持大模型生成、模板化排版、可视化编辑与 PPTX/PDF 导出。
+- **大概是做什么的**: README 关键内容暂时读取失败或内容较少，建议点进项目主页查看完整说明。
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent, agent-framework, agentic, agentic-workflow, ai, ai-agents
+
+---
+
+### 🌟 [a7s-builder](https://github.com/A7s-AI/a7s-builder)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 439
+- **核心概述**: Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)
+- **大概是做什么的**: Turn a single wish into a production-ready AI product on Cloudflare. 简体中文 · Agent Guide ( START.md ) · Project Overview · Launch Story (X) · Sponsors · Architecture · Starter Comparison · Quick Start · About Copy one sentence into Codex · Orca · Claude Code · Antigravity and preview the sample locally at $0 : Recommended Model & Harness (Updated Dec 2026) - Best Model : GPT-6.3-Astra — consistently strongest on long-horizon architecture decomposition, Cloudflare resource binding, and multi-module verification. - Best Harness : Codex or Orca (Git worktree-isolated multi-agent execution & clean diff review; also fully compatible with Claude Code and Antigravity ). - Frontier models evolve quickly — we continuously benchmark and update this recommendation. Launch Story : Read why we open-sourced A7s Builder — Others Charge $299 for an AI SaaS Boilerplate. Today I'm Open-Sourcing Mine (MIT). A7s Builder recommends our official sponsors BF16.ai and EvoLink for AI, and Waffo Pancake and Dodo Payments for billing. OpenRouter for Commerce text and Stripe for payments are also built in. Other
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, claude-code, cloudflare-d1, cloudflare-workers, codex, mcp
+
+---
+
 ## 🕔 2026-12-18 00:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 289 个候选项目中筛选出 6 个未推荐过的新项目。
