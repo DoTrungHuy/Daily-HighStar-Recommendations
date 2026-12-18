@@ -1,3 +1,67 @@
+## 🕔 2026-12-18 20:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 207 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [kaiju](https://github.com/KaijuEngine/kaiju)
+- **项目语言**: Go
+- **星标数量**: ⭐ 4,777
+- **核心概述**: Open source 2D and 3D game engine built with Go and Vulkan. Visual tools for artists, AI-assisted game development, built-in MCP server and Lua automation.
+- **大概是做什么的**: https://github.com/user-attachments/assets/6e30fd8a-aad2-4a20-9493-c4695eea6119 Kaiju was traditionally coded over the past 10 years to create 2D/3D games, I now build on my design and learnings with AI acceleration. My goal, someone who dabbles in art as a hobby, is to create an engine that gives control for artists, and AI acceleration to developers. Art + AI Development Why waste your tokens building engines, when you can build games? Stop wasting your time and tokens having your AI generate complete games. Instead, build off a constantly improving game engine like Kaiju and spend more of your time and tokens making your actual games. Kaiju aims to not just be a toy game demo/showcase engine, it aims to be a complete end-to-end, high performance, modern game engine to create actual completed games. We build the power/performance, the renderer, the tools, and the infrastructure; you build your games. Kaiju is aiming to be the Blender of game engines. The entire system is scriptable and has a built-in Model Context Protocol (MCP) server. You have tools to fine tune your creations an
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: 2d-game-engine, 3d-game-engine, ai-agents, ai-assisted, game-development, game-editor
+
+---
+
+### 🌟 [rivet](https://github.com/Ironclad/rivet)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 4,748
+- **核心概述**: The open-source visual AI programming environment and TypeScript library
+- **大概是做什么的**: This project is no longer maintained, and will not receive any further updates. You may be interested in Rivet 2: https://valerypopoff.github.io/rivet2.0/ Rivet , the IDE for creating complex AI agents and prompt chaining, and embedding it in your application. Have a question? Need some help? Check out the Rivet Discord server! https://github.com/Ironclad/rivet/assets/448108/ad1d5e74-fe05-444e-8da7-66a1fc5b6848 - Running from Source Rivet is a desktop application for creating complex AI agents and prompt chaining, and embedding it in your application. Rivet currently has LLM support for: - OpenAI GPT-3.5 and GPT-4 - Anthropic Claude Instant and Claude 2 - [Anthropic Claude 3 Haiku, Sonnet, and Opus] (https://www.anthropic.com/news/claude-3-family) - AssemblyAI LeMUR framework for voice data Rivet has embedding/vector database support for: Rivet also supports these additional integrations: - Speech-to-Text from AssemblyAI For more information on how to use the application and all of its capabilities, see the documentation! Rivet core is a TypeScript library for running graphs created
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: ai, llm, openai, typescript
+
+---
+
+### 🌟 [alzeo](https://github.com/hasso5703/alzeo)
+- **项目语言**: Python
+- **星标数量**: ⭐ 303
+- **核心概述**: Alzeo is an open-source installer that turns an NVIDIA DGX Spark, or any GB10 machine (ASUS, Dell, HP, Lenovo, MSI, GIGABYTE, Acer), into a private AI server in one command: measured model lanes, OpenAI and Anthropic APIs, and a local cockpit.
+- **大概是做什么的**: One command turns a DGX Spark into a private AI server. Website · Documentation · Releases · Discussions See it in 49 seconds https://github.com/user-attachments/assets/dce6294e-4fbd-4337-a0e6-360d552eaf29 Everything in it ran on one DGX Spark and was filmed from its own cockpit: the agent wrote its service and ran its test on the 27B, Qwen-Image 2.1 made the image in 40 steps and MiniMax-H3 the video with its sound in 25 min 51 s, sped up where the pill says so. It was filmed when the project had seven lanes and was named dgx-spark-qwen38. What the tour shows, scene by scene 1. "Your own AI lab. In one box.": the title. 2. "One command.": a terminal runs the install command of the time, and the installer's lines scroll by: the pinned serving image, the 27B's checkpoint (22 files, 21.9 GB), the systemd service, the keepalive proxy on :30001, the engine serving RadixArk/Qwen3.8-27B-NVFP4, the cockpit, then the image, video, Kolibri, Nemotron and Nemotron Super lanes, and "Installed, verified, and enabled at boot." 3. "Drive it from any screen.": the cockpit's Now view, on a laptop and
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai-agents, asus-ascent-gx10, dgx-spark, gb10, image-generation, llm-inference
+
+---
+
+### 🌟 [scientific-illustrator-agent](https://github.com/LY2260879/scientific-illustrator-agent)
+- **项目语言**: Python
+- **星标数量**: ⭐ 319
+- **核心概述**: Agent Skill for editable scientific figures in Adobe Illustrator from ideas and references. Supports sequential element-by-element drawing, optional multi-cursor swarm presentations, and native gradients via Python, Windows COM and ExtendScript.
+- **大概是做什么的**: Scientific Illustrator Agent Editable scientific figures in Adobe Illustrator, driven by structured specifications. Scientific Illustrator Agent connects AI agents to desktop Adobe Illustrator through Python, Windows COM and ExtendScript. An agent interprets a drawing request or reference image, authors an Artwork scene or a validated FigureSpec, and renders native vector objects with editable text. Version 0.5.0 · Semantic Vector Reconstruction. Build editable scientific figures from geometry, reuse projected components and check the saved Illustrator document against an edit plan. Release downloads · Changelog · Capability audit · Research drawing library · Design architecture and roadmap Design Philosophy 设计理念 To make complex scientific ideas clearly understood and expressed with beauty and creativity. 让复杂的科学思想既能被准确理解，又能以富有美感和创造力的方式呈现。 Capability Current support Natural-language workflow design Agent creates FigureSpec; horizontal and vertical layout Simple reference reconstruction Agent interprets image; normalized positions in FigureSpec Editable graphics Rectangles, rounded rec
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: adobe-illustrator, agent-skills, ai-agent, illustrator-scripting, research-tools, scientific-illustration
+
+---
+
+### 🌟 [components-contrib](https://github.com/dapr/components-contrib)
+- **项目语言**: Go
+- **星标数量**: ⭐ 605
+- **核心概述**: Pluggable components for Dapr: pub/sub with Kafka, RabbitMQ and other message brokers, state stores, secrets management, distributed lock, bindings, and LLM providers and agent memory for AI agents. Covers AWS, Azure, GCP and open source backends.
+- **大概是做什么的**: The purpose of Components Contrib is to provide open, community-driven, reusable components for building distributed applications. These components are being used by the Dapr project, but are separate and decoupled from it. Using components developers can interact with bindings, state stores, messaging systems and more, without caring about the underlying implementation. Available component types: Input/Output Bindings Configuration stores For documentation on how components are being used in Dapr in a language/platform agnostic way, visit Dapr Docs. Developing new component Thanks to everyone who has contributed! Please refer to our Dapr Community Code of Conduct
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-memory, aws, azure, cncf, cosmosdb, dapr
+
+---
+
+### 🌟 [stardive](https://github.com/DanielOu1208/stardive)
+- **项目语言**: Swift
+- **星标数量**: ⭐ 407
+- **核心概述**: Voice-driven agent that operates an iPhone in real time, running on the phone.
+- **大概是做什么的**: Tell your iPhone what to do, and watch&nbsp;it&nbsp;happen. Stardive is a voice agent that runs on your iPhone. Tell it what you want to do and it taps, types and swipes across apps. The Dynamic Island shows what it heard and what it's doing. Multiplies 5 by 5 and shows 25. Translates “hello” into Japanese. Drafts a question about the fastest car sold in Canada. Select a clip for sound · Full demo on X (36s) - Starts before you finish. With live transcription, a turn can begin two words into your sentence. Safe steps, like opening an app, run at once; typing and anything risky wait for the whole sentence. - Fast. On an iPhone 15 Pro Max, the first action arrived 0.3 to 0.5 seconds after the model was asked. - Acts as the answer streams. The model replies in plain action lines that run as they arrive, and consecutive taps reach the phone in one request. - Interruptible. Speak to change course. Once transcribed, "stop", "home" and "scroll down" run without calling the action model. - A countdown for risky actions. By default, Stardive gives you three seconds to cancel when it detects a
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, ios, iphone, swift, voice-agent
+
+---
+
 ## 🕔 2026-12-18 15:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 175 个候选项目中筛选出 6 个未推荐过的新项目。
