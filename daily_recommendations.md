@@ -1,3 +1,67 @@
+## 🕔 2026-12-18 10:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 235 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [lookatmyquant](https://github.com/ShinMegamiBoson/lookatmyquant)
+- **项目语言**: Python
+- **星标数量**: ⭐ 1,390
+- **核心概述**: 量化编译器和 Apple Silicon (MLX/Swift) + NVIDIA CUDA 运行时，用于网格量化 LLM、闪存分割移动模型、Turbo4 推测解码和本地 Sentinel 监视器
+- **大概是做什么的**: 选择适用于 Apple Silicon 或 NVIDIA 的 Qwen4 版本。比较十个版本中测得的峰值内存、磁盘空间和速度。 11.8 GB 版本需要 19.77 GB 磁盘空间。 LookAtMyQuant 是适用于 Apple Silicon (MLX)、NVIDIA GPU (CUDA) 和 iOS/macOS (Swift) 的量化编译器和多平台运行时。编译器测量压缩模型的每个存储部分对其输出的损害程度（通过与全精度模型的 Kullback-Leibler (KL) 散度来测量），然后为每个部分选择一个代码，以便整个模型以最小的损害适应大小预算。对于仅最小化原始文本 KL 会降低下游答案的低位推理模型，准确性 quant.py 添加了集中竞赛思维跟踪校准权重和三阶段精确字节分配器，该分配器达到 Qwen3.5-4B 上仅 KL 分配的密封保留精度的 2.52 倍至 3.39 倍，每个权重低于 2.5 位。在 Gemma 4 E2B 上，编译器在相同的文件大小下将 KL 散度降低到 Q4 K M 以下 12 倍；在较大的型号中，它可将 26.4B 专家混合 (MoE) 模型装入 3.9 GB 手机内存中，驱动位精确的 4 位 spe
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai-safety, apple-silicon, cuda, inference, inkling, ios
+
+---
+
+### 🌟 [heretic](https://github.com/Vinay-Umrethe/heretic)
+- **项目语言**: Python
+- **星标数量**: ⭐ 1,158
+- **核心概述**: 免训练语言模型修改：消除审查、抑制废话、减少阿谀奉承等
+- **大概是做什么的**: 该存储库由新的官方异端社区维护。请参阅 https://github.com/Vinay-Umrethe/heretic/issues/1 了解更多信息。免训练语言模型修改去除审查、抑制言论、减少阿谀奉承等等。整个下午的时间都在您的游戏电脑上。           修改您可以在硬件上运行的任何 LLM[^1] [^1]：Heretic 支持使用 bitsandbytes 进行即时 4 位模型量化，这可以将处理模型所需的 VRAM 量减少到与运行模型的典型量化版本相同的量，但精度成本稍高。将量化选项设置为 bnb 4bit 以启用此功能。 Heretic 是一款独特的工具，可让您执行只有拥有大量计算能力的公司通常才会执行的操作：修改（而不仅仅是运行）语言模型。它不进行昂贵的培训；相反，它使用一系列数学技术来根据对比示例提示和匹配记分器来引导行为。根据配置，异端可以：抑制拒绝/删除
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: abliteration, anti-censorship, anticensorship, censorship, censorship-resistance, llm
+
+---
+
+### 🌟 [rustyard](https://github.com/rustyardorg/rustyard)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 313
+- **核心概述**: 适用于 Rust 应用程序的免费开源应用程序商店和包管理器。找到您使用的程序的 Rust 替代品（VS Code → Zed、grep → ripgrep）并将其安装在 Windows、macOS 和 Linux 上。包括用于 AI 代理的 MCP 服务器、REST API 和开放注册表。
+- **大概是做什么的**: 用 Rust 编写的软件的应用商店。桌面应用程序、CLI、MCP 服务器和公共 API，用于查找和安装您使用的程序的 Rust 替代品。 Rustyard 是一个免费的开源应用程序商店和包管理器，适用于用 Rust 编写的应用程序。输入您已经使用的程序的名称，例如 VS Code、grep 或 TeamViewer，Rustyard 会显示 Rust 替代方案（Zed、ripgrep、RustDesk）、每个程序的替代程度以及它还不能做什么。一键将其安装在 Windows、macOS 或 Linux 上，并对照其发布的校验和进行检查。同一目录对脚本和 AI 代理开放：用于 Claude Code、Codex 和 Cursor 的内置 MCP 服务器、用于 claude.ai 和 ChatGPT 的远程 MCP 服务器、具有 OpenAPI 3.1 描述的 REST API 以及 JSON 形式的完整注册表。目录 200 多个 Rust 应用程序，映射到它们替换的 200 多个程序 平台 Windows 10/11、macOS 11+、Linux（x86-64 和 ARM64） 界面 桌面应用程序 · CLI · 本地 MCP 服务器 · 远程 MCP 服务器 · REST API · JSON 数据文件 隐私 无帐户，无遥测，无后台服务。离线工作。 API 查询不是
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai-agents, app-store, cli, cross-platform, desktop-app, developer-tools
+
+---
+
+### 🌟 [open-guardrail](https://github.com/alibaba/open-guardrail)
+- **项目语言**: Go
+- **星标数量**: ⭐ 270
+- **核心概述**: 不要只过滤人工智能代理所说的话，还要控制他们所做的事情。针对人工智能代理和生产工作流程的确定性、基于证据的行动护栏。
+- **大概是做什么的**: AI 代理基于证据的行动护栏 查看实际应用 · 快速入门 · 工作原理 · 参考集成 OpenGuardrail 帮助执行工具决定是否根据代理的请求采取行动。版本化策略定义了要检查的内容。代理提交证据，该工具在采取行动之前验证有时限的“允许”或“拒绝”决定。第一批已上线。下一批可以继续吗？在阿里巴巴，我们使用 OpenGuardrail 来审查第一批生产部署。此本地演示使用来自结账服务的合成���据，其最新更改会在付款后更新订单状态。证据 代理发现了什么 指标和警报 错误率在阈值内并且没有活动警报。首批日志 新实例报告部署后写入失败。代码和数据 diff 触及失败的写入路径。只读查找显示已捕获 order-42 的付款，但订单仍处于待处理状态。代理报告 BLOCKED 。 OpenGuardrail 记录 DENY 。在生产中，发布系统将停止下一批。该演示从未接触过发布系统
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent, agent-safety, ai-agents, ai-security, ci-cd, guardrails
+
+---
+
+### 🌟 [AmphionLive](https://github.com/AmphionTeam/AmphionLive)
+- **项目语言**: Python
+- **星标数量**: ⭐ 379
+- **核心概述**: AmphionLive：开源全双工语音交互代理。开放模型、数据和线束。 SkyDive 中全双工语音功能的研究预览。
+- **大概是做什么的**: 开源，开放麦克风。自由交谈，本地运行。开源全双工语音交互代理 — 它一边说话一边听，因此您可以在它聊天、调用工具、控制 SkyDive 等 GUI 时打断、引导或键入中间句子，或将任务委托给 DeepSeek Harness、Claude Code、Pi 和 Codex CLI。开放模型、数据和线束。将下面的视频取消静音即可收听演示。 https://github.com/user-attachments/assets/015eff0a-51cc-449b-afa2-a86dda7dd1e7 - 2026-12-16 受 SkyDive 和 OpenSkydive 等开源项目的启发，我们构建了适用于 macOS 桌面的 [AmphionLive-VoiceControl-9B][voicecontrol-9b] 和 AmphionLive。从请求结束到完成工具调用的延迟低至0.7秒。设置指南 · 工作原理 https://github.com/user-attachments/assets/a4d69598-b428-4d7f-ab30-f1c5948c143d - 2026-12-09 我们的 [AmphionLive 技术报告][报告链接] 现已发布在 arXiv 上。它描述了 EmiliaDuplex 数据集、我们如何训练和评估全双工模型，以及语音代理如何在您说话时委派任务。我们还改进了[现场演示][live-link]的体验
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: agent, computer-use, full-duplex, harness, speech, voice-agent
+
+---
+
+### 🌟 [fde-cookbook](https://github.com/priyankavergadia/fde-cookbook)
+- **项目语言**: Python
+- **星标数量**: ⭐ 337
+- **核心概述**: 如何成为前 1% 的前向部署工程师：30 个具有可运行应用程序的 AI 系统设计秘诀（12 月 1 日至 30 日，每天一个），加上客户技能代码不会教你。
+- **大概是做什么的**: 🧑‍🍳 FDE 食谱如何成为排名前 1% 的前沿部署工程师：30 个 AI 系统设计秘诀，每个秘诀都有一个可以运行的应用程序，加上客户技能代码不会教你。什么是 FDE？ · 食谱 · 运行应用程序 · 软技能 · 面试准备 · 路线图 ⭐ 对存储库加注星标，以便在下一个食谱落地时再次找到它。我是普丽冉卡·维尔加迪亚。我为 GitHub Copilot 构建了基于结果的前向部署工程功能，并且在 Google 和 Microsoft 的技术领域领导面向客户的团队近 15 年。这本食谱中的所有内容都来自于那次经历。关注我的作品：Substack · LinkedIn · Instagram · X · thecloudgirl.dev 📅 为期 30 天的系列：12 月 1 日至 30 日，每天一个新食谱和应用程序。 30 人中有 18 人已经出局。我会继续添加到这本食谱中，所以 ⭐ 它并回来查看。 🤔 FDE 到底是什么？角色以及为什么仅靠工程是不够的 🛠️ 第 1 部分：工程 7 个步骤的答案和 30 天的一系列食谱 🤝 第 2 部分：软技能 五种技能、疯狂的方法和模板 🎯 面试准备 五轮和为期 4 周的计划 🗺️ 路线图 90 天，从
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agents, ai-agents, ai-engineer, ai-engineering, career, claude
+
+---
+
 ## 🕔 2026-12-18 05:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 118 个候选项目中筛选出 6 个未推荐过的新项目。
