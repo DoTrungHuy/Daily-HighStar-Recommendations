@@ -1,3 +1,67 @@
+## 🕔 2026-12-18 00:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 289 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [DeskDive](https://github.com/lymvista/DeskDive)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 2,291
+- **核心概述**: Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
+- **大概是做什么的**: 17 MB native Rust open-source alternative to OpenAI Skydive. Millisecond local clicks with any model. Models &amp; Cost · Live X11 capture driving Google Chrome + Excalidraw: click-through HUD excluded from capture frames, explicit Confirm action? gate on canvas reset, 10.74 ms Stop ack, and 15.89 ms Cancel ack. DeskDive compiles to a single 17 MB native Rust binary with no Electron or Chromium shell. Local desktop operations run in milliseconds: under 6 ms 1080p capture ( 5.74 ms p50), 10–15 ms real-desktop clicks and emergency stop ( 10.74 ms ), 49 ms/step ( 20 actions/sec) full desktop control loops, and under 25 ms/step ( 40 steps/sec) local GPU pointer control with Dexter-1-0.8B on an RTX 4090. Bring any model ( DeepSeek , Gemini 4 Live , Ollama , local GPU workers, or any OpenAI-compatible API), or attach deskdive mcp straight to Claude Code, Codex, Cursor, or OpenCode. Common everyday tasks: - Ask by voice or text to inspect an open window, summarize a UI error, or fill out a form across desktop apps. - Point a coding agent at your live browser via MCP to reproduce a layout bu
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: codex, computer-use, computer-use-agent, deepseek, desktop-agent, desktop-automation
+
+---
+
+### 🌟 [PiBot](https://github.com/pibotspace/PiBot)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 1,012
+- **核心概述**: Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before anything risky, even from your phone. Group chats, Claude Code & Codex as Bots, computer use, browser, MCP. Open source, no telemetry.
+- **大概是做什么的**: Tell Pi what you need. A team of AI Bots plans it and does it on your own computer, and every risky step waits for your OK, even from your phone. Open source, local-first, on macOS, Windows and Linux, with an Android app. Built on the pi - Safe by default. Commands run in a sandbox, every tool call goes through one policy engine, and every change is listed for review; on macOS it rolls back from automatic checkpoints. - Approve from anywhere. The Android app links to your computer over an end-to-end encrypted connection. Approve a step from your phone and the Bots finish and send the result back. - Bring your coding agents. Claude Code, Codex, Cursor, OpenCode and Antigravity join as Bots next to your own, in direct and group chats, behind the same approvals. - Yours. Apache-2.0, no telemetry, local models through Ollama or your own API keys. ▶ Watch the 60-second video · Download · User guide · Online docs English · 中文 · 日本語 · Türkçe Pi Bot is a desktop app in which a team of named Bots works on your own computer. You chat with a Bot directly or put several in a group chat, give the
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: acp, agent-client-protocol, ai-agent, ai-team, antigravity, browser-automation
+
+---
+
+### 🌟 [auto-ontology-mcp](https://github.com/gogoymh/auto-ontology-mcp)
+- **项目语言**: Python
+- **星标数量**: ⭐ 618
+- **核心概述**: NVIDIA Auto Ontology's semantic layer and a personal knowledge base as an MCP server for Claude, ChatGPT and other MCP clients. No LLM API key needed.
+- **大概是做什么的**: Ontology Anything · Auto Ontology MCP ( auto-ontology-mcp ) brings NVIDIA Auto Ontology's semantic layer to any MCP client, for two jobs: - Ask your databases. Point it at a database, and the model you already use (Claude Code, Codex, OpenClaw, Hermes Agent, Cursor, VS Code, or the Claude and ChatGPT apps) builds business Terms, reviews joins and answers questions with SQL that the server checks against the ontology and the data. - Keep a personal knowledge base. Share receipts, statements, papers, book notes or screenshots with your assistant; it reads them and stores the facts as records, the ideas as linked concepts, the passages worth finding again in a full-text index, and where each came from. The full originals stay in your Obsidian vault. Later questions get exact numbers, searchable quotes and links back to the original. Pair it with Ontology Anything. Its Rust CLI and HTTP/gRPC engine turn text, nested JSON/YAML/TOML/XML, text tables, PDF, Office (97-2003 too), OpenDocument, HWP, e-mail with its attachments, SQLite databases, SQL schemas and dumps, Parquet/Avro/Arrow, dBase
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: chatgpt, claude, mcp, mcp-server, model-context-protocol, ontology
+
+---
+
+### 🌟 [taskdesk](https://github.com/taskdeskdev/taskdesk)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 193
+- **核心概述**: Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model, web, desktop and phone apps.
+- **大概是做什么的**: Formerly Taskdesk: same app, new name. Commands, folders and settings that say taskdesk keep working. Hand it over. It gets done. Background AI agents with your tools, your logins and your connectors. They work until the job is done and bring you only what really needs you. Using Dreamshift, or just curious? A ⭐ on GitHub helps other people find it. Agents in a terminal stop all the time ("should I continue?"), need you to watch them and end when you close the laptop. Dreamshift runs each chat as a real agent session in the background (Claude Code, Codex, Antigravity or a model of your choice), on your own computer or your own server. After every stop an orchestrator decides: go on, answer the agent itself, or ask you. What reaches you is a card with buttons, in one list, Needs you, on the web, the desktop app, your phone and WhatsApp. Before you start. Agents act with your real logins, files and money, so mistakes can cost you. Start on a machine and accounts you can afford to lose, and read the security model first. 1. The desktop app (recommended) Cua Driver; no admin rights) and
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: agents, ai-agent, ai-agents, android, anthropic, automation
+
+---
+
+### 🌟 [MultimodalAIHot-Hub](https://github.com/RowanSu/MultimodalAIHot-Hub)
+- **项目语言**: TeX
+- **星标数量**: ⭐ 159
+- **核心概述**: Your daily hub for multimodal AI research, trending papers, news, and AI-powered research workflows.
+- **大概是做什么的**: Multimodal AI&nbsp;HOT&nbsp;Hub 读中文速览，按方向找代码，跨期导出 BibTeX。 简体中文 · English · 日本語 热点 近 48 小时 · 官网热榜 日报 2026-12-17 · 往期 · 邮件订阅 论文 2026-12-18 · 30 条 · 历期推荐 引用 BibTeX · JSON · 筛选导出 Agent 在线 MCP · 本地技能 · ZIP 视频理解 · 世界模型 · 空间具身 · 全部方向 图中第 4 条热点汇集了 51 个来源的 226 篇报道。 查看报道时间线 · 探索多模态轨道仪 · 全站搜索 VLA ⚡ 近 48 小时热点 · 2026-12-18 1. Google 发布网络安全专用模型 Gemini Titanium，48 小时发现逾百零日漏洞 67 个来源 · 82 篇报道 2. Google 支付 10 亿美元和解 FTC 儿童隐私指控 57 个来源 · 75 篇报道 3. Lutnick 就英伟达芯片走私出席参议院听证，称 Alice Huang 将被起诉 32 个来源 · 74 篇报道 4. 美国四州起诉 OpenAI 等 AI 公司，要求暂停高风险模型开发 51 个来源 · 63 篇报道 5. Meta 发布 Muse Video 2 与 Muse Image 2 媒体模型 33 个来源 · 41 篇报道 🔥 本期论文看点 · 2026-12-18 名次取自收录时的社区榜单，GitHub 显示当时的 Star 总数。日榜日期可能早于推荐日。 Hugging&nbsp;Face 12/17 · 3 超越试错：迈向可靠全模态视频生成的范式转变 alphaXiv Hot · 6 噪声潜变量语义很重要：推动 VAE 用于多模态合成的重建-可扩散性前沿 GitHub ★ 1,976 WeMM-Embedding-Omni：跨模态、任务与规模的嵌入前沿 全部 30 条 ↓ · BibTeX · JSON · 往期推荐 🗞️ 多模日报 · 2026-12-17 - GPT-6.3 Astra 多模态测试：碎纸、打码截图与笔迹还原 新智元 - Meta 发布 Muse Image 2 与 Muse Video 2，并通过 Muse 和 Meta API 开放 TestingCatalog - Chelsea Finn 宣布训练完成 Physical Intelligence 的 π₁ 多模态模型 Chelsea Finn - Google 发布 Gemini Live 1 与全双工 Gemin
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-skills, ai-agents, ai-research, daily-papers, mcp, multimodal
+
+---
+
+### 🌟 [harness9](https://github.com/ZhangShenao/harness9)
+- **项目语言**: Go
+- **星标数量**: ⭐ 156
+- **核心概述**: Local-first, lightweight, production-ready Go Agent Harness — native Sandbox, MCP, OpenTelemetry, and 88.7% SWE-bench Lite
+- **大概是做什么的**: A local-first Agent harness you embed in Go. Start with the public SDK ( go get github.com/ZhangShenao/harness9/v2 ). The macOS desktop app and harness9-server are the other two ways to run it. harness9 is for Go developers who want a production Agent loop inside their own service: tools, memory, and permissions, in one module. The built-in default tools, including bash, run locally unless you pass tools that do otherwise. Use the desktop app or the HTTP/SSE server when you want a UI instead of an import. Entry point Who it's for Start Go SDK ( /v2 ) Embed an Agent in a Go service go get github.com/ZhangShenao/harness9/v2 macOS desktop A local workspace: sessions, chat, approvals, Plan/Diff v2.1.4 Apple Silicon app harness9-server Any web client over HTTP/SSE v2.1.4 Linux and macOS binaries Most Agent frameworks are either bloated (screens of abstraction, hundreds of dependencies) or too thin (barely runs a demo). harness9 takes the middle path: Principle Description Local-First Session data stays on your machine (SQLite, tool results, plans). The public SDK and harness9-server run b
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-harness, agent-runtime, ai-agent, golang, llm, local-first
+
+---
+
 ## 🕔 2026-12-17 19:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 259 个候选项目中筛选出 6 个未推荐过的新项目。
