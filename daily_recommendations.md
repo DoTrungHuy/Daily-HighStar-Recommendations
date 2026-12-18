@@ -1,3 +1,67 @@
+## 🕔 2026-12-18 15:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 175 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [mcphub.nvim](https://github.com/ravitemer/mcphub.nvim)
+- **项目语言**: Lua
+- **星标数量**: ⭐ 1,794
+- **核心概述**: Neovim 的 MCP 客户端，通过直观的界面将 MCP 服务器无缝集成到您的编辑工作流程中，用于管理、测试 MCP 服务器并将其与您最喜欢的聊天插件结合使用。
+- **大概是做什么的**: 用于 Neovim 文档·快速入门·聊天插件·工作区·故障排除的模型上下文协议 (MCP) 客户端和服务器管理器 MCP Hub 将模型上下文协议 (MCP) 服务器引入 Neovim，具有快速交互式 UI (:MCPHub)、共享本地后端 (mcp-hub)、内置实时 Neovim/LSP 本机工具、零依赖 ACP 和 Neovim MCP Bridge 以及 CodeCompanion 的一流集成（HTTP 和 ACP）、Avante 和 CopilotChat 。 - 一个集线器，每个 Neovim、ACP 代理和外部客户端 — 多个 Neovim 实例共享一个本地 mcp-hub 守护进程，具有自动生命周期管理和实时同步功能。通过 :MCPHubClientConfig （ Stdio Bridge 、 Direct Streamable HTTP 或 Neovim Bridge ）连接 ACP 代理（ codex 、 claude code 、 gemini cli 、 opencode ）、Claude Desktop、Cursor 或 VS Code。 - ACP 代理的实时 Neovim 和 LSP 超级功能 - 零依赖私有 0600 IPC 桥（16 ms nvim -l 中继，从不暴露 vim.v.servername ）自动附加到 CodeCompanion v20 ACP 适配器，为外部编码代理提供实时编辑器状态（获取编辑器状态），未保存在内存中
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: avante, chatgpt, chatplugin, claude-ai, codecompanion, llm
+
+---
+
+### 🌟 [divemakeup](https://github.com/web-casa/divemakeup)
+- **项目语言**: Go
+- **星标数量**: ⭐ 682
+- **核心概述**: 开源 ~30 MB Go 替代 OpenAI Skydive，适用于 macOS 14+、Windows 和 Linux — 实时语音、点击式屏幕注释、默认只读、BYOK（Qwen、Gemini Live、OpenAI、Ollama）和 MCP。
+- **大概是做什么的**: 英语 · 简体中文 · 繁体中文 · 日本语 · 한국어 · 德语 · 西班牙语 · 法语 开源、跨平台 Skydive 替代方案 - 100% Go + MyGo Native GPU 实时可视化桌面导师和可控制的 AI 计算机使用伴侣，适用于 macOS 14+、Windows 10/11 和 Linux（Wayland 和 X11）。跳伞替代方案 · v0.5.1 中的新增功能 · 质量保证和验证 · 正在寻找开源跳伞替代方案？如果您喜欢 OpenAI Skydive 首创的实时屏幕注释和语音引导桌面工作流程，但需要 Windows 10/11 和 Linux 支持、macOS 14+ 兼容性、开源可审核性，或自带模型 (BYOK) 和本地 0 美元辅导，那么 Dive Makeup 是从头开始全新构建的，适合该角色：Dimension OpenAI Skydive（专有）Dive Makeup v0.5.1 （开源替代方案）操作系统仅在发布时支持 macOS 26+ macOS 14+ (arm64 / amd64)、Windows 10/11 (amd64 / arm64)、Linux Wayland & X11 (amd64 / arm64) 模型和定价锁定到 ChatGPT Pro / Business Premium 4 层 BYOK Model Studio + 功能目录 — 实时（Qwen Omni、Gemini Live、 OpenAI gpt-
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, byok, computer-use, computer-use-agent, desktop-agent, desktop-automation
+
+---
+
+### 🌟 [adk-web](https://github.com/google/adk-web)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 1,089
+- **核心概述**: 跨代理队列和生命周期的一个可视化工作区，用于在 Google Cloud 上构建、评估、部署和监控 ADK 代理。
+- **大概是做什么的**: 代理开发工具包 Web UI (ADK WEB) 在 v2 分支上引入代理命令中心 (2.0 alpha)：由代理 CLI 提供支持的本地和已部署代理的可视化工作区。使用 uvx 'google-agents-cli =2.0.0a0' ui 在本地尝试，或阅读命令中心指南。 Agent Development Kit Web 是内置的开发人员 UI，与 Google Agent Development Kit 集成，以便更轻松地进行代理开发和调试。代理开发套件 (ADK) 是一个用于开发和部署 AI 代理的灵活的模块化框架。虽然 ADK 针对 Gemini 和 Google 生态系统进行了优化，但它与模型、部署无关，并且专为与其他框架兼容而构建。 ADK 旨在使代理开发更像软件开发，使开发人员更轻松地创建、部署和编排从简单任务到复杂工作流程的代理架构。 ADK web 是与 adk 一起提供的内置开发 UI，可以更轻松地进行开发和调试。 - 安装 Angular CLI - 安装 google-adk (Python) - 安装 google-adk (Java) - 克隆 adk-web (这个 repo)
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: a2a, adk, agent-command-center, agent-development-kit, agents-cli, ai-agents
+
+---
+
+### 🌟 [arnstack](https://github.com/fossasia/arnstack)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 1,491
+- **核心概述**: 用于编码代理的便携式软件工程系统：策划技能、分阶段多代理编排、私人项目学习。 Works with Codex, Claude Code and Antigravity.
+- **大概是做什么的**: 与编码代理一起规划、构建、审查和交付软件的 24 项技能。适用于 T3 代码、Codex、克劳德代码和反重力。 Arnstack · 快速入门 · 工作流程图 · CLI 参考 使用 Node.js 22.20+、npm 和 Git，在笔记本电脑上为所有当前和未来的项目运行一次。重新启动代理会话并尝试 $debug 修复问题 42 并添加回归测试。您现在可以切换存储库而无需重新安装。设置、私人事实和进度保持独立。一个存储库的不同设置 arnstack init --该存储库内的努力经济 仅选定的项目 跳过全局技能安装。在每个选定的存储库中运行 arnstack 设置。没有全局 CLI 的一个项目 npx --yes arnstack setup 更新全局 CLI 和技能 npm install -g arnstack@latest && arnstack install --global 使用多个项目和更新技能 技能 计划内容 浏览一项功能并起草包含链接任务的史诗。 Orchestrator 协调目标、分配子代理并验证证据。 debug 重现故障并测试根本原因假设。通过界面设计工作
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-skills, ai-agents, antigravity, claude-code, codex, coding-agents
+
+---
+
+### 🌟 [tsk](https://github.com/smarzban/tsk)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 324
+- **核心概述**: tsk，一种保留在终端中的线性/概念替代方案：为您和您的代理提供的共享任务板。 TUI 适合您，CLI 适合他们。
+- **大概是做什么的**: 为您和您的座席提供的终端任务板：一个共享队列、为您提供的 TUI、为他们提供的 CLI。运行方式 打开面板 快速捕获 调度代理 --- --- --- --- Herdr prefix+t prefix+a ✓ Rex alt+t alt+a ✓ 任何终端：T3 Code、Cursor、VS Code、Ghostty、iTerm2 tsk tsk capture — 保持下一个任务、正在进行的工作以及等待您的事情。按 + 捕获想法，在需要计划时添加注释和步骤，并在准备好时向您的代理提供任务编号。新任务在打开的收件箱中开始。在 Herdr 中，前缀+t 打开或聚焦工作区的面板，甚至可以跨选项卡。其他工作区保留自己对相同任务的视图。 prefix+a 打开快速捕获。在 Rex 中，alt+t 打开聚焦窗格旁边的面板，alt+a 打开快速捕获。单击任务的 T 编号进行复制，然后将其粘贴到您的客服人员对话中。在宽窗格中，单击任务或按 → 或 l 将其在看板旁边打开； ← 或 h 带您返回。 Enter 全屏打开任务，Esc 返回。从任务到实施在 config.toml 中定义代理一次，按 @ 分配任务、
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, cli, coding-agents, herdr, herdr-plugin, kanban
+
+---
+
+### 🌟 [pointblank](https://github.com/posit-dev/pointblank)
+- **项目语言**: Python
+- **星标数量**: ⭐ 596
+- **核心概述**: 用于评估和监控数据质量的数据验证工具包。
+- **大概是做什么的**: Pointblank 是一个 Python 数据验证库。您将数据应该是什么样子写下来作为验证步骤的计划，Pointblank 根据它检查每个值，然后将结果作为每个人都可以阅读的报告返回：编写检查的人、拥有数据的人以及只需要知道数据是否适合使用的人。同样的计划在 Polars 和 Pandas、PySpark 以及 DuckDB、PostgreSQL、Snowflake、BigQuery 和其他数据库中的表上运行，其中检查在数据库本身中运行。从这里开始，它会满足您的需要：阈值和警报、YAML 和管道命令行、表比较、数据合同、100 个国家/地区的测试数据、培训数据检查以及法学硕士起草的计划。 📖 Pointblank：完整指南是一本关于使用 Pointblank 进行数据验证的免费书籍，目前正在编写中。它涵盖了从第一步到高级验证模式和人工智能辅助工作流程的所有内容。 📊 书籍章节进度总体：49% 完成 — 37 章中有 23 章有内容介绍：███████████████ 100% 入门：█████████████░
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: cdisc, data-contracts, data-drift, data-engineering, data-pipelines, data-profiling
+
+---
+
 ## 🕔 2026-12-18 10:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 235 个候选项目中筛选出 6 个未推荐过的新项目。
