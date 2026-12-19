@@ -1,3 +1,67 @@
+## 🕔 2026-12-19 21:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 291 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [Integuru](https://github.com/Integuru-AI/Integuru)
+- **项目语言**: Python
+- **星标数量**: ⭐ 4,809
+- **核心概述**: 第一个通过逆向工程平台的内部 API 构建无需许可的集成的人工智能代理。
+- **大概是做什么的**: 此存储库包含我们公开发布的 Integuru 代理的最早版本。它展示了原始方法：使用浏览器网络请求为没有官方 API 的平台生成可运行的集成代码。从那时起我们就一直在不断建设。最新版本的 Integuru 可从 www.integuru.com 获取。 Integuru v0 实际操作 Integuru v0 的用途是什么 您可以生成一个包含所有浏览器网络请求的文件、一个带有 cookie 的文件，并编写一个描述浏览器中触发的操作的提示。代理输出可运行的 Python 代码，该代码命中���台的内部端点以执行所需的操作。假设我们要下载公用事业账单： 1. 代理识别下载公用事业账单的请求。例如，请求 URL 可能如下所示： 2. 它标识请求中依赖于其他请求的部分。上面的URL包含需要从其他请求获取的动态部分（accountId和userId）。 3. 它找到提供这些部分的请求并使下载请求依赖于它们。它还附有
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent, agents, ai-agent, ai-agents, api, apis
+
+---
+
+### 🌟 [diel-cloud](https://github.com/aeonfun/diel-cloud)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 807
+- **核心概述**: 人工智能代理可以 24/7 发送 PR、查找​​错误并撰写报告。
+- **大概是做什么的**: 人工智能代理可以 24/7 发送 PR、查找​​错误并撰写报告。 ▶ 在浏览器中启动：www.aeon.fun/connect - 使用 GitHub 登录，连接模型，选择技能。没有克隆，没有终端。 🤖 使用编码剂？将其指向此处：阅读 https://www.aeon.fun/skills/diel-cloud.md 并按照说明设置您的 Diel Cloud 代理。已经有代理了吗？从 ChatGPT、Claude 或 Cursor 驱动它：添加 https://www.aeon.fun/connect/mcp 作为连接器并使用 GitHub 登录。而是在您自己的机器上运行它？ Diel 使用一个 Go 二进制文件在本地运行相同类型的技能：Markdown 技能、git 支持的内存、您自己的密钥。更多信息请访问 www.aeon.fun/diel 。在您的浏览器中（推荐）：Diel Cloud 仪表板。通过 www.aeon.fun/connect 登录 GitHub，然后单击创建您的 Diel Cloud 代理：它会创建您自己的存储库（公共 = aeonfun/diel-cloud 的分支，免费操作分钟；私有 = 副本，您自己的分钟）并打开 GitHub 操作。在该存储库上安装 Diel Cloud GitHub 应用程序（GitHub 的页面会打开并预先选择），然后连接一个模型（来自 cl 的 Claude 订阅令牌）
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-skills, agents, ai, ai-agents, ai-security, anthropic
+
+---
+
+### 🌟 [flutter-skill](https://github.com/ai-dashboad/flutter-skill)
+- **项目语言**: Dart
+- **星标数量**: ⭐ 419
+- **核心概述**: 针对 10 个平台的 AI 支持的 E2E 测试。 253 个 MCP 工具。零配置。与克劳德、光标、风帆、副驾驶一起工作。测试 Flutter、React Native、iOS、Android、Web、Electron、Tauri、KMP、.NET MAUI — 全部来自自然语言。
+- **大概是做什么的**: 为任何正在运行的应用程序中的任何人工智能代理提供眼睛和手。 10个平台。零测试代码。一台 MCP 服务器。 🚀 零配置。零测试代码。只需与你的人工智能交谈即可。如果这可以节省您的时间，请考虑为该存储库加注星标 ⭐ - 它可以帮助其他人找到它！ https://github.com/user-attachments/assets/d4617c73-043f-424c-9a9a-1a61d4c2d3c6 一个提示。 28 个人工智能驱动的行动。零测试代码。人工智能探索 TikTok 克隆、导航选项卡、滚动提要、测试搜索、填写表格——所有这些都是自主的。编写 E2E 测试是痛苦的。维护它们更糟糕。 flutter-skill 采用不同的方法： - 🔌 通过 MCP 将任何 AI 代理（Claude、Cursor、Windsurf、Copilot、OpenClaw）直接连接到您正在运行的应用程序 - 👀 代理看到您的屏幕 - 点击按钮、输入文本、滚动、导航 - 就像从不睡觉的人类测试人员 - ✅ 零测试代码 - 没有页面对象、没有 XPath、没有脆弱的选择器。只是简单的英语 - ⚡ 零配置 — 2 行代码，适用于所有 10 个平台 1. 安装（30 秒） 2. 添加到您的 AI（复制粘贴到 MCP 配置中） 适用于 Claude Desktop、Cursor、Windsurf、Copilot、Cline、OpenClaw
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai, ai-testing, android, automation, claude, cross-platform
+
+---
+
+### 🌟 [enrichable](https://github.com/context-dot-dev/enrichable)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 327
+- **核心概述**: 用于丰富数据的开源人工智能电子表格。根据提示构建潜在客户列表，使用实时网络数据研究每一行，并查找工作电子邮件。由 Context.dev 提供支持。
+- **大概是做什么的**: 由 Context.dev 构建，这是用于软件和 AI 代理的 Web 上下文 API。一个用于搜索、抓取以及公司和人员数据的 API。 Enrichable 中的每个查找都在其上运行，因此该存储库还可作为构建您自己的研究工具的工作参考。获取 API 密钥。 Enrichable 是一个用于数据丰富的开源人工智能电子表格。描述您想要的公司或人员，它就会找到他们。然后添加一个包含简单英语问题的列，它会研究实时网络上的每一行：定价页面、首席执行官、技术堆栈、工作电子邮件以及任何公开内容。每个答案都有其来源。在richable.io 上免费使用它，或者使用您自己的API 密钥运行您自己的副本。 - 提示中的潜在客户列表。 “美国每家太阳能公司都拥有 50 多名员工。”行流入，按域进行重复数据删除。 - 人工智能研究专栏。 “总裁是谁？” “定价页面是否提供免费套餐？”每个答案都链接到其来源。 - 检查、类别和分数。真/假、类别和分数列，每个列都有概率或置信度。 - 工作电子邮件瀑布。在您的订单中尝试 Hunter、Prospeo、Apollo、QuickEnrich 和 ContactOut
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai, ai-agents, clay-alternative, company-data, data-enrichment, email-finder
+
+---
+
+### 🌟 [TalyxTerminal](https://github.com/TalyxTerminal/TalyxTerminal)
+- **项目语言**: Python
+- **星标数量**: ⭐ 360
+- **核心概述**: 本地开放式金融终端：由模块构建的图表、量化研究和人工智能代理。构建无限。加入我们的 Discord：https://discord.gg/7GZ87RJ8CU
+- **大概是做什么的**: 一个在您自己的计算机上运行的金融终端，并且一路向下打开。图表、研究和为您监视的人工智能，全部集中在一个工作空间中。您的数据保留在您的机器上，您的密钥保留在您的手中。免费且开源。 TalyxTerminal 并不是一款大型应用程序。它是一个瘦平台和一组模块。 - 官方模块没有得到特殊待遇。模块只能通过各自发布的内容来协同工作，并且官方模块使用与第三方模块相同的合约。我们建造的任何东西，您也可以建造。 - 将其扩展到任何地方。添加数据源，图表、定量和代理都可以立即使用它。编写一个指标，图表、警报和屏幕都可以理解它。 - 人类和人工智能使用相同的动作。无论您在界面中能做什么，AI 也能做到，并且外部 AI 工具可以通过 MCP 连接以在同一工作区中工作。 - 社区是模块所在的地方：存在什么、安装什么以及在哪里打开它。该设计在 docs/architecture.md 中进行了描述。构建自己的模块或数据源？从模块开发指南开始。图表：ch
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, backtesting, charting, crypto, desktop-app, finance
+
+---
+
+### 🌟 [OpenECraft](https://github.com/nilres/OpenECraft)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 222
+- **核心概述**: Rust 中的开源电气 CAE 编辑器：3D 原理图、报告和面板布局，适用于桌面和 Web
+- **大概是做什么的**: 用 Rust 编写的开源电气 CAE 编辑器：面向设备的原理图、实时报告和 3D 面板布局。一种代码库可在 Windows、Linux 和 macOS 以及浏览器 (WebAssembly) 上本机运行，使用 egui / eframe 构建。从第一个原理图页面到 3D 面板、车间接线和客户文档 - 在一个项目文件中，带有命令行和用于脚本和 AI 代理的 MCP 服务器。 OpenECraft 新手？教程从第一页到物料清单，示例项目逐步显示功能 网站 openecraft.org – OpenECraft 的功能，包括原理图编辑器的现场演示、3D 面板、检查、报告和浏览器中的导出（网站） 视频 youtube.com/@OpenECraft – 编辑器导览和逐步绘制示例项目的���程 社区 Discord – 提出问题、展示您的项目并与其他用户和开发人员交谈 Web 编辑器editor.openecraft.org – 浏览器中的完整编辑器，无需安装；保存下载项目文件（网页版） 零件服务器
+- **有什么用**: 适合学习 MCP / 工具调用 / 上下文扩展相关生态，也可以作为 AI 工具接入的参考项目。
+- **技术标签**: 3d, cad, cae, control-panel, ecad, egui
+
+---
+
 ## 🕔 2026-12-19 16:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 281 个候选项目中筛选出 6 个未推荐过的新项目。
