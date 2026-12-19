@@ -1,3 +1,67 @@
+## 🕔 2026-12-19 16:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 281 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [KuroCat](https://github.com/qianyiai/KuroCat)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 3,530
+- **核心概述**: KuroCat — Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo Cat alternative, Rust/Tauri, Win/Mac/Linux/Android)
+- **大概是做什么的**: KuroCat — 开源 3D 桌面打字小黑猫 &amp; AI 伴侣 免费开源的 3D / 2D 透明置顶桌面打字小黑猫 &amp; AI 编程伴侣 · 唯一官网 kurocat.org 轻量 Rust + Tauri v2 打造 · 谨防假冒木马站 kurocat.net · 一张照片把自家毛孩子放上桌 · 实时显示 AI Agent 任务进度 · 输密码自动捂眼 · OBS 免抠像 English &nbsp;·&nbsp; Español &nbsp;·&nbsp; Português &nbsp;·&nbsp; Русский &nbsp;·&nbsp; ⚡&nbsp;vs&nbsp;Bongo&nbsp;Cat · 🎥&nbsp;OBS&nbsp;源 · ✦&nbsp;AI&nbsp;伴侣 · KuroCat 是一款免费开源的 3D / 2D 桌面打字小黑猫 & AI 编程伴侣 （唯一官网： kurocat.org ，开源免费 Bongo Cat 替代），坐在桌面透明键盘上实时同步你的每一次敲击与鼠标操作，内置 7 款免费角色、开源技能与皮肤广场、OBS 免抠像透明直播源、系统级密码框自动闭眼防偷窥及原生 MCP 任务联动，支持 Windows（含 Win7）、macOS、Linux（含deepin/麒麟/龙芯）与 Android 全平台。 KuroCat is a free, open-source 3D/2D desktop typing black cat pet & AI companion ( kurocat.org ). Built with lightweight Rust + Tauri v2, it mirrors your keyboard and mouse in real time with transparent OBS overlay, privacy password eye-cover, community skins & skills plaza, and a built-in MCP server for Claude Code, Cursor, and Codex. 🎬 实机演示 &nbsp; &nbsp; 🌐 打开官网在线试玩（直接敲键盘 &amp; 摸猫头）→ &nbsp;·&nbsp; ☕ 技能生态 1080P 原片 &nbsp;·&nbsp; 🐈‍⬛ 9s 含音效 MP4 &nbsp;·&nbsp; 🐳 大肥鱼 1080P 原片 &nbsp;·&nbsp; 💡 夸克网盘全平台分流 ： 打开「K
+- **有什么用**: 适合学习 MCP / 工具调用 / 上下文扩展相关生态，也可以作为 AI 工具接入的参考项目。
+- **技术标签**: 3d, ai-companion, android, bongo-cat, bongocat, claude-code
+
+---
+
+### 🌟 [monoscope](https://github.com/monoscope-tech/monoscope)
+- **项目语言**: Haskell
+- **星标数量**: ⭐ 2,250
+- **核心概述**: Monoscope lets you ingest and explore your logs, traces and metrics. We store these in S3 compatible buckets. Query in natural language via LLMs.
+- **大概是做什么的**: Open-source observability platform with S3 storage Ingest and explore logs, traces, and metrics stored in your S3 buckets. Query with natural language. Create AI agents that detect anomalies and send daily/weekly reports to your inbox. Website • Playground • Discord • Twitter • Documentation What is Monoscope? • Cloud vs Self-hosted • Quick Start • AI Agents • Roadmap Monoscope is an open-source observability platform that stores your telemetry data in S3-compatible storage. Self-host it or use our cloud offering. - 💰 S3 storage — Store years of logs, metrics, and traces affordably in your own S3 buckets - 💬 Natural language queries — Search your data using plain English via LLMs - 🤖 AI agents — Create agents that run on a schedule to detect anomalies and surface insights - 📧 Email reports — Receive daily/weekly summaries of important events and anomalies - 🔭 OpenTelemetry native — 750+ integrations out of the box - ⚡ Live tail — Stream logs and traces in real-time - 🕵️ Unified view — Correlate logs, metrics, traces, and session replays in one place Cloud vs Self-hosted Self-ho
+- **有什么用**: 适合学习 MCP / 工具调用 / 上下文扩展相关生态，也可以作为 AI 工具接入的参考项目。
+- **技术标签**: ai-sre, apm, datadog-alternative, distributed-tracing, haskell, logging
+
+---
+
+### 🌟 [bob](https://github.com/Bndrwe/bob)
+- **项目语言**: Python
+- **星标数量**: ⭐ 955
+- **核心概述**: 3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender.
+- **大概是做什么的**: A 3D modeling, lighting and rendering engine for AI agents. One 1.03 MB file, no dependencies. Bob is built for AI agents. You tell your agent what you want; it writes a short Bob script, reads the checks Bob sends back, fixes its own mistakes and hands you the model, picture or video. To edit by hand, open Bob's files in Blender or any 3D tool. line. If you want to support future work on Bob, - Small: one static binary of 1,031,504 bytes, no dependencies. - Fast: on Bob's 31-part benchmark set, up to 497x faster than Blender (220x on average) and up to 2.9x faster than Sculta (2.0x on average) (numbers and limits). - Photoreal: a CPU path tracer with HDRI and physical skies, real metals, glass, subsurface scattering, photo textures, depth of field and lens effects. - Made for agents: the whole language fits on one screen ( bob spec ), and every part comes back with checks an agent can read (closed solid, holes, volume, parts that almost touch), so it can see and fix its own mistakes. Works from the shell or as an MCP server. You don't need to learn Bob. Your agent does. 1. Install i
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: 3d, agents, ai-agents, cad, llm-tools, mcp
+
+---
+
+### 🌟 [agentero-dsh-plugin](https://github.com/poco-ai/agentero-dsh-plugin)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 303
+- **核心概述**: 给 DeepSeek Harness 用的科研文献库插件：搜论文、带出处、审批入库、把笔记线索交给同会话其他插件。Academic research library for DSH — search, cite, approve imports, hand off notes.
+- **大概是做什么的**: Agentero × DeepSeek Harness Agentero 是本地优先的科研工作台。这个插件把它的文献库、笔记和 PDF 阅读器带进 DeepSeek Harness（下称 dsh），让 Agent 和你坐在同一个窗口里做科研：你读论文、做判断，Agent 帮你查资料、翻笔记、整理结论。所有资料都留在自己的本地。 - 左侧边栏文献库与右侧边栏双入口 ：左侧边栏提供独立的「文献」主视图入口，也保留会话右侧边栏标签页，读到哪篇可以直接把片段丢回对话。 - Agent 能查你已经有的文献和笔记，回答时引用真实的本地论文。 - 讨论完可以让 Agent 把结论整理成笔记，下次接着用。 - 新论文让 Agent 按 arXiv、DOI 或链接导入，不用手动整理文件。 帮我把这个方向近两年的论文找出来，导入文献库，再结合我的笔记整理一份提纲。 把这轮讨论整理成一篇阅读笔记，开头列出用到的论文。 - 管理文献与导出引用 ：文件夹、阅读状态与多标签筛选，多选批量操作，按 arXiv / DOI / 本地 PDF / BibTeX 导入；支持按选中、当前筛选、文件夹或全库范围预览并导出 BibTeX、BibLaTeX、RIS、CSL-JSON 及 GB/T 7714、APA、MLA、IEEE、Chicago 文本引用，单篇支持一键复制引用。 - 读 PDF（原文 / 译文 / 对照） ：翻页、查找定位、目录与文档内链接；支持 原文 、原位重排 译文 与双栏同步滚动 对照 三种阅读模式（对照支持实时译文或本地译文 PDF），划词后复制、高亮、批注、即时翻译或加入对话。 - 多引擎翻译与模型预设 ：可使用 dsh 模型或复用桌面端翻译配置，同时内置免配置免费翻译（Index-Translate 35B/2B、腾讯交互翻译、火山翻译、Google、Bing、CNKI）以及专用翻译模型一键预设（ MiniCPM5-2B 、 Tencent HY-MT3-1.8B 、OpenAI 兼容接口、DeepL），保留公式与版面并持久化本地译文缓存，重新打开秒级复用。 - 写科研笔记 ：支持富文本与 Markdown 源码模式切换、YAML Frontmatter 属性栏、KaTeX 数学公式与 \ce{...} mhchem 化学反应式渲染、中英混合字数统计； notes/ 支持多级目录管理，PDF 右侧栏支持同一篇论文下新建与切换多篇笔记。 - 让 Agent 动手 ：查文献、按指定格式导出参考文献、检索与导入论文、读写论文多笔记与知识库笔记。 需要 dsh 0.2.x 或 0.3
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: academic, agentero, ai-agents, citations, deepseek-harness, dsh
+
+---
+
+### 🌟 [fullsend](https://github.com/fullsend-ai/fullsend)
+- **项目语言**: Go
+- **星标数量**: ⭐ 200
+- **核心概述**: On the path to fully autonomous agentic engineering
+- **大概是做什么的**: Autonomous agentic software development for Git-hosted organizations (GitHub, GitLab, Forgejo). Fullsend agents triage issues, implement solutions, review code, and merge to production autonomously — while being secure by design. Visit fullsend.sh for the full documentation, including getting started guides, agent reference, architecture decisions, and design documents. See CONTRIBUTING.md for the contribution workflow, vouch process, and commit conventions. When in doubt, start with an issue. This project is licensed under the Apache License, Version 2.0.
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: adlc, agent, agentic, ci, harness, meta-harness
+
+---
+
+### 🌟 [proxvn_tunnel_full](https://github.com/hoangtuvungcao/proxvn_tunnel_full)
+- **项目语言**: HTML
+- **星标数量**: ⭐ 114
+- **核心概述**: Free, stable ngrok alternative — expose localhost over HTTPS, TCP & UDP in one command. Accounts, reserved subdomains, web console, MCP for AI agents, one-command self-hosting.
+- **大概是做什么的**: Share an app running on your computer. Publish a web app, API, game server or folder at a public address — with the ProxVN client, or with nothing but ssh . Website · Docs · Install · SSH tunnels · Console · Tiếng Việt ProxVN client Daily use, UDP games, folder sharing, background service proxvn http 3000 Plain ssh — nothing to install Quick demos, borrowed or locked-down machines ssh -p 443 -R0:localhost:3000 tunnel.proxvn.io.vn Your own server Your domain, your accounts, your limits curl -fsSL https://proxvn.io.vn/install-server.sh \ sudo bash -s -- --domain example.com Quick start (client) Prefer a package manager on Linux? The signed repository installs /usr/bin/proxvn and upgrades it through proxvn-package-update.timer (only the proxvn package, only from this repository). See Linux packages for openSUSE, .deb / .rpm files and update controls. SSH tunnels — no install Any computer with ssh (Linux, macOS, Windows 10/11) can publish a local app. Port 443 passes networks that only allow web traffic. Options after the host (Pinggy-compatible): b:user:pass basic auth · k:token bearer
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: expose-localhost, golang, https, localhost, mcp, ngrok-alternative
+
+---
+
 ## 🕔 2026-12-19 11:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 154 个候选项目中筛选出 6 个未推荐过的新项目。
