@@ -1,3 +1,67 @@
+## 🕔 2026-12-19 01:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 199 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [popost](https://github.com/PopostAI/popost)
+- **项目语言**: HTML
+- **星标数量**: ⭐ 5,005
+- **核心概述**: 使用人工智能代理重新制作病毒式视频和图片帖子。将来自 10 多个平台（包括 TikTok、Instagram 和 YouTube）的链接转换为可编辑的项目。 200 多个模板并支持 20 多个代理，包括 Codex 和 Claude Code。免费在本地运行。
+- **大概是做什么的**: 重新制作任何病毒式社交视频或图片帖子世界上第一个重新制作视频和图片帖子的项目，旨在重新创建病毒式社交内容。支持来自全球 10 多个主要社交平台的链接，包括 Instagram、TikTok、YouTube、X、Threads、LinkedIn、Reddit、Lemon8、小红书、抖音、微信、微博、Bilibili 和快手 粘贴社交链接以重新制作任何病毒视频或图片帖子。 Higgsfield、Canva 和 CapCut 的首选开源替代方案 200 多个即用型病毒式内容模板 安装技能  ·  视频重制  ·  轮播重制  ·  尝试网络应用  ·  简体中文 =22.12" width="224" height="24" ⭐ 帮助更多人发现 Popost 并发展社区。为该存储库加注星标！拥有 1000 万粉丝创建者Tim Remaking Tim：这个镜头的哪些部分是人工智能的？ 单独观看原创 单独观看翻拍视频翻拍涵盖社交媒体上的病毒式传播，包括动态图形、解说、可购买视频、产品宣传片、创意品牌短片、动画和 AI 演示者视频。
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-skills, ai-agents, ai-video, carousel-generator, claude-code, codex
+
+---
+
+### 🌟 [poml](https://github.com/microsoft/poml)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 4,963
+- **核心概述**: 提示编排标记语言
+- **大概是做什么的**: POML：提示编排标记语言 POML（提示编排标记语言）是一种新颖的标记语言，旨在为大型语言模型 (LLM) 的高级提示工程带来结构、可维护性和多功能性。它解决了快速开发中的常见挑战，例如缺乏结构、复杂的数据集成、格式敏感性和工具不足。 POML 提供了一种系统化的方法来组织提示组件、无缝集成不同的数据类型以及管理表示变化，使开发人员能够创建更复杂、更可靠的 LLM 应用程序。 - 结构化提示标记：采用类似 HTML 的语法，带有 、 、 和 等语义组件，鼓励模块化设计，增强提示的可读性、���重用性和可维护性。 - 全面的数据处理：包含专用数据组件（例如， 、 、 ），可无缝嵌入或引用文本文件、电子表格和图像等外部数据源，并具有可自定义的格式选项。 - 解耦演示样式：具有类似 CSS 的样式系统
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: llm, markup-language, prompt, vscode-extension
+
+---
+
+### 🌟 [mcp-brasil](https://github.com/Mcp-Brasil/mcp-brasil)
+- **项目语言**: Python
+- **星标数量**: ⭐ 1,904
+- **核心概述**: 适用于 70 个巴西公共 API 的 MCP 服务器
+- **大概是做什么的**: 适用于 69 个巴西公共数据源的 MCP 服务器 524 个工具 · 126 个资源 · 97 个提示 · 69 个功能 · 15 个主题领域 将 AI 代理（Claude、GPT、Copilot 等）连接到巴西政府数据 — 经济、立法、透明度、司法、选举、环境、健康、教育、公共安全、地方财政、航空等。 65 个 API 不需要密钥 · 4 个使用免费密钥（1 分钟内注册） 快速入门 · 数据源 · 文档 · 开发 ⚠️ 独立项目。 mcp-brasil 不是巴西政府或其数据可访问的任何机构的官方服务。 MIT 许可证仅涵盖代码 - 每个数据源都有自己的许可证 (SOURCES.md)，并且服务器的使用受可接受使用政策的约束。在商业、新闻或决策用途之前，请阅读两者。 - 69 个功能的 524 个工具，涵盖 15 个领域——经济、立法、透明度、司法、选举、环境、健康、教育、公共安全、公共采购、地方财政、航空、能源等 - 大型数据集
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, apis-publicas, brazil, claude, fastmcp, governo
+
+---
+
+### 🌟 [nixos-config](https://github.com/dustinlyons/nixos-config)
+- **项目语言**: Nix
+- **星标数量**: ⭐ 3,661
+- **核心概述**: 代理就绪的 NixOS 和 macOS (nix-darwin) 入门模板：Nix Flakes、Home Manager、Homebrew、Wayland 桌面、disco 和 agenix，具有内置 AGENTS.md 和技能
+- **大概是做什么的**: NixOS 和 macOS ( nix-darwin ) 入门框架（代理就绪 Nix Flakes 和 Dotfiles） 嘿，你成功了！欢迎。 🤓 Nix 是一款适用于 Linux 和 Unix 系统的强大包管理器，可确保可重复、声明性且可靠的软件管理。此存储库是一个干净的、可分叉的 Nix Flakes 入门框架，适用于 macOS（nix-darwin、nix-homebrew）、NixOS（Home Manager、disco、agenix）或同时使用两者。它非常简单，可以手动编辑，并使用 AI 编码代理（Claude Code、Codex、Cursor、Antigravity 等）所需的不变量、技能和验证命令来构建，以便与您一起安全地构建和维护您的个人 Nix 配置。我自己的日常设置（我的 🧑🏻‍💻 MacBook Pro、Linux 工作站和 homelab 服务器）源自此存储库，现在位于dustinlyons/nix-homelab 中，使此存储库集中作为一个干净的入门框架，您可以分叉、从模板克隆或立即初始化。它在虚拟机中也运行良好。许多其他人也报告说这对他们也有效。查看下面的快速入门以开始使用您的编码代理
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agenix, agents-md, ai-agents, claude-code, disko, dotfiles
+
+---
+
+### 🌟 [pob4agents](https://github.com/Path-of-Agents/pob4agents)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 477
+- **核心概述**: Path of Building for AI agents — import PoE builds via chat, run real PoB calcs, check PoEDB/Wiki, search trade & crafting. 专为 AI 打造的流放之路 PoB 工具
+- **大概是做什么的**: pob4agents (p4a / p4a2) 有问题随时来反馈！群内直接@mambot 就能第一时间收到 QQ 群： 1062048472 ｜ 加入 Discord 社群 pob4agents 是专为AI打造的 PathOfBuilding 工具 玩家只要通过与AI agents对话导入构筑，就能让agent真的帮你跑一遍PoB 碰上不懂的还会去编年史和wiki，而不是和往常一样空口瞎编 它会给你诸多优化建议，还能按构筑缺口去市集找对你最有提升的装备，可以让它直接提供购买链接！ 再把各部位存下的搜索结果离线算一遍，挑出那件最合适的装备 甚至还能把pob不支持的红色词条加入计算！ 我要安装 Path-of-Agents/pob4agents ，请帮我装好所有依赖，我要流放1/流放2的版本（或者都要也行！） 以后出新版本不用重装，直接让 agent 帮你更新 pob4agents 和 Skill 就行 最常见的客户端有Deepseek Harness (DSH)、Codex (ChatGPT)、Claude Code 先看实战演示 ：B 站教学视频 — AI 帮我云了个全屏 BD（pob4agents 使用讲解） 安装完成之后，新开对话窗，优先发你的 poe.ninja 、国际服/国服官网角色链接或 pobb.in 分享链接，它都能认 手里只有 PoB 导出码的话，先存成本地 .txt / .xml 文件再报路径， 别把几万字导出码原文直接贴聊天框 （Agent 容易原样抄写，白烧一大截 Token） （国服看下面导入 Cookie 的方法。另外官网接口拿不到盗贼和万神殿，记得确认下） 支持简体中文、繁体中文和英文——玩国际服繁体��者习惯看英文词条的，直接跟 agent 说“帮我切繁体 / 切英文”就行 尽量选择聪明点的模型（推荐Neon/Opus/Sol），不过你只有大肥鱼也没关系 比较好用的实践套路 （视频里演示的核心思路）： - 别空手聊，给它参考锚点 ：有别人成型的 PoB、攻略帖（比如 Reddit 机制讨论）或实战视频，直接一起丢给它；喂的材料越扎实，它出的方案越靠谱 - 多告诉它核心机制，让它反问你 ：说清你的角色是什么 BD、有哪些特别容易搞错的机制，让它多问问你，实测会让准确性大幅提升！ - 繁琐活交给它，你来做把关 ：批量涂纹身、筛冷门升华和天赋、找装备平替都让它改完导回 PoB，你导入看一眼把不对劲的装备或配置指出来，让它继续调就行 - 想抄 ninja 作业，自己复制链接发给它 ：它不会自己去爬榜，你挑几个顺眼的 poe.ninja 角色链
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, claude-code, codex, path-of-building, path-of-exile, pob
+
+---
+
+### 🌟 [AndroidHarness](https://github.com/Sanuu7/AndroidHarness)
+- **项目语言**: Kotlin
+- **星标数量**: ⭐ 364
+- **核心概述**: 适用于移动设备的 Android Harness AI Coding Agent 本机应用程序，无需 Root，无需 PC
+- **大概是做什么的**: 在 Android 手机上运行的人工智能编码代理和聊天助手。无需电脑。无需root。 AndroidHarness 是一款原生 Android 应用程序，使用 Kotlin 和 Jetpack Compose 编写，用于通过手机处理真实的代码项目。该代理读取和编辑文件，在真实的 Linux 工具链（bash、git、python、node）中运行命令，推送到 GitHub，驱动浏览器，并显示您可以检查的聊天中的每个步骤。该应用程序有两个部分： - 代码是代理。它在包含文件、shell���git、测试和浏览器工具的项目文件夹内运行。 - 聊天适用于日常问题、研究、写作和头脑风暴。它使用只读工具，当对话变成项目时，可以将工作移交给代码。您可以免费使用内置提供商（不需要帐户），或者在设备上完全离线运行模型。与丰富的答案聊天 安装前先批准 聊天工具和模式 手机上的 9Router 离线本地模型 - 真正的编码代理。文件编辑、shell、git、测试、浏览器控制和子代理。每个工具调用都会获得一张卡片，您可以打开该卡片来查看到底发生了什么。 - A
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agentic-ai, ai, ai-agent, ai-agents, ai-coding, ai-tools
+
+---
+
 ## 🕔 2026-12-18 20:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 207 个候选项目中筛选出 6 个未推荐过的新项目。
