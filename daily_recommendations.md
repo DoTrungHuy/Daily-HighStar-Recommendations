@@ -1,3 +1,67 @@
+## 🕔 2026-12-19 06:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 173 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [ServerBox](https://github.com/lollipopkit/ServerBox)
+- **项目语言**: Dart
+- **星标数量**: ⭐ 9,228
+- **核心概述**: ServerBox - 跨平台服务器监控和管理应用程序（SSH/Mosh、SFTP、Docker/Podman、Proxmox VE、BMC、AI Agent 等），带有自托管 Web 监控器，采用 Flutter 和 Rust 语言。
+- **大概是做什么的**: Flutter+Rust 项目，提供图表来显示 Linux、Unix 和 Windows 服务器状态以及管理服务器的工具。请访问网站和文档站点以获取概述、用户指南、架构说明和开发说明。特别感谢 dartssh2 和 xterm.dart 。感谢我的伴侣在情感和经济上的支持。感谢 OpenAI 提供六个月的 ChatGPT Pro 20x 订阅。更多屏幕截图（桌面、iPhone Duo、iPhone） iOS AppStore / GitHub （ NoSign.ipa ，未签名，需要自己签名） macOS GitHub （特定于架构的 .dmg ）/brew install --cask server-box Android GitHub / F-Droid / OpenAPK Windows GitHub （ .exe 安装程序和便携式 .zip ） / winget install lollipopkit.serverbox / scoop bucket add extras && scoop install extras/serverbox Linux GitHub ( .deb , .rpm , .AppImage , portable .tar.gz ) - 通过 SSH 直接连接，通过跳转主机、可重用代理或 ProxyCommand 、通过 Mosh 进行本地回显预测、通过内置跨平台用户空间 Tailscale （每服务器帐户和 Tailcat 传输）或通过本机 C
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, android, docker, flutter, homelab, ios
+
+---
+
+### 🌟 [OpenUltron](https://github.com/codeWithNitish01/OpenUltron)
+- **项目语言**: Python
+- **星标数量**: ⭐ 1,715
+- **核心概述**: 您自己的 PC 语音人工智能助手（“Ultron”），只需 0 美元。它认识您的声音，并且只回答您，而不是电视或陌生人。实时神经球 HUD、离线唤醒词、免费 NVIDIA Nemotron/OpenRouter 大脑、本地 Ollama 后备。基于斯坦福大学的 OpenJarvis 构建。
+- **大概是做什么的**: 与您的电脑交谈。它回答了。然后它就开始工作了。一个免费的开源 Windows 应用程序：一个完整​​的语音助手和 Pilot，一个通过语音驱动您的电脑的人工智能。 OpenAI Skydive 的免费替代品。 🎙️问它任何问题🖱️让它带着鼠标“Ultron，天气怎么样，我第一次见面是什么时候？”一两秒内即可口头回答。 “奥创，飞行员模式。添加 12 和 30。”然后：“现在将 7 乘以 8。”人工智能光标可以点击所有内容。没有人碰鼠标。一个仓库。 0 美元。 Windows 10/11。借助语音 ID，它会回答您的问题，而不是电视。 ⚡ 快速入门 · 您可以说什么 · 与 Skydive 相比 · 所有功能 · 隐私 用“Ultron”唤醒它。问它，它就会大声回答。说“飞行员模式���，它需要鼠标。你说发生了什么🌦️“奥创，天气怎么样，我第一次见面是什么时候？”从您的 Google 日历和天气预报中大声回答。 ⏰“奥创，提醒我七点给妈妈打电话。”设置提醒。你会在 7 点收到它。👀“Ultron，我的屏幕上有什么？”局部视觉模型进行观察和解释。屏幕截图永远不会离开您的电脑。 📧“奥创��我老板有新邮件吗？”读取您的 Gmail 并且可以
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: ai-assistant, jarvis, llm, local-first, nemotron, ollama
+
+---
+
+### 🌟 [TokenWise](https://github.com/HKUDS/TokenWise)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 2,307
+- **核心概述**: TokenWise：自我进化的上下文，可节省高达 50% 的代币
+- **大概是做什么的**: TokenWise：自我进化上下文，可节省高达 50% 的代币 - 2026 年 12 月 19 日 🔌 OpenCode 2 和 DeepSeek Harness — OpenCode 2 现在可以获得更短的 shell 和搜索结果以及更少的重复文件读取。现在支持 DeepSeek Harness 0.3.0-rc.2 和 0.3.0-rc.3。 - 2026-12-17 📄 pi 和 OpenCode 上的重复文件读取更少 — 无论代理是否传递 offset: 1 ，从第 1 行重读现在都算作重复，因此仍在上下文中的未更改文件将作为单行注释而不是整个文本。更改的文件会完整返回。 - 2026-12-15 🔎 更短的 Vitest 召回 — 按名称查找失败的测试现在返回更少的不相关输出。在一个示例中，294 行变成了 221 行，所有六次匹配失败都完好无损。 - 2026-12-14 ✂️ 精益：代理编写更少的代码 — 完成整个工作的最少代码的规则，加上您的代码库已有内容的映射，因此代理可以重用而不是重建。在所有九个特工身上。 - 2026 年 12 月 2 日 🎯 储蓄的计算方式与模型的计算方式相同 — CJK 文本、表情符号和表格边框按照标记器的计算方式进行计算，因此卡片、罐子和 tokenwise 报告更符合您的账单
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, claude-code, codex, context-engineering, llm, token-optimization
+
+---
+
+### 🌟 [free-ai-models](https://github.com/ClawLabsAI/free-ai-models)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 323
+- **核心概述**: 每日更新的免费 AI 模型列表（免费 LLM API），按质量和实时状态排名。再加上一个与 OpenAI 兼容的端点，可路由至最佳端点。
+- **大概是做什么的**: 🆓 免费 AI 模型 - 每个免费的 LLM API，每日排名 🇪🇸 Leer en español 目前可用的每个免费 AI 模型（免费 LLM API）的每日更新列表，每天按开放质量分数排名 - 谁真正为每个模型提供服务以及他们是否可以根据您的提示进行训练。想要一个与 OpenAI 兼容的端点为您路由到其中最好的端点吗？是由该列表的维护者构建的托管路由器，排名相同。该列表具有普通免费模型列表所没有的三件事： - 它按测量的质量进行排名。已发布的基准指数和 LM Arena 评级，合并为一个小文件，您可以读取并重新运行。不是按字母顺序排列，不是按上下文窗口排列，也不是手动排列。 - 它告诉您谁收到您的提示。免费模型通常由具有与制作该模型的实验室不同的数据策略的主机提供服务。每行表示该主机是否可以根据您发送的内容进行训练，以及保留该内容的时间。 - 它是数据，而不仅仅是页面。 data/models.json 每天都会根据每个分数和计算分数的每个输入重新生成，并且每天的快照保存在 data/history/ 中。
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai, ai-api, ai-models, awesome-list, chatgpt-alternative, cline
+
+---
+
+### 🌟 [Kaze](https://github.com/jackwener/Kaze)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 375
+- **核心概述**: 适用于 macOS 的平静、快速的浏览器，带有可在您的选项卡中工作的代理。
+- **大概是做什么的**: 适用于 macOS 和 Windows 的平静、快速的浏览器，带有可在您的选项卡中工作的代理。 Kaze 是您每天使用的浏览器，内置代理。向它询问某些内容，它会在您旁边的自己的选项卡中工作：它显示每个步骤，让您随时接管，并在付款、发送或删除任何内容之前询问。相同的选项卡，通过您的登录，对您已经使用的代理开放，例如 Claude Code 和 Codex。如今大多数人工智能浏览都意味着一种选择。扩展程序会驱动您的浏览器，并在其运行时将其从您身边夺走。内置浏览器或云浏览器会让您退出所有内容。人工智能浏览器通常并不能成为一个好的日常浏览器。 Kaze 的设计宗旨是：为您提供真正的浏览器，为代理提供永远不会妨碍您的工作空间。您可以提供什么 Kaze 的代理会使用您浏览器中已有的登录信息，因此您原本需要一页一页地点击的内容只需一句话即可。复制其中任何一个并尝试一下。为您发帖（它会准确地显示要发的内容，然后等待您确定） 在小红书（RedNote）上发帖 为这 6 个内容写一个 300 字的标题
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent, ai-agent, ai-browser, browser, macos, productivity
+
+---
+
+### 🌟 [NeverD](https://github.com/NeverSight/NeverD)
+- **项目语言**: C++
+- **星标数量**: ⭐ 308
+- **核心概述**: AI 友好的二进制分析和反编译引擎 — 1:1 提升，基于 LLVM [WIP]
+- **大概是做什么的**: 语言 : 英语 简体中文 繁体中文 日本语 한국어 Français Deutsch Español Italiano Русский русский русский бусский 人工智能友好的二进制分析和反编译引擎 — 1:1 提升，基于 LLVM PE · ELF · Mach-O · EVM · Solana SBF     x86-64 · i386 · AArch64 · ARM32 · EVM256 · SBF C + Python SDK 文档 · Android · iOS · 路线图 · 贡献人工智能辅助逆向工程现在可以很好地重建客户端保护以发布可重现的中断，这使这些客户端的维护者面临更困难的防御。为了保护客户端安全生态系统，请勿使用 NeverD 发布破坏、禁用或破坏客户端保护的方法、代码或文章。对于安全工作，仅使用 NeverD 进行恶意软件分析。请勿使用它闯入系统、破坏或破坏服务、窃取数据或凭据或以其他方式损害网络安全。您必须遵守适用于您的法律并承担滥用的后果；作者和贡献者没有。 NeverD 是根据 GNU AGPL 版本 3 发布的。此通知不会更改该许可证，包括其保证
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: ai, binary-analysis, bpf, coff, compiler, decompiler
+
+---
+
 ## 🕔 2026-12-19 01:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 199 个候选项目中筛选出 6 个未推荐过的新项目。
