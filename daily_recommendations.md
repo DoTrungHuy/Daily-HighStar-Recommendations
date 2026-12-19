@@ -1,3 +1,67 @@
+## 🕔 2026-12-19 11:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 154 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [everyinfra-agent-plugins](https://github.com/everyinfra/everyinfra-agent-plugins)
+- **项目语言**: Python
+- **星标数量**: ⭐ 1,958
+- **核心概述**: EveryInfra MCP 服务器和代理插件：适用于 TikTok、Instagram、Amazon、YouTube、小红书和抖音的抓取 API。跨 121 个平台的 873 个数据 API，调用费用为 0.56 美元/1K。对于克劳德代码、光标、法典。
+- **大概是做什么的**: English · 简体中文 · Español EveryInfra MCP 服务器和代理插件 用于公共网络数据的一个 API 密钥和一个 MCP 端点：跨 121 个平台的 873 个数据 API、跨 9 个视频平台的平台本机视频转录（0.56 美元/1K 原生字幕；2.50 美元/1K 分钟长视频 ASR）以及 17 个网络搜索工具。每 1,000 次调用 0.56 美元起 — 失败的运行成本为 0 美元。没有 EveryInfra 使用 EveryInfra - ❌ 您的代理无法读取 TikTok、Instagram 或小红书：登录和阻止的请求会阻止它。 - ❌ 每个平台一个抓取工具，每次页面更改时都会重写。 - ❌ 您为没有任何回报的运行付费。 - ✅ 您的代理选择 API 并自行检查输入。 - ✅ 每个平台都以相同的 JSON 形状返回。列出 9 个目录 每张卡片都会打开我们在该目录中的列表。 121 个平台，一个 JSON 形状 所有 121 个平台和 873 个 API → 1. 在 EveryInfra 控制台中获取 API 密钥（注册将创建您的第一个密钥；快速入门指南）。列出工具无需密钥即可工作。 2. 将其添加到您的代理中。光标/VS Code：单击顶部的安装按钮，然后替换 . 3.用简单的语言询问。你的代理人
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai-agents, amazon-scraper, claude-code, cursor, douyin, everyinfra
+
+---
+
+### 🌟 [owlr-ai](https://github.com/JJordan0C/owlr-ai)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 955
+- **核心概述**: 观看 Claude Code 和 Codex 在 VS Code 中实时编辑代码：重播每个编辑，每个提示一组。
+- **大概是做什么的**: 观察您的代理使用编辑器，并查看其构建的地图。适用于 VS Code、Cursor 和 Antigravity IDE 中的 Claude Code、Codex 和 Gemini。 owlr 从一个问题开始：代理现在在我的编辑器中做什么？它向你展示。代理读取的文件在它读取的行处打开，其编辑内容及其名称在光标后面实时输入，其 shell 命令在您可以看到的终端选项卡中运行。现在大部分代码都是由代理编写的，我们被告知我们的工作是保持项目的清晰地图。那么那张地图在哪里呢？ owlr 从您的存储库中提取它：组件、页面、HTTP 路由、数据库以及连接它们的调用。当代理工作时，地图会在它正在编写的代码旁边点亮它读取和更改的内容。每个提示都会留下一个可供您查看的结构差异。观看代理使用您的编辑器。将“跟随”设置为“自动”，代理读取或编辑的每个文件都会在 IDE 中打开。编辑内容会在发生时重播，光标上标有特工的姓名：橙色代表 Claude Code，蓝色代表 Codex。使用 Claude Code，文本会在模型仍在生成时出现
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, ai-coding, claude-code, codex, coding-agents, developer-tools
+
+---
+
+### 🌟 [hivedock](https://github.com/Zafer-Liu/hivedock)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 736
+- **核心概述**: HiveDock — One shared brain & loadout for all your AI coding agents. Sync Memory, Skills & MCP across 11+ clients locally. | 终结多 Agent 失忆与重复配置：统一管理记忆、Skills 与 MCP 的本地桌面应用。
+- **大概是做什么的**: 适用于所有 AI 编码代理的共享大脑和负载。在 Claude Code、Codex、DeepSeek、Kimi、Copilot、Gemini CLI 和 10 多个客户端之间同步内存、技能和 MCP — 在本地，在一个本机桌面应用程序中。 🌐 网站 · 📖 帮助文档 · 📝 更新日志 · 🎬 演示 · ✨ 亮点 · 🧠 内存中心 · 📚 技能 · 🔌 MCP 中心 · ⚙️ 安装 · 🚀 快速入门 · ❓ 常见问题解答https://github.com/user-attachments/assets/36484416-8366-49db-ab9a-96eec78c5020 HiveDock 是本地优先的 Tauri 2 + React 19 + Rust 桌面扩展坞，专为并行运行多个 AI 编码代理的开发人员而构建： - 🧬 共享内存（L0 → L3）和 Live Hive 拓扑：捕获 11 个以上代理之间的对话，提取可检索的事实、工作记忆和人工门控的长期配置文件，通过事件驱动的蜂巢拓扑和内存蜂巢图可视化实时捕获和注入事件，并通过钩子和内置的 hivedock 内存 MCP 服务器将上下文注入回每个连接的客户端。 - 📚 共享技能库：通过内容哈希漂移检测、一键回滚和跨代理扫描、比较、发布和装备 SKILL.md 技能
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: agent-memory, ai-agents, claude-code, codex, desktop-app, hivedock
+
+---
+
+### 🌟 [agentleak](https://github.com/yagobski/agentleak)
+- **项目语言**: Python
+- **星标数量**: ⭐ 417
+- **核心概述**: LLM 代理和多代理系统的开源隐私测试。 Python SDK、CLI 和 MCP 工具可通过工具调用、内存、代理间消息和日志检测数据泄漏，并提供经过编辑的报告和 CI 门。
+- **大概是做什么的**: LLM 代理和多代理系统的隐私测试 查找代理通过工具调用、共享内存、代理间消息和日志泄露的个人数据和秘密。确定性地评分。将其门控到 CI 中。本地。网站 快速入门 文档 基准 评分 当健康记录进入共享内存、卡号进入日志行以及客户地址进入发送给另一个代理的消息时，代理可以返回完全干净的最终答案。输出过滤器和答案级评估从不查看 AgentLeak 逐个通道地审核整个执行跟踪，并用简单的语言告诉您剩下的内容、经过的位置以及首先要修复的��容。仅输出检查 AgentLeak Channels 检查最终答案 8 个通道：工具调用和响应、共享内存、代理间消息、日志、生成的文件、用户输入、最终答案 分数通过/失败，或模型的意见 AgentRisk 风险指数为 [0, 1]，封闭形式，可再现到数字 它通常在您的计算机上运行托管 API：无 LLM、无网络、无遥测
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-security, ai-agents, ai-security, ci-cd, cli, crewai
+
+---
+
+### 🌟 [reevesagents](https://github.com/EschatiaLabs/reevesagents)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 385
+- **核心概述**: 从 CLI、TUI、Web UI 或 MCP 并行运行 Claude Code、Codex、Kimi、OpenCode、Hermes 和 22 个其他编码代理。
+- **大概是做什么的**: 产生团队。引导每个特工。在您的计算机上并排运行 AI 编码 CLI 的开源工作区。 27 个 CLI，每个 CLI 都位于自己的 tmux 窗口中。其中之一可以通过 MCP 驱动其余部分。 ReevesAgents 是一个免费的、开源的 AI 编码代理工作区。它并排运行 Claude Code、Codex、Kimi、OpenCode、Gemini CLI、Antigravity CLI 和其他 21 个编码 CLI，每个 CLI 都在自己的 tmux 窗口中，并在相同的运行中为您提供终端 UI、浏览器 UI 和可编写脚本的 CLI。将其 MCP 服务器连接到一个 CLI，该代理可以生成、读取、引导和停止其他代理。每个 CLI 都保留自己的登录名，ReevesAgents 将其状态保存在 /.reeves 下的几个 JSON 文件中。想支持我们吗？对于赞助查询：Founders@eschatialabs.com 您已经使用这些 CLI，并且您已经登录它们。 ReevesAgents 将它们作为一个团队在您的计算机上运行，​​并将每次登录保留在原来的位置。 27 个 CLI、1 个工作区 Claude Code、Codex、Kimi、OpenCode、Hermes、Oh My Hermes、Gemini CLI、Antigravity CLI 以及另外 19 个 CLI 从一个命令启动。每个都在自己的 tmux 窗口中作为真正的 CLI 运行，因此
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-orchestration, ai-agents, claude-code, cli, codex, coding-agents
+
+---
+
+### 🌟 [botark](https://github.com/qybaihe/botark)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 375
+- **核心概述**: 您的所有个人 AI 代理（Grok Bot、ChatGPT Dot、Meta Muse、Hark 和 Hermes）都位于一个本机 macOS 和 Windows 工作区中。
+- **大概是做什么的**: 您的所有个人 AI 代理都在一个定制的本机桌面工作区中。停止同时处理六个独立的应用程序和十几个隐身浏览器配置文件。在 macOS 和 Windows 上并行运行 Grok Bot 、Google Antigravity 、ChatGPT Dot 、Meta Muse 、Hark 和开源 Hermes ，或者在多代理协作室中将它们编排在一起。 🍎 Mac 版下载（Apple Silicon） 💻 Mac 版下载（Intel） 🪟 Windows 版下载 ✨ 定制桌面体验，专为平静速度而打造 BotArk 中的每个表面都是围绕受 Grok Bot 启发的安静、雕塑般的 Sand 美学而定制的 — 零通用 Web 包装器、零杂乱的铬合金和弹簧驱动的运动： 1. 在几秒钟内连接所有 6 个代理平台 交互式登录或导入大量帐户，无需离开您的帐户键盘：自动尊重您的系统代理的窗口或一键式浏览器身份验证 直接粘贴访问令牌、会话 Cookie、JSON 导出或 API 密钥 批量导入数十个 Meta Muse（自动 OTP）或 ChatGPT Dot 帐户 2. 硬件隔离帐户，实时 3D 机器人名册
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-client, ai-agents, ai-assistant, chatgpt, desktop-app, electron
+
+---
+
 ## 🕔 2026-12-19 06:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 173 个候选项目中筛选出 6 个未推荐过的新项目。
