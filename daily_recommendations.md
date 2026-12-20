@@ -1,3 +1,67 @@
+## 🕔 2026-12-20 12:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 155 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [yichen-skills](https://github.com/mcncarl/yichen-skills)
+- **项目语言**: Python
+- **星标数量**: ⭐ 5,554
+- **核心概述**: 14 种技能和 1 个 Codex 插件，用于研究、微信文章、本地数据、转录和发布。适用于 Claude Code、Codex 和兼容代理。个人非商业用途。
+- **大概是做什么的**: 英语 · 中文 网站指南 · 安装 · 许可证 14 种独立技能和 1 个 Codex 插件，供使用 Claude Code、Codex 和其他兼容代理的创建者和开发者使用。首先搜索主题，存档您已有的链接，或者进行研究以比较不同来源的声明。供个人学习、研究和非商业个人使用。商业用途需要事先书面许可。查看许可证。需要来自公共社交帖子和评论的 CSV 或报告吗？从 Yichen Research 开始，这是一个针对 16 个平台的独立 MIT 项目。首先在本地分析 CSV。对于新的公共数据，请检查支持的操作和定价，然后在提出任何付费请求之前确认范围和支出限制。切勿上传私人聊天数据。对于来源冲突的开放式问题，请选择下面的 yichen-web-research。两个工作流程都不需要另一个。搜索、归档和转录 任务技能 结果 通过关键字 yichen-unified-search 查找来源 网络、人工智能新闻和社交平台上的候选链接、来源详细信息和覆盖差距。保存选定的页面、文章或媒体 yic
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-skills, ai-agents, antigravity, automation, claude-code, codex
+
+---
+
+### 🌟 [kelvin](https://github.com/hridaya423/kelvin)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 632
+- **核心概述**: PCB 设计，重新构想。 Rust 中的免费开源 PCB 设计工具，可打开和保存 KiCad 10 项目，并带有用于 AI 代理的 MCP 服务器。
+- **大概是做什么的**: PCB 设计，重新构想。 KiCad 10 项目的开源编辑器。一窗六景。内置 Rust。按照 U3 从原理图到电路板。重播 · 网站 Kelvin 直接打开并保存 KiCad 10 文件。带上您的快捷方式、颜色和库，或者从随附的两个板之一开始。 Kelvin 0.2.1 beta 大小 macOS (DMG) · Notarized 11+ · Apple Silicon 140.7 MB Windows (EXE) · 无符号 10 或 11 · x64 98.8 MB Linux (tar.xz) · 无符号 x86 64 · glibc 2.35+ 103.4 MB 在 Arch Linux 上，您还可以从 AUR（Linux 的社区包）安装 kelvin-bin构建。首次在 macOS、Windows 和 Linux 上启动 - Mac · 将 Kelvin 拖至应用程序。 Apple 已对签名的应用程序和磁盘映像进行了公证。 - Windows · 解压文件并运行 Kelvin.exe。 - Linux · 解压存档并运行 Kelvin/kelvin 。模拟开箱即用：软件包带有 ngspice。 0.2.1 是您手动安装的最后一个版本���从现在开始，Kelvin 会自行更新。如果您有 0.2.0，请下载一次 0.2.1。发行说明 · 已知限制 · SHA-256 在测试版中打开项目的副本。开尔文雷
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, autorouter, claude-code, eda, electronics, kicad
+
+---
+
+### 🌟 [flashwright](https://github.com/xcodebeast/flashwright)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 430
+- **核心概述**: 最快的 e2e 测试框架：Playwright 的直接替代品。比 Playwright 快 2-4 倍，比 Cypress、WebdriverIO、Selenium 和 Puppeteer 快得多。最好的剧作家替代品。
+- **大概是做什么的**: 最快的端到端测试框架。 Flashwright 是 Playwright 1.64.1 的一个分支，可以减少运行测试的时间。相同的 API、相同的测试运行程序、相同的 npx playwright 测试。更换包并保留现有的测试。在下面发布的六 CPU Linux 基准测试中，完整的测试运行时间是普通 Playwright 的四分之一到二分之一。这些数字背后存在一些行为差异，包括回收的浏览器上下文和更短的等待时间。下面记录了它们，并提供了关闭它们���选项。 Playwright 自己的 TodoMVC 示例套件，由两者在同一台机器上运行。实际运行的记录输出，实时回放 (MP4)。 - 框架比较在九个工具中运行相同的 24 个 TodoMVC 测试。在分组运行中，Flashwright 比亚军快 1.8 倍，比 Playwright 快 1.9-2 倍，比 WebdriverIO、TestCafe 和 Cypress 快 3-12 倍。 - Playwright 基准矩阵涵盖示例套件、带有设置项目的登录应用程序、包含 8,500 个元素的管理页面、故障、屏幕截图和视觉比较。公布的图表显示速度
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, browser-automation, chromium, e2e-testing, headless-browser, javascript
+
+---
+
+### 🌟 [ProxmoxMCP-Plus](https://github.com/im-xiangda-li/ProxmoxMCP-Plus)
+- **项目语言**: Python
+- **星标数量**: ⭐ 707
+- **核心概述**: 使用 MCP 和 OpenAPI 安全地控制来自 LLM 和 AI 代理的 Proxmox VE VM、LXC、备份和快照。
+- **大概是做什么的**: 通过一个具有安全意识的控制平面，从 MCP 客户端、AI 代理和 OpenAPI 工具操作 Proxmox VE，用于 VM、LXC、快照、备份、ISO、容器命令和持久性长时间运行的作业。 MCP 和 OpenAPI 是同一工作流程的替代入口点，并且可以在单独的进程中运行。实线箭头显示请求和执行；虚线箭头显示持久的作业和审核状态。批准门、SSH 执行和 MCP HTTP OAuth 取决于配置。选择图表以全尺寸查看。 ProxmoxMCP-Plus 位于 AI 客户端和 Proxmox VE 之间，因此操作员无需将原始 API 调用、一次性 shell 脚本和每个工作流程的自定义作业轮询拼接在一起。它以两种方式公开相同的操作界面： - 用于 Claude Desktop、Cursor、VS Code、Open WebUI、Codex 和其他支持 MCP 的代理的 MCP - 用于 HTTP 自动化、仪表板、内部工具和无代码工作流程的 OpenAPI - VM 和 LXC 生命周期操作 - 快照创建、回滚和删除 - 备份和恢复工作流程 - ISO 下载和清理 - 节点、存储和集群检查 - SS
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai-agent, automation, claude-desktop, homelab, llm, lxc
+
+---
+
+### 🌟 [rev-skills](https://github.com/dslsdzc/rev-skills)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 317
+- **核心概述**: 122 个逆向工程 AI 技能：恶意软件分析 / 软件逆向 / 固件嵌入式 / 协议逆向 / 移动应用 / 脱壳反混淆 / 软件破解 / 漏洞挖掘 / 托管代码 / 取证情报 / CTF。
+- **大概是做什么的**: 安装器需要 Node.js 22 或更新版本。npm 的 0.0.7-fix1 在通过符号链接启动时可能无输出、也没有安装技能。目前请从 GitHub 源码运行安装器。 用 --global 或 --project 指定范围。Cline、Cursor、Copilot、Windsurf 只支持项目安装。其他宿主用 --target ： Claude Code / Gemini CLI / Cline / Codex CLI claude / gemini / cline / codex 原生技能 Cursor / GitHub Copilot / Windsurf cursor / copilot / windsurf 聚合规则文件 DeepSeek Harness： GitHub 源码支持 DSH；npm 已发布的 0.0.7-fix1 不识别 --target dsh ，也不包含独立预设。见 DSH 指南。 也可用标准 CLI： npx skills add dslsdzc/rev-skills （ -l 只列目录， -g 全局安装）。手动安装时，从技能目录复制所需条目到宿主的技能目录。 npm test 检查技能结构和安装器。文档：CC BY 4.0；代码：Apache-2.0。
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, claude-code, ctf, disassembly, firmware-analysis, malware-analysis
+
+---
+
+### 🌟 [LarkAgentX](https://github.com/cv-cat/LarkAgentX)
+- **项目语言**: Python
+- **星标数量**: ⭐ 412
+- **核心概述**: 飞书逆向、飞书Apis、Feishu / Lark account as your AI agent.
+- **大概是做什么的**: 主页 · 简体中文 · English LarkAgentX 让你的飞书账号直连本地的 coding agent。扫码登录后，收到的消息交给本机的 Claude Code 或 Codex 处理，回复以你的账号发出。无需配置飞书机器人，飞书和 Lark 都支持。 飞书协议来自 OpenFeiShuApis。 Vectrust @ OpenDev Org & NextRouter Alliance 本机需要装好 Claude Code 或 Codex。扫码用飞书 App 里的「扫一扫」。 账号、聊天记录、回复方式、agent 和触发规则都在这里管理，保存后立即生效。在线体验 - 不用建机器人。 直接用你自己的飞书账号收发消息。 - 接本地的 agent。 Claude Code 或 Codex 都行，每个会话有自己的上下文。 - 多账号。 飞书和 Lark 账号可以同时在线，同一个账号只会运行一处。 - 数据在本地。 登录凭证和消息都存在 /.larkx/ 。 配置写在 .env ，见 .env.example 。agent 以免确认模式运行，可以执行任意命令，只对信任的会话开启。 欢迎提交 Issue 和 Pull Request。前端在 webui/ ， npm run build 输出到 larkx/web/static/ 。 如果你对爬虫和 AI Agent 感兴趣，可以加入群聊一起讨论 ps: 请加群，人满或者过期 issue wx 提醒 qq提醒 group-1 group-2 group-3 group-4 (2000人qq群) 本项目采用 PolyForm Noncommercial 1.0.0 许可：仅限个人及非商业用途使用、修改与跨语言移植， 严禁任何商业用途 。使用或移植请保留以下署名声明： Required Notice: Copyright 2026 cv-cat (https://github.com/cv-cat/LarkAgentX) - 仅供学习和研究使用，不得用于商业或违法用途。 - 通过飞书网页版的内部协议工作，不是官方接口。请遵守飞书 / Lark 的服务条款和当地法律。 - 自动收发消息可能触发风控，导致账号受限或被封，后果自负。 - 与飞书、Lark 及其运营方无关，名称和商标归各自所有者。
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, chatbot, coding-agent, feishu, lark, larksuite
+
+---
+
 ## 🕔 2026-12-20 07:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 178 个候选项目中筛选出 6 个未推荐过的新项目。
