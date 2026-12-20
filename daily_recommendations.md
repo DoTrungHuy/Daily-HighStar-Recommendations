@@ -1,3 +1,67 @@
+## 🕔 2026-12-20 07:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 178 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [lowb](https://github.com/xuliang2024/lowb)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 775
+- **核心概述**: AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.
+- **大概是做什么的**: Lowb.cc 行情 - AI 账号比价、自助小店榜与 API 中转站监控雷达 以可核验的历史价格、库存与可用率为基准，让每一次 AI 订阅、账号与 API 采购都有据可查。 聚合 1,440+ 自助小店、39,500+ 在售商品与 170+ API 中转站，覆盖 ChatGPT Plus / Pro / Team、Claude Pro / Max、Gemini、Grok、Cursor、API 额度、海外邮箱与接码服务，提供 90 天调价追踪、30 天心跳监控与零依赖 AI Agent 采购 CLI。 Lowb.cc 不是单一比价表格，而是围绕“买什么、找哪家、现在贵不贵、稳不稳定”的购买前行情雷达： 商品目录与标准比价 聚合 1,440+ 自助小店 39,500+ 商品报价，整理为 75 个标准品类（ChatGPT / Claude / Gemini / Grok / AI 工具 / API 额度 / 邮箱 / 接码），对比有货最低价、质保最低价、中位价与 7 日走势 打开商品目录 ↗ 价格与库存异动追踪 按 Change-Only 实时捕捉全站降价、补货、上新、涨价与售罄事件，单品详情提供 90 天历史调价轨迹，辅助识别“先涨后降”与高频断货 查看实时异动 ↗ 自助小店榜 汇总持续同步的链动小铺与独立发卡商城，支持按近 7 日热销、今日热销、累计销量与在售 SKU 排序，查看单店销量曲线与保证金履历 浏览小店榜 ↗ API 中转站监测 定时只读探测 170+ API 中转站（覆盖 New API / One API / Sub2API / 自研网关）的可达性、实测延迟、开放注册状态与近 30 天在线心跳 查看中转站 ↗ 货源供应商目录 汇集独立供货站、公开批发补货频道、自助发卡机器人与去重折叠后的高频源头渠道及近 30 天报价活跃趋势 浏览货源目录 ↗ Lowb CLI & Agent Skill 单文件零依赖 CLI（自动校验 SHA-256，公开查询免 Key），一键接入 Claude Code / Codex / OpenCode / Cursor 直接完成比价与背调 一键接入 CLI ↗ Lowb 采购 CLI 与 AI Agent 接入 除了网页端，Lowb.cc 提供 单文件零依赖 CLI （Node.js ≥ 18 或 Bun，公开查询免 API Key，自动 SHA-256 校验）与标准采购方法论 SKILL.md ，让 AI 编程助手在对话里直接替你查行情、筛质保、做 90 天避坑背调。 同时，主站完整支持 GEO / AI 搜索导航协议
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai, ai-agent, ai-pricing, ai-subscription, api-relay, chatgpt
+
+---
+
+### 🌟 [claude-code-android](https://github.com/ferrumclaudepilgrim/claude-code-android)
+- **项目语言**: Shell
+- **星标数量**: ⭐ 429
+- **核心概述**: 通过 Termux 或 AVF（Android 虚拟化框架）在 Android 上本地运行 Claude Code——无需桌面、无需 SSH、无需 root。
+- **大概是做什么的**: Android 上的 Claude Code 适用于 Android 手机的本机、设备上 Claude Code。没有root，没有云虚拟机。安装 · 路径 · 它的作用 · 设备 · 安全 · 修复 开始之前：您需要来自 F-Droid 或 GitHub 的 Termux。路径 A 不会在 Termux 的 Google Play 版本中运行（该怎么做）。您还需要一部 64 位手机（一旦 Termux 打开， uname -m 应打印 aarch64 ）和 Claude 订阅或控制台/API 帐户。完整列表：先决条件。打开 Termux 并运行：它会快速询问两个��/否问题，然后自行运行。完成后，打开一个新的 Termux 会话（或关闭并重新打开 Termux）并运行：想要在运行之前阅读脚本吗？在此处打开 install.sh，或在第一个命令后运行 less install.sh。还在旧的固定 2.1.112 上吗？运行 migrate.sh 进行更新。您的聊天、登录和设置将保留。需要帮忙吗？从故障排除和恢复或常见安装问题的常见问题解答开始。选择安装路径 路径 A：本机 Termux 路径 A 是在手机上运行 Claude Code 的最快、最轻便的方式。安装时间取决于您的网络；预计大约 5 到 10 分钟 o
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: aarch64, ai-agent, ai-coding, android, android-development, anthropic
+
+---
+
+### 🌟 [SakanaCode](https://github.com/SakanaAI/SakanaCode)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 312
+- **核心概述**: Sakana Code：Sakana AI 的开源、可扩展编码代理。它包括 Sakana Code CLI、前端无关的 Rust 核心和插件 SDK。
+- **大概是做什么的**: install · docs · core/ · cli/ 为可扩展性而构建的开源编码代理。该存储库包含 sakana CLI 和 sakanacode-core Rust 库。官方版本（macOS、Linux）中的 CLI（此安装程序需要安装 curl 、 tar 、 gzip 、 mktemp 和 sha256sum （或 shasum ）。）然后登录并启动会话：在无头或 SSH 主机上， sakana login --manual 接受粘贴的 API 密钥；设置 SAKANA API KEY 会完全跳过登录步骤。安装程序将 sakana 放置在 /.local/bin 中，并将该目录添加到 shell 的 PATH 中。安装的 CLI 会保持最新状态；请参阅更新。 sakana doctor 报告该机器是否可以强制执行沙箱（在 Linux 上，内核 6.2+ 上的 Landlock；bubblewrap 用于在可用时提供额外保护）。正式版本的桌面应用程序 (macOS) 有关基于此核心的官方桌面应用程序版本，请参阅 。 - 用户指南（英语）/ユーザーガイド（日本语）：设置、交互式 CLI、无头脚本、权限和配置。 - CLI 参考：命令、斜线命令、键绑定和无头标志。 - 核心库：Rust API、构建和测试
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, artifical-intelligence, cli, coding-agents, developer-tools, devtools
+
+---
+
+### 🌟 [cospan](https://github.com/keli-wen/cospan)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 305
+- **核心概述**: 统一编码代理编排 - CLI、插件和 MCP，用于跨 Antigravity、Codex、Claude Code、DeepSeek Harness 和 Grok 的异步委托和可编程工作流程。
+- **大概是做什么的**: Cospan：跨框架编码代理 CLI、插件和 MCP 英语 简体中文 跨编码代理的统一编排 — 相互调用 Codex、Claude Code、Antigravity、DeepSeek Harness 和 Grok Build。零依赖 CLI、本机主机插件和 stdio MCP 服务器，用于后台异步委托、可编程跨线束工作流程和多代理自动化 ( cospan-flow )。安装 · 使用 · cospan-flow · 工作原理 · 比较 · 常见问题解答 https://github.com/user-attachments/assets/f51a33fc-486c-479c-95d5-3cf35a1aeab1 需要 Node.js = 20.6 以及您想要连接的任何编码代理 CLI（ agy 、 claude 、 codex 、 dsh 、 grok ）。推荐 — 对于代理：将其粘贴到任何编码代理中，让它检测您的环境，安装 Cospan，并自动验证 CLI 合同：手动安装（每个工具） Claude Code ( claude ) OpenAI Codex ( codex ) DeepSeek Harness ( dsh ) （或者在 DeepSeek Harness 桌面应用程序中：插件 → 从 github 安装：keli-wen/cospan 。）然后重新启动 Claude Code、Codex 或 Grok Build，以便加载插件。 Oh My Pi ( omp 19.4.9+) 开始
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-orchestration, agent-skills, agentic-workflow, ai-agents, antigravity, antigravity-plugin
+
+---
+
+### 🌟 [tern](https://github.com/stencil-hq/tern)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 303
+- **核心概述**: ⌥ 连接工作区的终端。由 Stencil Labs 构建。
+- **大概是做什么的**: 一个 Rust 原生工作区，可以随时随地使用。由 Stencil Labs 打造，该团队是 omp A neoterminal 背后的团队，专为电子厌倦者打造。 Tern 是 Stencil 自己的本机 UI 堆栈上的多路复用终端 - 保留的 DOM、CSS 引擎、文本整形和 GPU 渲染器，全部采用 Rust - 界面后面没有 Web 视图或捆绑的 Chromium。会话在窗口之外持续存在，跟随您到达每个屏幕，并将您通过 ⌘-Tab 键切换到 shell 旁边的应用程序保留在您的 shell 旁边。 7 个平台 · 13 个内置模块 · 73 个命令镜头 · 5 个 GPU 后端 · 4 个 SDK · 43 种语言。 Windows (PowerShell) 安装程序（ install.sh 、 install.ps1 ）根据版本的签名清单检查每个下载，然后 Tern 保持最新状态。每个平台（包括手机）的安装程序和档案位于 build.stencil.so/tern 上；入门包括安装和首次启动。 macOS Apple 芯片和 Intel Windows x86-64 和 ARM64 Linux x86-64 和 ARM64； Wayland 和 X11 iPhone、iPad、Android 驱动计算机会话的应用程序 浏览器 WebAssembly 和 WebGPU，由 tern web 服务器提供服务 您的 shell，带有工作区
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, cross-platform, developer-tools, gpu-rendering, remote-terminal, rust
+
+---
+
+### 🌟 [awesome-rag-production](https://github.com/Yigtwxx/awesome-rag-production)
+- **项目语言**: Python
+- **星标数量**: ⭐ 306
+- **核心概述**: 用于构建可扩展的生产级检索增强生成 (RAG) 系统的经过实际检验的工具、框架和最佳实践的精选列表。
+- **大概是做什么的**: Awesome RAG Production 经过实际检验的工具、框架和最佳实践的精选集合，用于构建、扩展和监控生产级检索增强生成 (RAG) 系统。网站：yigtwxx.github.io/awesome-rag-production — 搜索整个目录，并排比较参考堆栈，并浏览每个带有来源标记的声明。最后审核时间：2026-06-17 · 通过 discovery\engine 每周审核新鲜度 不是链接转储。每个条目都被选择用于生产用途，并且每个基准编号都带有源标记（[3P] 第三方/[V] 供应商/[A] 作者）或删除。您还可以获得决策指南、三个参考架构（本地 → 企业）以及来自 LinkedIn 的真实案例研究 ⭐ 为存储库加注星标以跟踪更新 - 该列表每周都会进行新鲜度审核。检索增强生成（RAG）正在彻底改变法学硕士访问和利用外部知识的方式。该存储库弥补了原型 RAG 教程和大规模生产级系统之间的差距。无论您是构建语义搜索、问答系统还是人工智能助理，您都会发现
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai, ai-engineering, artificial-intelligence, awesome, awesome-list, curated-list
+
+---
+
 ## 🕔 2026-12-19 21:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 291 个候选项目中筛选出 6 个未推荐过的新项目。
