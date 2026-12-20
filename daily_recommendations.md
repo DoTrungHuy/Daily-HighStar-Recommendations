@@ -1,3 +1,67 @@
+## 🕔 2026-12-20 22:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 269 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [op-studio](https://github.com/ZSeven-W/op-studio)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 7,717
+- **核心概述**: OP Studio（以前称为 OpenPencil）是一款开源 AI 原生编辑器，用于矢量设计、原型和可编辑 3D 场景。使用 Rust 和jian 构建，具有内置的 MCP 服务器和 GLB 导出。
+- **大概是做什么的**: Cloudspire · 云阙  ·  3D  ·  GLB AI 原生设计，适用于矢量、原型和可编辑 3D 场景。并发代理团队 • 设计即代码 • 内置 MCP 服务器 • 多模型智能 英语 · 简体中文 · 繁体中文 · 日本语 · 한국어 · 法语 · 西班牙语 · 德语 · 葡萄牙语 · Русский · हिन्दी · Türkçe · ไทย · Tiếng Việt · Bahasa Indonesia 3D Stage · native-3d.op · MCP OP Studio 是 OpenPencil 的新名称。像往常一样打开现有的 .op 文件。在工具栏中选择立方体并进入3D舞台。添加图元，选择其图层并拖动轴以移动、旋转或缩放它。通过拖动空白区域进行轨道旋转。将可编辑场景保存在 .op 文件中，然后选择“导出 GLB”以在游戏或其他 3D 工具中使用该模型。舞台使用我们的Jian渲染框架。请参阅 3D 指南以获取提示、编辑工作流程和导出注释。用自然语言描述任何 UI。通过流动画实时观看它出现在无限画布上。通过选择元素和聊天来修改现有设计。 🤖 并发代理团队 编排器分解com
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent, agent-team, ai, claude, claude-code, codex
+
+---
+
+### 🌟 [exllamav3](https://github.com/turboderp-org/exllamav3)
+- **项目语言**: Python
+- **星标数量**: ⭐ 2,024
+- **核心概述**: 用于在现代消费级 GPU 上本地运行 LLM 的优化量化和推理库
+- **大概是做什么的**: 安装 · 支持的模型 · 示例 · 量化 · 社区 ExLlamaV3 是一个推理库，用于在现代消费类 GPU（带有 CUDA 的 NVIDIA、带有 ROCm 的 AMD）上运行本地 LLM，具有灵活的量化和并行推理。 - 量化 - EXL3，基于 QTIP，加上 2-8 位缓存量化。 - 并行推理 - 适用于消费类硬件设置的灵活张量并行和专家并行推理。 - CPU 卸载 - 允许大型 MoE 模型以有限的 GPU 资源运行。 AVX2 和 AVX512 支持。 - 生成 - 连续、动态批处理、推测解码、多模式支持。 - 集成 - 广泛的 HF 模型支持、Transformers 插件以及通过 TabbyAPI 的 OpenAI 兼容 API。正在寻找服务器？ TabbyAPI 是官方推荐的后端服务器。它提供了兼容 OpenAI 的 API，用于本地或远程推理、HF 模型下载、嵌入模型支持和 HF Jinja2 聊天模板。它的启动脚本会检测 NVIDIA 和 AMD GPU 并为您安装先决条件；看看它的快速启动。首先确保您拥有合适的版本
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: ai, ai-tools, llm, llm-inference, llm-tools, local-llm
+
+---
+
+### 🌟 [jiwa](https://github.com/AryaBandhu/jiwa)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 358
+- **核心概述**: 只需说“嘿 Jiwa”即可。适用于 Windows 和 Mac 的开源 ChatGPT Skydive 替代方案。打开应用程序、单击按钮并通过印地语、英语或印度英语语音排列窗口。
+- **大概是做什么的**: 波洛。吉瓦卡德加。通过印地语、英语或印度英语语音控制您的 Windows PC 或 Mac。 Jiwa v0.9.2 · 脚本命令，真正的桌面操作 Windows 便携式 ZIP · 所有版本 · 安装和权限 最新发布的版本 · Windows 10/11 x64（未签名） · Apple Silicon Mac（未公证） v0.9.3 中可以执行的操作 - 浏览 - “Naye tab mein YouTube kholo”。 →“Aadha page neeche 卷轴 karo。” - 指向并单击 — “查看按钮 par mouse le jao。” →“正确的瓦拉。” →“Ab ispe click karo。” - 做笔记 - “记事本 kholo”。 →“输入十点钟会议。” - 排列窗口 — “Chrome 与记事本并排放置。” - 保存屏幕截图 - “屏幕截图 lo”。在 Pictures/Jiwa 中找到 PNG。 Ctrl + Space 切换浮动栏。 Esc 停止当前任务。更多命令 1 · 连接模型 2 · 在 Windows 连接上启用语��� → 添加 API 密钥 → 选择模型语音 → 唤醒后启动 AI 语音 → 启用“Hey Jiwa” 在语音 → 音频输入下选择您的麦克风。单击“测试麦克风”并讲话六秒钟。测试保留在您的设备上。在 Mac 上，使用麦克风或在主页上键入。更多截图O
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: accessibility, ai-agent, computer-use, desktop-automation, electron, gemini-live
+
+---
+
+### 🌟 [open-nvr](https://github.com/open-nvr/open-nvr)
+- **项目语言**: Python
+- **星标数量**: ⭐ 300
+- **核心概述**: 适用于您已有相机的开放视觉人工智能平台。像 NVR 一样进行记录，通过一份开放合约运行任何 AI 模型，并发布应用程序：车牌、PPE、入侵、按描述搜索、相机代理、机器人的 ROS 2 桥接器。自托管，如果需要，可在 CPU、Intel 或 Qualcomm NPU 上进行气隙。 AGPLv3。
+- **大概是做什么的**: 将智能应用到您的摄像头所在的地方：墙壁、机器人、无人机和车辆。在您拥有的硬件上。适用于您已有相机的开放视觉人工智能平台——新功能以软件形式出现，而不是新盒子。 OpenNVR 是开源视频基础设施，适用于无法将摄像机交给供应商的组织和个人。它像任何 NVR 一样进行记录和流传输，将您选择的任何 AI 模型置于摄像机后面，提供现成的应用程序，并允许您在自己拥有的硬件上编写自己的应用程序，如果需要，可以进行气隙，并审核每个推理。板、安全套件、入侵、按描述搜索以及您今天可以在普通 CPU、英特尔显卡或高通 NPU 上与之对话的摄像头代理，机器人通过 ROS 2 读取摄像头看到的内容。 ▶ 安装演练（视频）· ⚡ 让它运行 · 🧩 编写适配器 · 📱 编写应用程序 · 🏛 政府简报 · 🔒 安全 · 💬 Discord 仪表板 · 实时视图 ·搜索·应用程序目录·车辆 (ANPR)。深色和浅色变体遵循您的 GitHub 主题。从这里开始 了解它 在此基础上构建 项目 ✨ 为什么 OpenNVR 🧭 OpenNVR 是什么 🧱 旨在
+- **有什么用**: 适合用于计算机视觉、图像处理、分类检测分割任务学习，也可以参考其中的数据处理、模型结构和实验流程。
+- **技术标签**: ai-agent, air-gapped, computer-vision, edge-ai, home-assistant, ip-camera
+
+---
+
+### 🌟 [design-ai](https://github.com/Khalidabdi1/design-ai)
+- **项目语言**: 多语言
+- **星标数量**: ⭐ 255
+- **核心概述**: AI 编码代理、AI 设计工具和受网站启发的 UI 生成的 DESIGN.md 示例。
+- **大概是做什么的**: AI 编码代理、AI 设计工具和受网站启发的 UI 生成的 DESIGN.md 示例。该存储库是从真实公共网站提取的 DESIGN.md 文件的精选库，因此 AI 代理可以生成与已知视觉风格、设计系统和交互语言相匹配的 UI。如果您正在寻找： - DESIGN.md 示例 - AI 设计系统提示 - AI 编码代理 UI 提示 - 网站设计系统 markdown 文件 - Stitch DESIGN.md 示例，此存储库正是为该工作流程而构建的。这个存储库是什么 Design AI Systems 是可重复使用的 DESIGN.md 文件的可搜索集合，适用于流行网站和产品品牌，包括 Apple、Stripe、Figma、Slack、Netflix、Uber、PayPal、Zoom、Airbnb、GitHub、Shopify、Discord、TikTok 等。每个文件的编写都是为了使 AI 模型能够理解： - 视觉主题和氛围 - 颜色和语义角色 - 排版和间距规则 - 组件模式 - 响应行为 - 提示就绪的风格指导 目标很简单：将 DESIGN.md 放入您的项目中，让 AI 代理构建感觉更接近目标的 UI
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent, ai, design
+
+---
+
+### 🌟 [lab](https://github.com/hongbo-miao/lab)
+- **项目语言**: Python
+- **星标数量**: ⭐ 303
+- **核心概述**: 促进知识共享的个人研发 (R&D) 实验室。
+- **大概是做什么的**: 促进知识共享的个人研发 (R&D) 实验室。该图说明了存储库的体系结构，该体系结构被认为过于复杂。在将任何技术引入您的项目之前，必须彻底了解与之相关的权衡。此处的图表可能需要一些时间来加载。请耐心等待。 - React - Web 框架 - Vite - JavaScript 构建工具和开发服务器 - Zustand - 状态管理 - TanStack Query - 用于获取、缓存和更新异步数据的钩子 - TanStack Router - 路由器 - shadcn/ui - UI 组件库 - Tailwind CSS - 实用优先的 CSS 框架 - Radix Primitives - 低级、无样式、可访问的 UI 原语 - @shiguredo/rnnoise-wasm - RNNoise 的 WebAssembly 构建实时浏览器音频噪声抑制 - Vitest - 单元测试、快照测试 - React 测试库 - React 组件测试 - Storybook - 视觉测试 - Chromatic - Storybook 审查 - Playwright - 端到端测试 - Lighthouse CI - 性能、可访问性、搜索引擎优化（SE）
+- **有什么用**: 适合用于计算机视觉、图像处理、分类检测分割任务学习，也可以参考其中的数据处理、模型结构和实验流程。
+- **技术标签**: aerospace, autonomy, cloud-native, computational-fluid-dynamics, computer-vision, embedded
+
+---
+
 ## 🕔 2026-12-20 17:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 194 个候选项目中筛选出 6 个未推荐过的新项目。
