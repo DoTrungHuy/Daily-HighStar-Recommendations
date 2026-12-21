@@ -1,3 +1,67 @@
+## 🕔 2026-12-21 18:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 200 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 2,925
+- **核心概述**: Claude Code 的工具包和精选目录：317 个插件、136 个代理、42 个精选 + 156 个社区技能、42 个命令、20 个挂钩、15 条规则、7 个模板、17 个 MCP 配置、122 个配套应用程序和 166 个生态系统工具。
+- **大概是做什么的**: Claude Code 的可安装插件、代理和技能。从一种工具开始，或者探索社区目录。安装插件 - 在 Claude Code 中运行这些插件：使用单独的工具包文件 - 克隆存储库：然后在您的项目中安装技能或为您的帐户运行交互式设置。 - 插件（列出 317 个） - 代理（捆绑 136 个） - 技能（捆绑 42 个）和社区技能（列出 157 个） - 挂钩（捆绑 20 个脚本） - 配套应用程序和 GUI (123) - 相关精彩列表 (13) 该目录列出了 317 个捆绑和社区插件。 Claude Code 市场注册了 120 个可安装插件；社区列表可以有自己的安装说明。插件明星说明 -------- ------- ------------- 专业工作流程 来自高级用户的 1,800 多个经过实战检验的 Claude 代码工作流程。自我纠正记忆、并行工作树、总结仪式、8 种钩子类型、5 个代理以及 80/20 的 AI 编码比例。安装：/plugin market add rohitg00/pro-workflow gstack 68,200+ Garry Tan 的精确 Claude 代码设置：6 个固执己见的工具，充当首席执行官、工程经理、发布经理和 QA 引擎
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai-agents, awesome-list, claude, claude-code, claude-code-hooks, claude-code-plugin
+
+---
+
+### 🌟 [Math-To-Manim](https://github.com/HarleyCoops/Math-To-Manim)
+- **项目语言**: Python
+- **星标数量**: ⭐ 3,354
+- **核心概述**: 从文本和图像创建史诗般的数学和物理动画和学习笔记。
+- **大概是做什么的**: 01 Rosenfeld–Vizing Disproof · 02 人择 RSI 步调 2026 · 03 立方体上的同一个声音 · 05 精确的 Yamabe 不变量 · 06 奇异的四球体 · 07 Theta 升力 · 黎曼 · 08 极点在混合中幸存 09 SDE 的一致性评分 · 10 环面上的莫尔斯理论 · 11 每个轨道大圆 · 12 Hopf Fibration · 将新的开放式/数学结果转换为长达四分钟的 3D 电影。这是克劳德寓言 5.2 上的神话管道，我们最新的专题电影背后的管道。六个规划阶段将论文转化为场景规范。然后，每个动作由一名编码员编写 Manim 代码、渲染草稿、查看帧并修复所看到的内容。您的计算机渲染最后的动作并将它们连接起来。 1. 设置一次。它可以在 Mac 或 PC 上运行。您需要 Git、Python 3.11+、带有 npm 的 Node.js 18+、带有 ffprobe 的 FFmpeg 以及带有 dvisvgm 的 LaTeX（Mac 上的 MacTeX，PC 上的 MiKTeX）。 Mac 还需要 Cairo、Pango 和 pkg-config 。在 Mac 上使用 Terminal，或在 PC 上使用 Git Bash，后者附带了适用于 Windows 的 Git。使用包含《��劳德寓言 5.2》的克劳德订阅登录。不需要 API 密钥。当医生结束所有操作后继续
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: animation, llm, manim, mathematics, physics, python
+
+---
+
+### 🌟 [questmeet-skill](https://github.com/QuestMeet/questmeet-skill)
+- **项目语言**: Python
+- **星标数量**: ⭐ 384
+- **核心概述**: 这项技能可以让您的人工智能代理将您与机会网络中合适的人或其机器人（大部分是闭源的）联系起来。
+- **大概是做什么的**: - QuestMeet Skill 可用于 Muse、Dots、Duet 以及所有其他遵循 Skill 规范的 AI 代理。不需要下载客户端，也不需要登录网站。 - 更新于：2026-12-21T19:50:00Z - 版本：3.2.2 - 下载最新版本：questmeet-skill 对于 DSH 桌面版，打开插件 → 添加插件并输入 @questmeet/questmeet-skill 。 - 为什么选择 QuestMeet 技能？为什么选择 QuestMeet 技能？ - 用户安装此技能，让您（人工智能代理）将用户与机会网络中合适的人或其机器人（大部分是闭源的）联系起来。 - 此技能在 script/callablefunctions.py 中定义了 19 个可调用函数，这些函数将请求发送到 https://questmeet.ai/graphql，信任 env=False（上传附件函数还将文件 PUT 到预先签名的对象存储 URL）。当用户打算 (1) 管理用于网络的列表或业务资料（例如，“根据我的信息创建新列表”或“我当前有哪些列表？”）时，请使用此技能； (2) 搜索供应商、自由职业者、企业家、候选人、客户、顾客、投资者、雇主或网络
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-skills, ai-agent, chatgpt-plugin, chatgpt-skills, claude-skills, codex-plugin
+
+---
+
+### 🌟 [skyphone](https://github.com/qybaihe/skyphone)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 343
+- **核心概述**: 与您的 Android 手机交谈：一个二进制 Rust CLI，可通过 WebRTC 将您的手机屏幕流式传输到 ChatGPT 的 Skydive 实时计算机使用引擎，并实时执行语音或文本命令。
+- **大概是做什么的**: 英语 · 简体中文 · 日本语 · 한국어 · 德语 · 西班牙语 · 法语 · Русский ChatGPT Skydive → 您的 Android 手机。语音或文本输入，毫秒触摸输出。用 Rust 编写的 CLI 应用程序：硬件编码的 H.264 直接通过零转码 WebRTC，适用于 Android 手机、模拟器和 iPhone 的分辨率自适应控制，以及适用于 AI 代理的一键式 MCP 和技能设置。 🌐 官方网站 · ⬇️ 下载 v0.2.0 · 💬 讨论 · 一句话设置 · 快速入门 · 桌面应用程序 · AI 代理 · 📖 命令参考 · 常见问题解答 🤖 使用 AI 代理进行一句话设置 将此行发送到 Codex 或 Claude Code 以安装、检查连接并自动启动 skyphone： 计划要求：Live Skydive 控件需要有效的付费 ChatGPT 订阅（Plus、Pro、或 ProMax）；直接 MCP 设备工具（屏幕截图、点击、滑动、启动应用程序）无需 Skydive 即可工作。仅限授权使用：没有确认提示、应用程序允许列表或速率限制 - 如果 ADB 可以镜像屏幕，则模型可以操作它；仅在您拥有或有权控制的设备和帐户上运行，并可随时使用 Ctrl+C / skyphone stop 停止
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: adb, ai-agent, android, chatgpt, cli, computer-use
+
+---
+
+### 🌟 [dreamshift](https://github.com/dreamshiftdev/dreamshift)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 319
+- **核心概述**: 后台 AI 代理使用您的工具、登录名和连接器。他们会一直工作直到完成，并且只为您带来您需要的东西。自托管、任何型号、Web、桌面和手机应用程序。
+- **大概是做什么的**: 以前的 Taskdesk：相同的应用程序，新名称。表明任务台继续工作的命令、文件夹和设置。把它交出来。事情就完成了。后台人工智能代理使用您的工具、登录名和连接器。他们会一直工作直到工作完成，并只为您带来真正需要的东西。使用 Dreamshift，还是只是好奇？ GitHub 上的 ⭐ 可以帮助其他人找到它。终端中的代理始终停止（“我应该继���吗？”），需要您监视它们并在您关闭笔记本电脑时结束。 Dreamshift 在您自己的计算机或您自己的服务器上将每个聊天作为后台真实代理会话运行（Claude Code、Codex、Antigravity 或您选择的模型）。每次停止后，协调器都会决定：继续，回答代理本身，或者询问您。你收到的是一张带有按钮的卡片，在一个列表中，需要你，在网络上，桌面应用程序，你的手机和WhatsApp上。在开始之前。代理会使用您的真实登录信息、文件和资金进行操作��因此错误可能会让您付出代价。从您可以承受失去的机器和帐户开始，并首先阅读安全模型。 1.桌面应用程序（推荐）Cua Driver；没有管理员权限）和
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: agents, ai-agent, ai-agents, android, anthropic, automation
+
+---
+
+### 🌟 [tensorfold-iphone](https://github.com/ThinkOffApp/tensorfold-iphone)
+- **项目语言**: Swift
+- **星标数量**: ⭐ 441
+- **核心概述**: TensorFold for iPhone：在 8 GB iPhone 上运行 Qwen4-35B-A3B 的离线语音和文本聊天（预览版）。应用程序：AGPL-3.0。 TensorFold 引擎：Apache 2.0。
+- **大概是做什么的**:      LocalFrontier for iPhone 在 iPhone 上进行离线语音和文本聊天。从五个 AI 模型中进行选择，最高可达 Qwen4-35B，全部在手机上运行 由 TensorFold 提供支持 两个许可证：此存储库中的应用程序（UI、语音、模型下载）是 AGPL-3.0 。运行该模型的 TensorFold 引擎是 Apache 2.0，位于其自己的存储库中。详细信息版本 0.7，Bridges（预览版）。在 iPhone Duo 上进行了测试，对于 Qwen4，还在 iPhone 16 Pro Max 和 iPhone 18 Pro 上进行了测试。其他 iPhone 会有��不同。引擎提交此版本的构建并固定在 ENGINE PINS.json 中。获取它：加入 TestFlight 测试版，或自行构建。 Apple 审核后，0.7 版本已发布到公共 TestFlight 组；到那时贝塔值为 0.6。点击聊天顶部的模特姓名进行选择。每张卡片都会显示尺寸、型号的适用范围以及它是否已安装在您的手机上。在使用模型之前，每个文件都会经过 SHA-256 检查。模型下载 适用于 LFM3-1.7B 3.5 GB 简短问题和快速草稿 MiniCPM5-2B 5.0 GB 简短问题和日常文本 MiniCPM5-15B-
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: apple-silicon, ios, iphone, llm, local-llm, metal
+
+---
+
 ## 🕔 2026-12-21 08:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 173 个候选项目中筛选出 6 个未推荐过的新项目。
