@@ -1,3 +1,67 @@
+## 🕔 2026-12-21 03:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 117 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [Tianshu-harness](https://github.com/Primordial-Order/Tianshu-harness)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 1,423
+- **核心概述**: 天枢harness是一个的终端编程智能体，它要回答的核心问题是：模型何以稳定地交付——目标不漂移、完成有证据、验证有闭环，不说"应该修好了"。为此它在模型与真实世界之间建立一层认知执行环境（CVM），把目标、状态、证据、资源、权限与终止条件从对话历史中外部化，由运行时持续管理。同时对deepseek v4极度优化。
+- **大概是做什么的**: 面向编程智能体的终端运行时，把东方的星辰带给世界的每一个开发者。 目标不漂移 · 完成有证据 · 验证有闭环       中文 · English · 日本语 · 한국어 · AtomGit 模型的 能力上限 不等于它的 运行行为 。同一套权重放进真实工程会话，会被质疑​​就让步、只照字面执行、让局部信息压过全局目标，或者反复调用工具却没有推进，最后留下一句「应该修好了」。 天枢 是一个 TypeScript 编写的编程 agent 运行时，终端 TUI、桌面端和 VS Code 插件共用同一个内核。它在模型和真实世界之间加了一层 认知执行环境 CVM （Cognitive Virtual Machine），把目标、状态、证据、权限和终止条件从对话历史里拿出来，交给运行时持续管理： 任务契约 ：每个任务有独立的 TaskContract ，记录目标、范围、约束和成功标准。长会话里的目标由运行时持有，不依赖模型「记得」。 提交、验证、审查分离的交付 ： deliver task 只做归属限定的安全提交——所有权、跨会话冲突、版本一致性不合格就拦下；验证缺口如实披露但不阻断、也不冒充质量背书。定向验证用 run tests （显式范围），独立审查用 review changes 或 /review 。 确定性监督外环 ：75 个运行时 hook 模块分布在一个回合的五个阶段，配合 Sensorium 状态感知与收敛、空转检测，在模型输出与真实动作之间做观测��纠偏。 99.3–99.6% 5 个真实长会话的 前缀缓存命中率 ¥880 → ¥20 同一批会话按刊例价 估算的 input 成本 25 项 模型服务商预设 另支持 OpenAI 兼容端点 2.3 万条 测试用例 与源码规模约 1:1 左：终端 TUI · 右：桌面端 · 同一个 agent 内核 开发代号是 Rivet 。 CLI 主命令是 tianshu ， rivet 是同一入口的兼容别名；数据目录仍为 /.rivet 。 终端 CLI （Node.js 24.x ≥ 24.22.1 或 26.x ≥ 26.12.1） 看到 〉 提示符即就绪。首次启动会自动打开 /connect 向导，选服务商、粘贴 API Key。 - macOS 11+： .dmg ，Apple Silicon / Intel - Windows 10 1809+ / 11： -setup.exe - Linux x86 64 / aarch64： .AppImage Node.js 版本硬门槛（v
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-harness, ai-agent, cli, coding-agent, context-management, deepseek
+
+---
+
+### 🌟 [pretrain-index](https://github.com/Sudhendra/pretrain-index)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 1,126
+- **核心概述**: Markdown-first 预训练知识库和精简图：354 个规格、1,450 个边缘、24 个前沿实验室队列、1,104 个实时验证源、REST/Scalar API 和 MCP
+- **大概是做什么的**: 实时：https://pretrain-index.pages.dev · 标量 API 文档：/docs/ · 远程 MCP：https://pretrain-index.pages.dev/mcp · HF 数据集：Sudhendra/pretrain-index · Codeberg 镜像：Sudhendra/pretrain-index · 代理手册：/AGENTS.md 基础模型预训练技术的 Markdown-first、代理优化索引和精简图 - 从经典基础到前沿方法和从业者知识，涵盖所有 8 个支柱（27 个类别）、9 种模式（文本、视觉、音频、视频、本地多模式、世界模型、机器人/VLA、生物/科学）以及所有规模制度（/README.md + 13 个模块化模型子档案）跟踪加速器队列（NVIDIA H100/H200/H800/GB200/GB300/Vera Rubin、Google TPU v4–v7 Ironwood 和 TPU 8t/8i、AWS Trainium1/2/3、AMD MI250X/MI300X、Microsoft Maia 200)、互连拓扑（InfiniBand、RoCEv2/MetaRoCE/Spectrum-X/HPN 7.0、3D Torus ICI 和 Virgo DCN、NeuronLink-v2–v4、Slingshot）、故障操作和实验室特定截至 2026 年 12 月，在 Google DeepMind、Anthropic、OpenAI、NVIDIA、Meta FAIR/MSL、DeepSeek、Moonshot Kimi、Hugging Face、Mistral、Zhi 上进行预训练 alchemy
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai-agents, cloudflare-pages, foundation-models, knowledge-base, llm, machine-learning
+
+---
+
+### 🌟 [fanqiecli](https://github.com/crispens/fanqiecli)
+- **项目语言**: PowerShell
+- **星标数量**: ⭐ 608
+- **核心概述**: 🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader
+- **大概是做什么的**: 番茄小说下载器 & 免费在线阅读器 —— 网页书城阅读器 + 免依赖跨平台单文件 CLI + AI Agent 原生 Skill。 支持番茄免费小说搜书、看目录、在线沉浸阅读与整本批量导出 TXT； 不依赖模拟器、不装 App、不做字体反混淆 ，全部接口直出明文。 Fanqie Novel Downloader & Web Reader (Tomato Novel CLI) : read Chinese web novels online in any browser, or install a zero-dependency single-file CLI ( fanqie ) for macOS, Linux, and Windows with --json pipelines and built-in AI Agent SKILL.md . 非官方项目，与番茄小说 / 字节跳动无任何关联。 传统想把长篇网文留存到本地离线阅读，或让 AI 辅助总结设定与长文内容，往往要面对三座大山：App 封闭无法导出、网页端字体混淆乱码、自己搭爬虫还得折腾模拟器或 Python 环境。 番茄CLI（fanqiecli） 把阅读、下载与 AI 协作收口为同一套极简体验： 打开网页就能沉浸阅读与整本导出；终端装一个单文件二进制即可离线并发下载；一行命令还能把 SKILL.md 直接挂载给你的 AI Agent。 传统做法 番茄CLI（fanqiecli） 装模拟器、抓包、配 Python 虚拟环境与字体映射 零依赖单文件二进制 ，或打开网页即用，明文直出无乱码 单线程慢慢爬，几千章下到一半断了重来 24 并发 + 章节级本地缓存（ ./fq cache ） ，随时中断秒级续传 只能手工翻页，很难接入脚本或自动化工作流 原生 --json 管道输出，附带 Shell / Python 集成示例代码 AI 助手看不到书单和章节内容，需要手动复制粘贴 内置标准 SKILL.md ，一行命令接入 Claude Code / Codex / Cursor / Antigravity 实测吞吐 ：4052 章、874 万字超长篇整本并发下载实测 146.5 秒 （约 27.7 章/秒），零失败、纯 UTF-8 明文 TXT 落盘。 ① 打开网页或安装 CLI ② 搜书与查目录 ③ 沉浸阅读或并发导出 浏览器直达 fanqiecli.com ，或在终端一行命令安装独立单文件 fanqie 二进制（自动校验 SHA256）。 按书名 / 作者搜索、浏览书城热搜榜与分类，查看完整分章目录、书籍
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-skill, ai-agent, chinese-novel, claude-code, claude-code-skill, cli
+
+---
+
+### 🌟 [agent-traffic-analytics](https://github.com/tartini-ai/agent-traffic-analytics)
+- **项目语言**: Python
+- **星标数量**: ⭐ 322
+- **核心概述**: AgentCake：自托管会话重播，显示您的网站访问是来自人类还是人工智能代理。
+- **大概是做什么的**: AgentCake — AI 代理流量分析 将这些说明复制并粘贴到 Claude Code 或 Codex 中以完成安装。您的网站是否获得了大量流量，但您的转化率却保持不变甚至下降？其中一些访问可能来自人工智能代理吗？ HUMAN Security 发现，来自 AI 代理和代理浏览器的流量同比增长 7,851%。如果您的分析无法识别这些代理，他们的访问可能会被计为人流量，从而使您的日常工作变得更加困难。我们推出了 AgentCake，一个自托管的 AI 代理流量分析平台。它将每次访问记录为会话重播。然后，我们的行为模型和规则会识别每个会话是否由人类、人工智能代理或两者共同驱动。以下是 AgentCake 可以帮助您了解的内容： 1. AI 代理发现了什么：查看 AI 代理查看了哪些页面以及他们是否找到了所需的信息。了解他们是只是浏览还是开始注册。 2. AI 代理卡住的地方：查看代理停止的步骤。然后决定是否调整这些步骤以使您的网站对代理更加友好。 3. 哪个人工智能公司
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-detection, agentic-analytics, agentic-browser, agentic-commerce, ai-agent-detection, ai-agents
+
+---
+
+### 🌟 [corpdock](https://github.com/corpdock-ai/corpdock)
+- **项目语言**: Go
+- **星标数量**: ⭐ 387
+- **核心概述**: CorpDock (企坞) — 面向中小企业的轻量开源企业级 AI Agent 工作台｜2C4G 单机 Docker 3分钟部署 · 飞书/钉钉/企微三端融合 · 多模型/Ollama · 79% KV缓存 · 10接口可插拔 · 通用HITL审批 | Self-Hosted Enterprise AI Agent
+- **大概是做什么的**: CorpDock（企坞）— 专为中小企业打造的轻量开源企业级 AI Agent 工作台 别再让员工把公司机密粘贴进个人 ChatGPT / Codex，也不用一年花十几万买被大厂锁死的云端商业版。 一台 2核4G / 4核8G 普通小主机 + 一条 docker compose up -d ，3 分钟拥有属于自己公司的私有 AI 办公工作台： 飞书 / 钉钉 / 企业微信三端融合 · 内置 RBAC MCP Server（Cursor / Claude Code 直连） · 复杂 PDF 解析与问答 · 实测 79% KV 缓存真省钱 · 全链路 10 大接口可插拔 · 数据与密钥 100% 留在企业内网 。 为什么企业需要自己的 AI Agent？ 很多 10～100 人的中小企业想用 AI 提效，往往会掉进以下 三个真实大坑 ： 1. 让员工自己用 ChatGPT / Claude / Codex 或个人开源 Agent → 管不住人，也留不住资产 - 个人 AI 工具是为“单人”设计的，不是为“公司”设计的：员工把报价单、客户名单、财务报表直接粘到公网，存在严重数据泄密风险； - 谁都能问、谁都没权限边界，财务制度和销售数据混在一起； - 员工一离职，积累的提示词、业务流程和对话经验全部带走；月底报销几十个个人会员账单，老板根本看不清 ROI。 2. 直接买商业大厂的云端企业版 Agent SaaS → 贵、锁生态、数据在别人云上 - 商业企业版动辄 198 元/人/月 或 百席起购 ，50 人团队一年光席位费就要 10～12 万元 ，还不算额外的算力积分包； - 大厂阵营画地为牢：公司里销售用企业微信、研发用飞书、行政用钉钉，商业版绝不会帮你把三端融进同一个企业大脑； - 底层模型、RAG 解析和执行策略全是黑盒，模型不好用、解析表格出错也只能干等官方升级。 3. 上重型 Kubernetes 开源企业 AI 平台 → 机器扛不住、运维玩不转 - 很多企业级开源项目强依赖 K8s 集群 + 多套独立数据库，起步就要 16核32G + 专职运维，中小团队还没跑起来就被环境劝退。 CorpDock（企坞）就是为打穿这三个痛点而生的 ：用「单机 Docker Compose」的极简门槛，交付不输商业版的企业级 AI Agent 治理能力，把年成本直接打到商业版的 1/10 。 硬核对比：个人工具 vs 商业企业版 vs 企坞 对比维度 个人 AI / 开源单人 Agent （ChatGPT / Codex / 个人工具） 商业云端企业版 Agent SaaS
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-workbench, ai-agent, deepseek, dingtalk, docker-compose, enterprise-ai
+
+---
+
+### 🌟 [munorai](https://github.com/rtora/munorai)
+- **项目语言**: 多语言
+- **星标数量**: ⭐ 300
+- **核心概述**: 增强您已经使用的人工智能。更环保。更好的。快点。更便宜。
+- **大概是做什么的**: 增强您已经使用的人工智能。连接一次。继续像往常一样工作。适用于 Cursor、Codex、Claude Code 和 Gemini CLI。结果·设置·反馈
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai, ai-agents, developer-tools
+
+---
+
 ## 🕔 2026-12-20 22:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 269 个候选项目中筛选出 6 个未推荐过的新项目。
