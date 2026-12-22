@@ -1,3 +1,67 @@
+## 🕔 2026-12-22 09:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 291 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [hugging-infra](https://github.com/datawhalechina/hugging-infra)
+- **项目语言**: Jupyter Notebook
+- **星标数量**: ⭐ 879
+- **核心概述**: Hands-on LLM algorithms and systems with PyTorch, Triton & CUDA.《Hugging-Infra 模型之下》：模型架构与训练、后训练、推理加速、性能与算子优化，配套 Notebook 练习、答案解析、测试与实验。
+- **大概是做什么的**: 模型之下 hugging-infra 模型表现背后，训练怎么发生、推理如何运行、性能为什么受限、显存如何优化。 在线阅读 / Read Online · 按 Part 学习 / Learn by Part · 按方向学习 / Learn by Topic 中文版 (Chinese) English Version 「模型之下」讲解大模型如何训练、如何推理，以及计算、显存和通信如何影响性能。教程提供可运行的 Notebook、练习和参考答案，你可以从模型架构、训练、推理或算子问题切入，用实验验证自己的判断。 00 · Python、PyTorch 与实验基础 刚开始用 Python 或 PyTorch 张量、自动求导、训练循环和调试 01 · 硬件、数学与系统 想弄清 GPU、显存或多卡通信的限制 数值精度、GPU 内存层级、访存和通信 02 · PyTorch 算法实战 会用 PyTorch，想动手理解大模型 用 Notebook 实现模型组件，验证训练、推理和量化机制 03 · Triton 算子开发 想自己实现和测量 GPU 算子 用 Triton 处理数据布局、算子融合和调优 04 · CUDA C++ 与系统优化 想深入 CUDA 执行、显存管理或多卡训练 CUDA 编程、运行时、性能分析和分布式训练系统 05 · 综合项目与决策收口 有具体的模型、服务或性能问题，想做完整实验 在固定条件下验证效果、比较方案并作出决策 按你想解决的问题选一条路线。每条导读会串起相关的 Part 小节、Notebook 和项目，并给出推荐起点。量化、并行、数据工程和部署等方向见完整专题总览。 ���型架构与训练 想弄清模型如何产生预测、损失如何变成梯度 跟踪解码器的前向计算，核对梯度、参数更新和训练状态 后训练优化 想改善已有模型在目标任务上的表现 选择监督、偏好或奖励信号，按需用 LoRA 控制参数更新范围，再做独立评测 推理优化 想弄清生成为什么慢、缓存为什么增长或请求为什么排队 追踪预填充和逐词元解码，理解 KV Cache 的分配与复用、连续批处理与请求调度 性能优化 已观察到延迟、吞吐或显存问题，想确认瓶颈 在固定负载下建立基线，从执行轨迹和显存记录定位瓶颈，对改动前后做配对复测 算子优化 已定位到某个算子或一段计算，想验证改写收益 从布局与访存分析入手，比较图融合和 Triton／CUDA 实现，核对数值正确性和完整调用收益 运行 Notebook 前可先看使用指南。在本地启动 CPU 练习： GPU、推理服务和多卡实验的安装与预检见使用指南。 - 使用指南——选
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: cuda, gpu-programming, inference-optimization, jupyter-notebook, kernel-optimization, large-language-models
+
+---
+
+### 🌟 [openriti](https://github.com/openriti-platform/openriti)
+- **项目语言**: Go
+- **星标数量**: ⭐ 2,071
+- **核心概述**: OpenRiti（以前称为 OpenChoreo）是 Kubernetes 的内部开发者平台
+- **大概是做什么的**: OpenChoreo 现在更名为 OpenRiti。该代码位于 openriti 平台 GitHub 组织中。运行 OpenChoreo v1.3 或更早版本的现有安装将继续工作。 （以前称为 OpenChoreo）OpenRiti 是一个开源、可自托管的内部开发人员平台，可在 Kubernetes 上运行您的应用程序、基础设施资源和 AI 代理 包括电池，但可交换：CI/CD、GitOps、可观察性、身份、审计日志、交付和成本洞察等，可替换为您已使用的工具 一个控制平面，多个接口：跨 Backstage 开发人员门户、CLI、API 和 MCP 服务器提供一致的体验，所有这些都具有访问控制 开发人员抽象和平台构建块：Kubernetes无需开发人员的认知负担，为平台工程师构建自己的黄金道路构建块 从头开始为人类和代理而构建：与您的团队在同一护栏内工作的人工智能代理，以及用于日常操作的内置平台代理 OpenRiti 是一个 CNCF 沙盒项目 Kubernetes 为您提供强大的原语，例如命名空间、部署、
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, ci-cd, cncf, developer-platform, devops, gitops
+
+---
+
+### 🌟 [go-anything](https://github.com/boracomet/go-anything)
+- **项目语言**: Go
+- **星标数量**: ⭐ 533
+- **核心概述**: 用 Go 一点一点重写你的应用程序，每一步都与原始版本进行检查。适用于 TypeScript、JavaScript、Python、Rust、Ruby、Java、C、PHP、C#、Kotlin、PowerShell 和 Swift。
+- **大概是做什么的**: 将您的应用程序迁移到 Go，并检查它的行为是否仍然相同。 “在大门通过之前，你不能通过。” Gondalf the Gopher 文档：docs/how-it-works.md · 路线图：ROADMAP.md · 更改：CHANGELOG.md Türkçe · Deutsch · Español · Français · Português · Italiano · Nederlands · Polski · Русский · Українська · ??? हिन्दी · 日本语 · 한국어 · 简体中文 Erkam Yaman 的 rust-anything 的 Go 端口。新内容：Laravel → Laravel Go。将 Laravel 应用程序逐条移动到官方 Laravel Go 框架，每个响应都会根据正在运行的 PHP 应用程序进行检查。请参阅 Laravel → Laravel Go。 Go Anything 正在建设中。本自述文件描述了整个设计； docs/STATUS.md 说明今天运行哪些命令。将其粘贴到您的编码代理中：或者自己安装它，然后运行 ​​go-anything setup（将其添加到 Claude Code、Codex、Cursor、Gemini CLI、OpenCode 和 VS Code）和 go-anything doctor（检查您最初需要的运行时，以及每个的修复程序）。发布页面包含适用于 macOS（arm64、x64）、Linux（arm64、x64、glibc 2.35+）和 Windows（x64）的二进制文件、.deb 和 .rpm 包以及 SHA256SUMS。与 Nix 一起：nix 运行 githu
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-skills, claude-code, cli, code-migration, codex, ffi
+
+---
+
+### 🌟 [GMSSH](https://github.com/GMSSH/GMSSH)
+- **项目语言**: Python
+- **星标数量**: ⭐ 840
+- **核心概述**: No Panel to Install. Just SSH. Visual Linux server desktop over SSH with Private Deployment support | 极目Linux桌面（GMSSH）— 无需安装面板，通过 SSH 直连的桌面化 Linux 运维工具，支持私有部署
+- **大概是做什么的**: GMSSH — 无需安装面板。只需 SSH。 GMSSH 是一个可视化 Linux 服务器管理工​​作台，开创了无面板桌面 SSH 架构（研发于 2024 年开始，于 2025 年 6 月首次公开发布）。它直接通过标准 SSH 提供 Windows/macOS 风格的桌面 UI — 无需在目标服务器上安装繁重的 Web 面板，也无需打开额外的公共管理端口。高速文件传输、终端、内置浏览器和 CLI-First 微应用程序（可由 GMAI 本地调用）都通过加密的 SSH 内联网隧道转发到轻量级仅环回本地代理 (GA) 运行，可从 PC 客户端、Web 版本或您自己网络内的自托管私有部署进行访问。存储库范围：此存储库托管开源 GMSSH 开发人员生态系统 - 应用程序 SDK（Python / Go / 前端）、gmcli 脚手架、应用程序中心索引和示例应用程序。 GMSSH 桌面客户端本身是闭源的；从 gmssh.com 下载。官方链接：网站·下载客户端·启动Web应用·文档·GM WAF·GM VM·问题·安全核心架构免面板SSH隧道（pi
+- **有什么用**: 适合学习 MCP / 工具调用 / 上下文扩展相关生态，也可以作为 AI 工具接入的参考项目。
+- **技术标签**: ai-ops, desktop, developer-tools, devops, linux, linux-desktop
+
+---
+
+### 🌟 [mesh-repair-mcp](https://github.com/alphadl/mesh-repair-mcp)
+- **项目语言**: Python
+- **星标数量**: ⭐ 177
+- **核心概述**: 使用本地 MCP 服务器、CLI 或 Python 验证 CAD 导出并修复 3D 网格。检查 STL 几何形状和尺寸，预览副本上的修复，并重新检查导出的文件。支持 Blender 和 OBJ 工作流程。
+- **大概是做什么的**: 检查 CAD 导出、修复副本并验证代理提供的文件。在本地与 Codex、Claude、Cursor 和其他 MCP 客户端合作。两个洞都通过了。板子为什么会失效？将每个孔向外移动 0.04 毫米。两个中心都在公差范围内，但间距达到 40.08 毫米，超出了 40.05 毫米的限制。观看 SolidCraft 重播 · 中文交互示例 · 在 CI 中检查 STL 在浏览器中尝试 STL · 免安装试用 · 比较 6 个 CAD 导出 · 30 例基准 设置自动修复 · 中文安装与验收 · 验证导出 · 阻止导出 在您的项目中尝试两个示例零件。问你的助理一次。根据drawing.json 修复bracket.stl，保留原始文件并给我视觉报告和任何经过验证的副本。自动模式会删除重复的面并纠正缠绕，然后重新打开保存的文件。超出公差的孔会阻碍交货。检查报告中的测量误差并更正 CAD 源。要在没有助手的情况下尝试，请在解压缩的示例文件夹中运行此 uv 命令。打开括号-review/report.html 查看之前和之后的视图。该文件夹还包含report.json和经过验证的repa
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: 3d-modeling, 3d-printing, ai-agents, blender, build123d, cad
+
+---
+
+### 🌟 [orca](https://github.com/VirtusLab/orca)
+- **项目语言**: Scala
+- **星标数量**: ⭐ 213
+- **核心概述**: 确定性、人工智能驱动的开发流程。
+- **大概是做什么的**: 确定性、人工智能驱动的开发流程。 Orca 允许您以编程方式定义 AI 代理执行编码的软件开发工作流程。如果您希望人工智能生成的代码始终由其他代理审查，请不要试图强迫代理；只需在代码中表达该要求即可。不要在格式化、提交或创建 PR 上浪费令牌 - 所有这些都可以通过普通脚本来处理。 Orca 附带了 orca cli 和一项技能，可以由人类交互使用，也可以由人类和特工等无头使用。许多内置流程，例如实现计划-实施-审查循环，允许您开始使用 Orca Orca 流程脚本是用 Scala 编写的，并且可以通过 scala-cli 使用单个命令运行，scala-cli 由 orca 安装程序安装。不需要其他依赖项 - 一切都会自动引导。 Scala 3 看起来像 Python，但有类型 - 因此如果您的流程脚本有任何问题，您可以获得快速反馈。 Orca 的开发流程是可恢复的，因此如果工作因任何原因在流程中中断，可以从上次提交继续
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent, ai, coding, harness, sdlc, workflow
+
+---
+
 ## 🕔 2026-12-21 23:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 280 个候选项目中筛选出 6 个未推荐过的新项目。
