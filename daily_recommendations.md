@@ -1,3 +1,67 @@
+## 🕔 2026-12-22 19:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 152 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [virtuoso-bridge-lite](https://github.com/Arcadia-1/virtuoso-bridge-lite)
+- **项目语言**: Python
+- **星标数量**: ⭐ 1,303
+- **核心概述**: 让 AI 代理通过 Python、SKILL、CLI 或 MCP 在本地或通过 SSH 驱动 Cadence Virtuoso 和 Spectre。
+- **大概是做什么的**: virtuoso-bridge.tokenzhang.com  ·  指南 让 AI 代理从 Python、SKILL 或命令行在本地或远程服务器上驱动 Cadence Virtuoso 和 Spectre。设置、配置、CLI 参考和架构都在指南中。编码代理以 AGENTS.md 开头。自动会话是可选的：设置 VB AUTO SESSIONS=1 和可选的 VB REMOTE WORK DIR=/projects/example 以使用操作系统分配的端口发现已注册的守护程序。仅工作目录就保留了传统的固定端口模式。如果您在学术工作中使用 virtuoso-bridge，请注明：作者单位：清华��学（张志帅现就职于苏黎世联邦理工学院）。联系方式：arcadia16zzs@gmail.com 个人主页：tokenzhang.com
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, analog-design, cadence-virtuoso, eda, integrated-circuits, mcp
+
+---
+
+### 🌟 [shift](https://github.com/chen9965/shift)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 1,404
+- **核心概述**: 开源编码代理工具。并行运行竞争补丁、独立设计测试并比较 Git 工作树中的差异。 CLI、MCP 服务器、Web 和桌面。
+- **大概是做什么的**: Shift · 一个错误、竞争性补丁、独立测试。适用于 Claude Code、Codex、终端或本地工作区的开源编码代理工具。 English · 简体中文 · 快速入门 · 架构 · 技能市场 · 基准 缓存设置为零，重启后将变为 60 秒。两个补丁通过了通常的情况。一个使用 ttl 60 ，另一个使用 ttl ?? 60.仅根据合同编写的测试将它们分开：显式零必须保持零。快速��技场在侦察后为一名模特提供三项并行工作。两名工人独立进行修复。第三种设计根据要求进行检查，而没有看到任何补丁。法官比较差异并测试证据。缓存示例是说明性的。请参阅任务分类帐以了解记录的案例。历史基准 · DeepSeek V4.1 Flash 1017 在 SWE-bench Pro V2 HARD-51 上解决了 48/51 任务。每次尝试平均获得 OpenCode Go 津贴 0.38 美元，或者按照当时使用的 API 标价计算 0.64 美元。该子集尚未在 v0.4.0 上重新运行。检查分类账和成本。 v0.4.0 · 恢复中断的 Arena 运行 · 检查候选人检查 · 读取调度程序 W
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: agent-harness, ai-agents, claude-code, codex, coding-agent, deepseek
+
+---
+
+### 🌟 [lumreels](https://github.com/lumtekvn/lumreels)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 981
+- **核心概述**: 160 多种风格的文本到垂直视频：AI 对每个场景进行编码 (HTML/SVG/WebGL)，渲染带有音乐和英语/越南语语音的 9:16 MP4。编辑您自己的素材、自动幕后花絮、长视频到卷轴。适用于 AI 代理的 MCP、CLI 和 REST。
+- **大概是做什么的**: Chinese · Tiếng Việt LumReels 将一段文本转换为 160 多种风格之一的视频：AI 为您的文字编码一个全新的动画场景，并将其渲染为 MP4（垂直 9:16 或 16:9、4:3、3:4），并带有音乐和画外音。黑洞·十种材料·Risograph海报·珍珠质沙漠·PS1低多边形游戏·长时间曝光光迹-无版权声明的音乐。每个视频都会在您的计算机上合成 8 种音乐风格和 30 种音效：无需许可，无需下载。 - 在您的计算机上运行的声音。英语 (Kokoro) 和越南语 (VieNeu) 配音是在您的计算机上生成的，而不是由云服务生成的； edge-tts（在线）只是一个后备方案。 - 一键安装。在 macOS / Linux 上一行，在 Windows 上双击一键。 - 本地人工智能模型（如果您需要的话）。 Ollama 或 LM Studio 可以与 Claude、OpenRouter、DeepSeek 和 Gemini 一起编写场景，而不是付费 API。 - 长视频到卷轴。加入长达 4 小时的播客或直播，即可获得独立的评分剪辑。 - 在您的编码代理内部工作。 Claude Code、Codex CLI 和 Gem 的插件
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai-agents, ai-video, claude, claude-code, faceless-video, hyperframes
+
+---
+
+### 🌟 [codex-pacer](https://github.com/RyanZhangNTU/codex-pacer)
+- **项目语言**: Swift
+- **星标数量**: ⭐ 687
+- **核心概述**: AI 编码的完美伴侣。不再盯着“思考……”或切换窗口来看看它走了多远。 Pacer 会密切关注您的每项任务，以便您保持专注并完成更多工作。
+- **大概是做什么的**: AI 编码的完美伴侣。不再盯着“思考……”或切换窗口来看看它走了多远。 Pacer 会密切关注您的每项任务，以便您保持专注并完成更多工作。功能 · 支持的代理 · 安装 · 用户指南 · 社区 · 简体中文 不要再盯着“思考...”，如果您的代理只说“思考...”，Pacer 会告诉您已完成 78%，并实时更新。 - 戒指是进步。您的代理会报告您的请求已完成多少，环填充率接近 100%。一看就知道是等待还是去做其他事情。 - 图标是步骤。思考、运行工具或撰写回复。 - 完成后进行检查，需要时显示琥珀色。 - 几个任务？数字是有多少人正在跑步，环是他们的平均进度。请参阅上下文填充。每个任务图标内的圆圈会随着对话使用其上下文而填充，并在代理压缩它时显示。流畅的动画，清晰的警报当任务完成或需要您时，警报会滑入菜单栏下方。单击它可直接返回该对话。不再需要每个年龄段切换窗户
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, claude-code, codex, deepseek-harness, developer-tools, dynamic-island
+
+---
+
+### 🌟 [ai-draw](https://github.com/bugkeep/ai-draw)
+- **项目语言**: Python
+- **星标数量**: ⭐ 994
+- **核心概述**: 通过对话创建和编辑绘图。
+- **大概是做什么的**: 描述一幅图画。在聊天中完善它。在同一个 Excalidraw 画布上手动编辑它。 ai-draw 是一个自托管的绘图应用程序。要求提供流程图，将一个框拖到位，然后要求代理添加反馈循环。标签、箭头和笔划保持可编辑。每个画布都有自己的对话和撤消历史记录。不用模型也可以尝试一下。使用 GitHub 的下载原始文件按钮下载咖啡馆场景。在 Excalidraw 中打开文件，然后双击任一 CAFE 标志将其重命名。查看原图 展开录音或使用下面的 MP4 链接。这些视频跳过了等待时间并加快了部分绘图过程。月光灯塔 · 在聊天中完善插图 https://github.com/user-attachments/assets/7714f650-9fae-4703-bc8d-e0e7c9602668 研究流程图 · 添加分支和反馈循环https://github.com/user-attachments/assets/d940e09e-315d-4c90-b445-78f5c335a306 完整视频 · PNG · SVG 窗台上的向日葵 · 手工完成草图https://github.com/user-attachments/assets/a49c6592-7d0c-42b2-9ead-c513bdab30bf 使用 Python 3.11+ 、 Node.js 20.19+ 和一个模型
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, ai-drawing, diagramming, drawing-tools, excalidraw, flowchart
+
+---
+
+### 🌟 [Writ](https://github.com/infinri/Writ)
+- **项目语言**: Python
+- **星标数量**: ⭐ 338
+- **核心概述**: Claude Code 的治理运行时。在工具时强制执行工作流关口，提供与工作相关的工程规则，并保留跨会话的决策来源。
+- **大概是做什么的**: Writ V2 Core · 实验性 Writ Core 在租户和项目中运行已签名的声明性包。包定义任务、工作流和工件模式。核心验证发布和选择、授权检索并记录结果。开发自定义包 从 Linux x86-64 源快速入门开始。它将本机服务和管理客户端构建到用户拥有的前缀中。添加 --workshop 以安装示例 CLI 和一次性签名工具。 1. 将博物馆目录示例复制到您自己的目录中。编辑manifest.json中的任务类型和工作流ID以及artifact.schema.json中相应的工件约束。示例包 2. 使用 Workshop 的注册命令和新的状态目录。它发布架构、签署包、安装其不可变版本并启用它。该研讨会提供测试命名空间、范围身份和固定时钟。创作指南 3. 针对您选择的文档运行工作流程。使用相同的包版本和运行 ID 读取带有结果的收据。匹配的证据显示为摘要。重试相同的请求
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-governance, agent-tools, ai-agents, ai-coding, ai-governance, claude-code
+
+---
+
 ## 🕔 2026-12-22 09:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 291 个候选项目中筛选出 6 个未推荐过的新项目。
