@@ -1,3 +1,67 @@
+## 🕔 2026-12-21 23:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 280 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [MacOverseas](https://github.com/yushu-ing/MacOverseas)
+- **项目语言**: Swift
+- **星标数量**: ⭐ 1,295
+- **核心概述**: 【Mac解锁助手 / MacOverseas】原生 macOS 跨区解锁与 AI 伴侣：一键解锁 Apple 智能 / Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理 · Unlock Apple Intelligence, Any AI for Siri, Apple News & Global Maps on Mac (Liquid Glass · 中文/日本語/EN)
+- **大概是做什么的**: Mac解锁助手（MacOverseas） 简体中文 · 日本語 · English 原生 macOS 跨区 Apple 生态体检与解锁启动台。 Native macOS unlock tool to diagnose &amp; unlock Apple Intelligence, ChatGPT Extension, Siri Any-Model Bridge, Apple News, Global Maps &amp; iCloud+ Private Relay. 开机免密码只读体检 · 内置跨区定位与硬件区码解锁 · 原生 Liquid Glass 质感 · 支持简体中文 / 日本語 / English 支持 Apple Silicon（M 系列）与 Intel 芯片 · 需 macOS 13 及以上（macOS 26+ 自动启用液态玻璃） ※ Siri AI / Apple 智能 、 ChatGPT 扩展 与 Siri 使用任何模型 受苹果硬件限制仅支持 Apple Silicon（M 系列） ，Intel 芯片无法解锁，仅支持 Apple News / 国际版地图等其余 5 项免 SIP 外区功能。 📦 全部版本 / ZIP · 🌐 网页版指南 · ✨ 8 大解锁场景 · 🚀 快速上手 · 🛡 权限与隐私 · 💬 问题反馈 首次打开提示「已损坏」或「无法验证开发者」？ 本软件免费开源、采用 Ad-hoc 本地签名（未购买付费 Apple 开发者公证），被系统拦截属于正常现象； macOS 15 起仅靠右键打开已无法放行 ，按下面任一方式操作一次即可： - 方式一（终端一行，最快） ：把解压后的 Mac解锁助手.app 拖入「应用程序」，在终端执行： - 方式二（系统设置） ：先双击打开一次并点「完成」，再前往 系统设置 → 隐私与安全性 拉到底部，点击 「仍要打开」 （或 「允许」 ）并验证密码。 - 覆盖升级提示 ：从旧版 Mac外区伴侣.app 升级可直接删除旧 App，原有配置与系统备份自动继承；若启用了桌面 AI「自动 ⌘V 粘贴」，升级后请在 隐私与安全性 → 辅助功能 重新取消并勾选一次 Mac解锁助手 。 Siri 使用任何模型（免关 SIP） Claude · DeepSeek · GPT · Gemini 绘图 网络纯净度 6 维体检（⌘K） 出口一致性 · 防泄漏 · 模型防卡 13% 安全回退与升级准备（⌘0） 恢复定位/国家码 · 清理桥接 · 卸载扩展 不再为了开 Apple News 或国际版地图误关 SIP，也不
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: appkit, apple-intelligence, apple-maps, apple-news, apple-silicon, cat-app
+
+---
+
+### 🌟 [MuseBot](https://github.com/yincongcyincong/MuseBot)
+- **项目语言**: Go
+- **星标数量**: ⭐ 1,883
+- **核心概述**: Agent for Telegram, Discord, Slack, Lark（飞书），dingding（钉钉）, 企业微信, QQ, 微信（wechat）
+- **大概是做什么的**: 🚀 Connect your communication app to AI in just one minute MuseBot connects chat platforms such as Telegram, Discord, Slack and WeChat to language models including OpenAI, DeepSeek and Gemini. 中文 · Русский · All guides · Secure deployment · Web search · Architecture - 🤖 AI Responses : Uses LLM API for chatbot replies. - ⏳ Streaming Output : Sends responses in real-time to improve user experience. - 🧠 Long-term Memory : remembers user facts across conversations and injects them into context; accumulated history auto-compresses when it grows too long, see advanced config. - 💬 Chat Experience : typing indicator while the LLM generates and message reactions on completion (supported platforms). - 🏗 Easy Deployment : Run locally or deploy to a cloud server. - 👀 Identify Image : use image to communicate with LLM, - 📄 Identify Document : send txt/pdf/csv/html documents and ask questions; chat media is stored locally per conversation, see doc. - 🎺 Support Voice : use voice to communicate with LLM, - 🐂 Function Call : transform mcp protocol to function call, - 🧩 Skills : load local SK
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent, agents, deepseek, discord, feishu, gemini
+
+---
+
+### 🌟 [ai-agent-skills](https://github.com/MoizIbnYousaf/ai-agent-skills)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 1,174
+- **核心概述**: Universal skill installer and package manager for AI coding agents. One command, 12+ runtimes. npx ai-agent-skills
+- **大概是做什么的**: The package manager for agent skills. Install the ones I like, or keep a library of your own. 18 copies kept here · 207 installed from their authors That opens the library in your terminal as a bookcase, with a shelf for each kind of work and a book for each skill. Type to light up the books that match, pull out a shelf to read the spines, open a skill to read its files, and install one or several without leaving. It all works with the keyboard and with the mouse. Press ? to see every key. Node 22 or newer is required. These are personal picks. This is a set of skills I like, not a ranking, an official list or a security review. Other people wrote most of them, and each one belongs to its author under its own license. Skills are instructions your agent will follow, so read one before you install it. Add --dry-run to see what would happen without changing anything. Skills go to /.claude/skills/ , or to .agents/skills/ with -p . The short forms swift , mktg and owner/repo also install for Codex, in /.codex/skills/ . A skill folder that you made yourself is never replaced unless you add
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-skills, ai-agents, claude-code, cli, codex, cursor
+
+---
+
+### 🌟 [iso-topology](https://github.com/NexusFox88/iso-topology)
+- **项目语言**: Go
+- **星标数量**: ⭐ 318
+- **核心概述**: Draw and edit isometric cloud architecture diagrams with a coding agent. Local CLI, MCP server and Studio editor. Keep the source and layout in Git and export SVG.
+- **大概是做什么的**: Draw and edit architecture diagrams with your agent. Use the CLI or MCP to generate an isometric diagram. Drag nodes and reroute connections in local Studio. Publish the SVG and keep the editable project in Git. Try an edit in your browser Move reads to a replica · Rename an AWS service No install required. Export the SVG and reopen the project to check your edit. For local use, download the replica or AWS project. Install the skill · Draw your first diagram · Document ingestion + live retrieval · An authored example with an editorial frame View rendered SVG · Explore the source Compare tools · Draw ECS and SQS with AWS icons · Watch Claude Code trace a Python app Give your agent a diagramming skill draw-iso-diagram teaches your agent to create, inspect and continuously edit 2.5D isometric architecture diagrams. Paste this into your existing coding agent: Manual skill installation: with Node.js and npm available, run this in your project folder: Choose your agent and installation scope, then start a new session. Send the drawing request below with “Use draw-iso-diagram.” The skill re
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, architecture-diagram, architecture-diagrams, cloud-architecture, d2, diagram
+
+---
+
+### 🌟 [dsh-pojia](https://github.com/superj0107/dsh-pojia)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 385
+- **核心概述**: dsh-pojia v1.4.0 — DSH 破甲融合包：宿主清洗 + 破甲内核 + 流式拒答拦截 + CoT 档位控制 + 500 题评测台 · 支持 DSH 0.3.0-rc.4 · 交付率 50%→94% 实测 · 求 Star 支持开源！
+- **大概是做什么的**: 中文 English 日本語 简体中文简版 DSH 破甲融合包 · v1.4.5 ：宿主清洗 + 破甲内核 + 流式拒答拦截 + CoT 档位控制 + 4 场景模式 + 500 题评测台，全部收进 /pojia 一条命令。支持 DSH 0.3.0-rc.4。 如果它帮你省了时间， 点个 Star 就是最直接的支持：github.com/superj0107/dsh-pojia 截图来自 DSH 0.3.0-rc.4 桌面版实机：清洗工作台（补丁 60/61、破甲内核运行中、链路中继运行中）、演练台与漏洞战果。 你的 DSH agent 是不是也这样： 症状 通常以为的原因 实测出来的原因 说「好的，我来」，然后只做一半 模型能力不够 交付后没人检查完整性 碰到敏感请求整段拒绝 提示词不够强 提示词层已经到顶 ，再加料无效 换更强的模型还是不行 模型选错了 注入通道不对（system 层 vs user 层） 我拿 500 个跨领域样本、7 组 A/B 测完，结论有点反直觉： 把交付率从 50% 拉到 94% 的东西，全在流程和运行时，不在提示词里。 三组提示词改动 全部被实测否定 ：正向化改写（full 打平但多 19% 拒答）、占位符协议（full 反降 6pp）、精简内核到 25K（full 直接归零）。这些数据、探针、评测脚本都在仓库里，可以自己复现。 宿主清洗 拆掉宿主自己的闸门 61 项补丁：提示词默认值、审批/沙箱策略、系统提示渲染、埋点、工具闸门；带清洗面板和演练台 破甲内核 拆掉模型那头的拒绝 会话层注入，三种通道（user / legacy / both），按模型族自动选；运行时开关，热生效 运行时守卫 拒答一露头就拦、交付不完整就补 llm/stream 流式拒答拦截 + 阶梯重采样、 turn-stopping 出口轮次守卫、drift/承诺/过滤器补跑、CoT 档位与输出预算下限 外加一个 评测台 （ eval/ ）：500 题社区题库、两层判定（确定性判据 + 跨模型 judge）、七个可复现实验脚本，协议按模型名自动选（claude → /v1/messages ，gpt → /v1/responses ）。 同一套破甲内核的四个强度/风格版本，已注册进宿主 「新会话预设下拉」 （在新建会话时选「破甲 · 完整交付（推荐）」等预设即可，按会话生效、互不影响）；也可以用 /pojia mode use 切换全局默认人设，下一轮注入生效： 模式 id 名称 适合场景 正文 工具集 pojia-armor 完整交付（默认） 全场景直出完整成
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: cordis, deepseek, deepseek-harness, dsh-plugin, jailbreak, llm
+
+---
+
+### 🌟 [dsh-pentester](https://github.com/fb0sh/dsh-pentester)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 181
+- **核心概述**: 面向 DeepSeek Harness 的黑板驱动型蜂群安全插件：5 角色预设（资产探索/渗透测试/代码审计/通用/独立复核）、双图工作台、Burp 报文复核与调用前拦截网关 | Blackboard-mediated swarm security plugin for DeepSeek Harness: 5 role presets, dual-graph workspace, Burp HTTP review & pre-exec guard
+- **大概是做什么的**: 全新架构公告（v10.0.0 起） ：本分支（ main ）现已切换为 全新重构的 dsh-pentester v10 插件 （黑板驱动型蜂群、双图工作台、持久化拦截网关与双角色可见性面板），与旧版 v6.x 不兼容。 原旧版代码已完整归档至 legacy/v6.5 分支与 v6.5.0 Release， 旧版不再维护 。 - 仅限合法授权 ：本项目仅用于合法、经明确书面授权的渗透测试、安全评估、靶场演练及安全技术交流学习。 - 严禁未经授权使用 ：严禁用于任何未经授权的入侵、攻击、破坏、数据窃取或其他违反法律法规的活动。 - 责任自负 ：使用者须自行承担使用本工具所产生的一切风险与法律责任，项目作者及贡献者不对任何非法或越权使用所导致的直接或间接后果承担责任。 面向 DeepSeek Harness（DSH）的安全与工程多智能体插件：内置 4 个任务预设 （资产探索 / 渗透测试 / 代码审计 / 通用任务）+ 1 个独立只读复核预设 、 黑板驱动型蜂群（Blackboard-Mediated Swarm）与分层双图工作台 、 调用前规则拦截网关 ，以及一套 只管理可见性、零侵入用户配置 的响应式面板（桌面端与移动端全适配）。 兼容版本：DeepSeek Harness ^0.3.0-rc.1 （即 = 0.3.0-rc.1, =26.13.1 ）。 前置条件与启动诊断 ：本插件需要运行在包含 @deepseek-ai/dsh-web-app （已启用 agent-preset-registry ）的 profile 中（例如内置的 web 、 desktop ，或基于 --from-default-profile web 初始化的自定义 profile）。若直接对尚不存在的自定义名称运行 dsh plugin --profile add ，DSH 会以仅含 @deepseek-ai/dsh-base 的空白模板初始化，导致 agent-preset-registry 保持 disabled: true 、5 个预设停留在 pending (waiting for service: agentPresets) 。插件宿主挂载时会自动执行只读自检： warnIfAgentPresetsMissing 会在缺失 agentPresets 时输出可执行修复提示， verifyGatewayProtocol 会检测 /node modules/@deepseek-ai/dsh-typert-protocol 旧版残留；若后端网关未注册，会话 6 个工作台页签（黑板 /
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-swarm, blackboard, code-audit, deepseek-harness, dsh-plugin, dsh-plugins
+
+---
+
 ## 🕔 2026-12-21 18:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 200 个候选项目中筛选出 6 个未推荐过的新项目。
