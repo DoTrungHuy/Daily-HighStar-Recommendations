@@ -1,3 +1,67 @@
+## 🕔 2026-12-23 20:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 199 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [prompt-and-agent-engineering](https://github.com/O2eg/prompt-and-agent-engineering)
+- **项目语言**: Python
+- **星标数量**: ⭐ 1,390
+- **核心概述**: 提示工程和代理软件开发的实用指南，从编写和评估提示到通过规范、项目说明和代码审查来指导编码代理。
+- **大概是做什么的**: 快速工程和代理软件开发 英语 · 俄语 · 西班牙语 · 简体中文 · 한국어 · 离线版本 · 代理技能 俄语 · 快速工程和代理开发 团队如何在代理的帮助下更快地发布功能，而不是将获得的时间浪费在返工上？本教科书和参考指南涵盖了从首次申请到实施、独立审查和验收的整个过程。开发人员可以为其项目的审阅者调整代理工作规则、技能、验证脚本和提示。开发代理的 16 项技能 技能库包含以代理说明形式出现的教科书中的技术。例如，项目入门帮助您理解不熟悉的代码，测试审核检查您的测试遗漏了哪些错误，稳定性审查帮助您决定是否可以采用下一个功能。要尝试一项技能，请将整个 Skills/test-audit/ 文件夹复制到表中的目录中。该路径来自 Git 项目的根目录。打开一个新会话并在命令后写入任务。项目中的客户端目录 请求开始 Codex CLI .agents/skills/ $test-audit Claude C
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: agent-skills, agentic-coding, ai-agents, code-review, context-engineering, large-language-models
+
+---
+
+### 🌟 [omni-macos](https://github.com/hanxiao/omni-macos)
+- **项目语言**: Swift
+- **星标数量**: ⭐ 367
+- **核心概述**: 按含义搜索您的 Mac：任何语言的文档、代码、照片、录音和视频。完全在 Apple 芯片上运行的本机 macOS 应用程序，具有用于 AI 代理的命令行和 MCP 服务器。
+- **大概是做什么的**: 通过含义搜索您的 Mac 以任何语言描述文件，Omni 都会找到它：文档、代码、PDF、幻灯片、照片、录音和视频。它完全在 Mac 上运行，并通过命令行、MCP 和 HTTP 为 AI 代理提供相同的搜索。释放 Omni 并将其拖至应用程序。 Omni 在配备 macOS 14 或更高版本的 Apple 芯片上运行。一部两分半钟的影片展示了它是如何运作的。首次启动时，Omni 会从此存储库的版本中下载嵌入模型（Nano，1.9 GB 或 Small，3.1 GB）以及可选的 OCR 模型 (4.5 GB) 和决策模型 (16.1 GB)。然后，索引和搜索可以在网络关闭的情况下进行。我们将 jina-embeddings-v5.1-omni-nano 移植到 MLX-Swift 并在 GPU 上运行它。用自然语言编写的查询将每种类型的文件排列在一个列表中，并且在键入查询时该列表会更新。索引遵循文件系统：添加、编辑、重命名和删除都会在发生时建立索引。文本和代码 Markdown、纯文本、LaTeX、JSON、YAML、HTML、CSV、TSV、源文件 文档 PDF、RTF、DOC、DOCX、ODT、页面、主题幻灯片和电子表格
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, apple-silicon, desktop-search, embeddings, image-search, local-first
+
+---
+
+### 🌟 [Paper-Notes-en](https://github.com/zhaoyang97/Paper-Notes-en)
+- **项目语言**: Python
+- **星标数量**: ⭐ 358
+- **核心概述**: 📚 30k+ 结构化纸质笔记，涵盖 NeurIPS、ICML、ICLR、CVPR、ACL、EMNLP、ECCV 和 AAAI）
+- **大概是做什么的**: English 中文版 ( papernotes.org ) · 中文报告 ( Paper-Notes ) 5 分钟读完一篇顶级 AI 论文——一个报告，跟上 AI 最新进展。 - 📖 24000+ AI · LLM · NLP · CV 顶级论文笔记 - 🏛️ 涵盖 ACL · CVPR · ICLR · AAAI · NeurIPS · ICCV · ICML · ECCV 等 - 🔬 横跨 LLM Reasoning · VLM · Agent · RLHF · RAG · AIGC · 机器人学等 62 个研究领域 - 🔄 持续更新 - 网站 : https://en.papernotes.org/（特色会议：CVPR 2026 · NeurIPS 2026 · ICLR 2026） - 跨场地 Top 100 按主题：https://en.papernotes.org/topics/（特色会议：LLM · Multimodal VLM · 视觉感知 · 自动驾驶） - [NeurIPS 2026 最佳论文] Nemotron-Cascade：扩展通用推理模型的级联强化学习 - [NeurIPS 2026 最佳论文]黎曼流形和统计流形神经表示的几何感知相似度度量 - [ICLR 2026 优秀论文]LLM 在多轮对话中迷失 - [CVPR 2026 最佳论文]一次高效地重建动态场景一个 D4RT我们欢迎对网站及其后续内容提供反馈
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: acl, acl2026, agents, ai, cv, cvpr
+
+---
+
+### 🌟 [risso](https://github.com/echoVic/risso)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 493
+- **核心概述**: Risso Agent — DeepSeek 原生终端编码代理
+- **大概是做什么的**: 以前是逆戟鲸。现有安装会在首次启动时转移；请参阅从 Orca 迁移。 Risso Agent 是适用于您的终端的 DeepSeek 原生编码代理。给 Risso Agent 一个任务，它会读取代码、编辑文件、运行命令、验证结果，并继续工作，直到任务完成或需要您为止。使用 TUI 进行交互式工作，或使用 risso exec 进行脚本和 CI。 Risso 使用 Rust 构建，在本地运行，并获得 MIT 许可。英语 · ��体中文 · 日本语 · Tiếng Việt · 한국어 · 西班牙语 · 葡萄牙语 命名。 Risso Agent 与共享其以前名称“Orca”的项目无关，包括 stableai/orca 桌面代理协调器、Plotly 的 orca 包和 GNOME Orca 屏幕阅读器。该存储库是 rissoagent.dev 上的 DeepSeek 原生终端编码代理。网站·更改日志·发布·npm 或者直接安装本机二进制文件：在 Windows PowerShell 上：当本机安装程序升级现有 Orca 安装时，它会保留运行 Risso 的 orca 命令。在运行安装程序之前设置 RISSO NO ORCA ALIAS=1 以跳过创建别名。从项目目录中，配置其受限沙子
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, cli, coding-agent, computer-use, deepseek, llm
+
+---
+
+### 🌟 [jason-ai](https://github.com/reply-team/jason-ai)
+- **项目语言**: C#
+- **星标数量**: ⭐ 300
+- **核心概述**: Reply.io 的开源 AI SDR，在您已使用的 AI 代理（例如 Claude Code 或 Codex）内运行。寻找潜在客户，在冷冰冰的电子邮件和 LinkedIn 上撰写和跟进，每条消息都等待您的批准，直到您另有说明。本地优先、MIT、无模型 API 密钥。
+- **大概是做什么的**: 您的市场推广由您的人工智能负责。它可与您已付费的 Claude Code 或 Codex 计划配合使用。没有模型 API 账单，没有席位。描述你的想法。 Jason 找到联系人，为每个人规划一条线路，编写、发送、阅读回复，并在聊天结束后继续。九位专家，您可以选择他们向您询问的程度。概览 · 快速入门 · 演练 · 您将获得什么 · 团队 · 您的堆栈 · 定价 · 比较 · 文档 Jason Harness 是 Reply.io 的开源 AI SDR，它在您已使用的 AI 代理内运行，例如 Claude Code 或 Codex（完整列表）。它会寻找潜在客户，为每个人规划一条联系方式，通过您的提供商编写和发送冷电子邮件和 LinkedIn 消息，读取回复并进行跟进。除非您另有选择，否则每条消息都等待您的批准。 MIT 许可，本地优先，没有模型 API 密钥。它会从一个版本一步安装到您的计算机上：快速入门说明如何安装。它是否适合您：它适合谁以及它的理念。进入市场需要一个团队：有人找到合适的人，有人写文章，有人跟进，
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: agent-skills, ai-agents, ai-sdr, b2b-sales, claude-code, codex
+
+---
+
+### 🌟 [gamedev-craft](https://github.com/ndragun92/gamedev-craft)
+- **项目语言**: Python
+- **星标数量**: ⭐ 332
+- **核心概述**: AI 编码代理的实用游戏开发技能和指南。构建和发布真实游戏的经验教训。兼容Claude Code、Codex等AI代理。
+- **大概是做什么的**: 当游戏测试人员说“感觉有些不对劲”时，GameDev Craft 会帮助 Codex 和 Claude Code 查明问题，提出修复建议，并向您展示如何测试它。 - 计划一个可玩的演示。选择玩家应该首先尝试的一种互动，并削减可以等待的内容。 - 审核构建。寻找玩家会遇到的错误和粗糙边缘，首先是阻止者，然后对每个建议的修复进行测试。 - 收紧动作。跟踪从按下按钮到角色离开地面的帧的错过跳跃。 - 使战斗可读。检查玩家是否可以看到和听到攻击并及时躲避。 - 追踪口吃。了解为什么咒语在您第一次施放时会冻结屏幕。 - 协调代理团队。将里程碑拆分为任务并查看组合构建。 20 项特工技能中的每一项都是一个独立的 Markdown 文件。对于手动审核，请使用从构建 Lullwood 和 Kringle 中抽取的 60 个游戏测试问题。从审核开始 · 安装技能 · 浏览目录 · 尝试提示 · 网站 Lullwood Kringle：最后的手表运动。即使平台看起来很光滑，骑手也会抖动。检查是否
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-skills, ai-agents, claude-code, codex, coding-agents, game-design
+
+---
+
 ## 🕔 2026-12-23 10:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 156 个候选项目中筛选出 6 个未推荐过的新项目。
