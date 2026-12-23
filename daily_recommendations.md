@@ -1,3 +1,67 @@
+## 🕔 2026-12-23 00:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 226 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 1,704
+- **核心概述**: Blender MCP，使用 Rust。工具调用速度提高 20 倍。
+- **大概是做什么的**: Blender MCP，使用 Rust。工具调用速度提高 30 倍。 - 21 种用于建模、材质、UV、烘焙、动画、渲染和导出的类型化工具，因此模型很少需要编写 Python。批量在一次往返中最多运行 200 个，要么全部运行，要么什么都不运行。 - 每个更改都是一个事务：一个撤消步骤、回复中场景的差异以及失败时的回滚。 - 它渲染：任何通道、多个摄像机或保存到一个文件夹中的视点，在后台进行进度和取消，以及在计数之前检查每个输出。 - 它可以看到：一张带有标记角度的图像、相机、视口、线框、粘土、面部方向、材质或 UV 诊断、缩放裁剪、纹理或两幅图像之间的差异。 - 默认安全：Python 在受保护的策略下运行，或者使用 --exec off 根本不运行。 - Windows、Linux 和 macOS。 Blender 4.2 或更高版本。根据 mcp-for-blender 2.4.1 进行测量，两台服务器均位于同一 Blender 5.3 (Windows 11) 上。使用 docs/bench.mjs 复制它；该图表由 docs/speed Chart.py 绘制。为此版本重新测量了启动、脚本、场景读取和构建
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: 3d, 3d-modeling, ai-agents, blender, blender-addon, claude
+
+---
+
+### 🌟 [AI-Engineer-Interview-Questions](https://github.com/ombharatiya/AI-Engineer-Interview-Questions)
+- **项目语言**: Python
+- **星标数量**: ⭐ 390
+- **核心概述**: AI 工程师、LLM 工程师和应用 AI 职位的面试问题和准备。专为软件工程师闯入人工智能和机器学习从业者的升级而打造：公司特定的问题集、基于角色的学习地图、工作答案和从头开始的编码挑战。
+- **大概是做什么的**: AI 工程师面试问题 AI 工程师、LLM 工程师和应用 AI 面试的完整准备资源。 1,270 个问题及其有效答案、10 个系统设计案例研究、19 个可运行的编码挑战、33 家公司的公司面试问题以及 10 个工程职位的指南。公司面试问题： 🎯 从这里开始：AI 工程师 75 AI 工程师 75 是此存储库的 Blind 75：此处所有内容中信号最高的 75 个项目，以复选框形式呈现。内容 需要清除多少个栏 必须知道的问题 64 在打开答案之前，大声、冷酷地回答 系统设计在阅读解决方案之前，在文档上模拟 4 个 45-60 分钟 从头开始​​的编码挑战 7 查看参考文献之前的工作实施 如果您能清除所有 75 个，那么您就已经为大多数 AI 工程循环做好了准备。如果你不能，差距会告诉你具体要学习哪个主题。此存储库中的其他所有内容都是此列表背后的深度。您实际上需要多少准备？你的跑道 做这个卷 Days AI Engineer 75，然后前一天晚上做 CHEATSHEET.md 75 项 + 一个晚上回顾 1 周 The 75
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai-agents, ai-engineer, ai-engineering, ai-interview, anthropic, coding-interview
+
+---
+
+### 🌟 [fcode](https://github.com/ftooling/fcode)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 348
+- **核心概述**: 原生 Rust 编码代理工具：CLI、Ratatui TUI、Tauri v2 Desktop、MCP、ACP 和内置 /swarm
+- **大概是做什么的**: 本机 Rust 编码代理工具：CLI、Ratatui TUI、Tauri v2 Desktop、MCP、ACP 和单一事件源引擎上的多代理/群。大多数编码代理将 Node.js 或 Python 循环包裹在 shell 调用周围，并保留单独的 UI 历史记录。 fcode 编译成一个本机 Rust 工作区：单个守护进程拥有仅追加的 SQLite 日志，并且 CLI、Ratatui TUI、Tauri v2 桌面应用程序、ACP 编辑器客户端和 MCP 服务器与该日志保持同步。 - 无 Python、Node 或 Electron：fcode --version 在 1.29 毫秒热启动（1.33 毫秒冷启动，4.2 MiB 峰值 RSS），空闲守护进程位于 14.7 MiB。 - 编辑在漂移时失败关闭：每个文件写入都使用 LINE HASH 锚点（44,373 次编辑/秒），并在突变前自动检查点。 - 零配置启动，330 个提供商：自动获取现有环境密钥或本地服务器（ Ollama 、 LM Studio 、 llama.cpp 、 vLLM ），或通过 OpenAI、Anthropic、Google Gemini、Google Vertex AI（ADC，无 API 密钥）、OpenRouter 和自定义网关的两步可搜索/连接目录进行连接。不支持的有线方言明显标记为不可用，而不是
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: acp, agentic, ai, ai-agent, cli, code-assistant
+
+---
+
+### 🌟 [it](https://github.com/Aaryan-Kapoor/it)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 307
+- **核心概述**: 它可以让人工智能代理在您拥有的任何屏幕上放置一个实时的交互式页面，并将您在屏幕上所做的操作带回到对话中。
+- **大概是做什么的**: 专为任务而构建，双向 您的代理会构建工作所需的页面，例如白板、平面图或评论，然后与您一起处理并在页面上给出答案。您的页面是它的前屏幕。开始在此处输入内容，添加作业所需的任何文件或图片，选择代理应用程序、计算机和文件夹，然后按 Enter。它使用应用程序自己的命令启动您自己的 Claude Code、Codex、Pi、OpenCode 或 Hermes Agent，代理会在您的页面中回答一个新页面，旁边有一个小框，您可以在它工作时与它交谈。当它需要您时，它会呼叫您到该页面。在屏幕上，它属于说“嘿克劳德，把公关审查板放在我的电视上”，它就在那里。页面可以显示在您拥有的任何屏幕上：笔记本电脑、手机、电视或您配对的任何浏览器。即使您关闭了聊天，几个小时后，在页面上点击一下，也会在您的计算机上重新打开同一个代理，并使用它所知道的信息，然后继续进行。无论您使用哪种代理，它都可以与 Claude Code、Codex、T3 Code、Pi、OpenCode 和 Hermes Agent 配合使用，并且您可以将页面从一个代理移交给另一个代理。它自行运行
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-ui, ai-agents, claude-code, codex, coding-agents, human-in-the-loop
+
+---
+
+### 🌟 [StarDive](https://github.com/starixs/StarDive)
+- **项目语言**: Python
+- **星标数量**: ⭐ 302
+- **核心概述**: 用中文语音控制 Mac 和 Windows。StarDive 基于字节跳动 Seed 和阿里通义千问，优化了中文语音识别、屏幕理解与桌面操作。你可以让它指出按钮、预演步骤，也可以授权它帮你点击和输入。源自 Freefall，对标 OpenAI Skydive。Mandarin voice control for macOS and Windows. 源码公开，新增部分限非商用。
+- **大概是做什么的**: 用中文语音控制 Mac 和 Windows。 先让它指给你看，再决定哪一步交给它。 English · 下载桌面版 · 首次设置 · 一起提 PR · 设计规范 · MCP 接入 · 许可与致谢 StarDive 由 Starixs 基于 Freefall 独立开发，针对 macOS 和 Windows 上的中文语音操作做了优化。你可以用语音或文字让它指出按钮、预演步骤，也可以授权它帮你点击和输入。 官方发行版通过锐识调用字节跳动的豆包 Seed 2.2 Turbo 理解你共享的画面并规划操作。想把录音留在本机，可以选用阿里通义千问 Qwen3-ASR 转写语音。 从为 Freefall 适配豆包到发起 StarDive，我们一直在探索怎样让国产大模型听懂中文、看懂屏幕，在用户授权下完成日常电脑操作。 这是 Starixs 对每一位参与者的四项承诺。 1. Stardive项目源码永久全部公开。 2. 我们将长期投入人力和资源，负责项目的维护、更新与优化。 3. 我们会认真审阅每一个 PR，及时反馈，持续合并有价值的改进。 4. 我们将持续适配国产大模型，让语音识别、屏幕理解和操作执行更可靠。 我们也会向所有开发者分享技术、算法和工程经验，并提供技术支持。 安装时在哪一步卡住过？把那一步写清楚，就可以是你的第一个 PR。也欢迎你为一句容易听错的指令补一个离线测试，或接入你常用的国产大模型。 我们相信，好的技术应当服务于社会。 欢迎一起建设 StarDive！ 阅读贡献指南 · 挑一个想解决的问题 · 一起提 PR 官方发行版 使用锐识账号和积分。 自行从源码打包 可以使用自己的 API Key 或本机 Ollama，无需登录锐识。选择锐识服务时仍需登录。参见 Mac 构建与模型设置和 Windows 构建说明。 macOS 14 及以上，Apple 芯片 下载 Mac 版（DMG） 登录星图锐识账号，按积分计费。按需允许屏幕录制、辅助功能和麦克风。 Windows 10 / 11 x64 Windows 桌面版（EXE） 主分支桌面版支持锐识账号。下载前请核对版本，旧版 0.0.6 不支持账号登录。 在 Mac 上，打开 DMG，把 StarDive 拖入「应用程序」，再双击打开。从 0.0.15 起，运行时点击程序坞或菜单栏里的 StarDive 图标就能唤起应用。 初次试用时，只共享一个不含敏感信息的应用。选「指导」，问 「搜索框在哪儿？指给我看。」 看清标注后，切到「预演」，说「在搜索框输入苹果并搜索」。这两种模式都不会点击或输入，但仍可能把共享画面发给模
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, bytedance, chinese, computer-use, desktop-agent, doubao
+
+---
+
+### 🌟 [benson](https://github.com/kenveroworks/benson)
+- **项目语言**: Swift
+- **星标数量**: ⭐ 200
+- **核心概述**: 适用于 macOS、Windows 和 Linux 的最快开源 Skydive 替代方案（原生 Swift 和 .NET、100% 本地语音、BYOK、无遥测）
+- **大概是做什么的**: 适用于 macOS、Windows 和 Linux 的最快开源 Skydive 替代方案。告诉它你想要什么，它就会查看你的屏幕，然后点击并键入来完成它。 100% 本地语音、在您说完之前开始的流媒体操作、BYOK、零订阅。  ·  下载 Mac、Windows 和 Linux 版  ·  它可以做什么  ·  安装  ·  从源代码构建    OpenRouter          InstaBox (YC)       https://github.com/user-attachments/assets/a097c641-787c-4eeb-92fe-eb5b4cdb278a 该视频显示了早期版本。图中的栏是下一个版本的。 “我一直在我的 Mac 上使用它，效果非常好！！迄今为止我用过的最好的开源跳伞！” - 在结束之前开始：说“打开日历和...”，它可以在您说话时打开 - 在您的应用程序中工作：在浏览器、电子邮件、文档和设置中单击、键入和滚动 - 关于屏幕的答案：指向某物并询问“这是什么？” - 向您展示如何操作：在屏幕上绘图并逐步指导您
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent, apple-silicon, byok, computer-use, csharp, dotnet
+
+---
+
 ## 🕔 2026-12-22 19:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 152 个候选项目中筛选出 6 个未推荐过的新项目。
