@@ -1,3 +1,67 @@
+## 🕔 2026-12-23 05:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 282 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [nekodrop](https://github.com/zheznanohana/nekodrop)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 4,621
+- **核心概述**: One radio, two worlds, never offline — native AirDrop on Windows over the Wi-Fi card already inside your laptop. ｜ 一块网卡，两个世界，永不掉线 — 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop，Wi-Fi 照常上网，无需外接网卡、虚拟机或 Mac。
+- **大概是做什么的**: Native AirDrop on Windows using your built-in Wi-Fi card while staying online — plus OPPO Share, Xiaomi Share, Google Quick Share, Huawei Share, LocalSend, and rule-based cross-ecosystem relay. No USB dongle, no disabling Secure Boot, no Linux VM, and no Mac required. English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Français · Español · Русский · Українська Website · Download · Architecture · Code Wiki · Card compatibility · Adapt your Wi-Fi card · Hardware Subsidy · AI Assistant · MCP · Changelog Malware / Trojan Warning : The ONLY official download sources for NekoDrop are this repository's GitHub Releases and the official website nekodrop.studiozhe.com — there are NO other official websites or third-party mirrors . neko-drop.com is a malicious fake site distributing malware/trojans (its 67 MB NekoDrop.v0.1.1.zip is a tampered payload that tricks users into bypassing SmartScreen and granting Administrator privileges) — DO NOT download or run anything from it! Beware of Malicious Commands in Issues : Attackers have been repeatedly posting poisoned commands/scripts in the Issues section disguised
+- **有什么用**: 适合学习 MCP / 工具调用 / 上下文扩展相关生态，也可以作为 AI 工具接入的参考项目。
+- **技术标签**: airdrop, awdl, cpp20, file-sharing, gpui, iwlwifi
+
+---
+
+### 🌟 [nomily-app](https://github.com/nomily-ai/nomily-app)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 1,023
+- **核心概述**: Zero-subscription, on-device & BYOK voice second brain for iOS, Apple Watch, Android & BLE recorders — with optional Docker self-hosting and 52 MCP tools for AI agents.
+- **大概是做什么的**: Your voice, your models, your MCP memory — \$0 subscription. Recorder → Nomily AI → On-Device / Your API Key → Your AI & Agents English · 简体中文 · 繁體中文 · Website · X (@nomilyai) · YouTube Nomily AI is a native, zero-subscription voice second brain for iPhone, Apple Watch, Android, and BLE voice recorders. Transcribe completely offline with on-device SenseVoice , or plug in your own Azure / OpenAI / Anthropic / Gemini / Ollama keys — and optionally connect your entire recording memory to Claude Desktop, Cursor, or Codex via 52 native MCP tools . Capability Subscription Cloud Recorders Nomily AI Subscription fee \$99 – \$239 / year paywall \$0 subscription (free on-device models or BYOK at API list rates) Account & cloud lock-in Mandatory cloud login; audio stored on vendor servers No backend server, no sign-up — audio stays on your device or your own storage Offline & local AI Cloud-only or limited offline cache On-device SenseVoice + optional LAN faster-whisper & Ollama AI Agent integration Closed app silo 52 MCP tools ( POST /v1/mcp ) + optional Docker self-hosted server & webhooks In
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, ai-voice-recorder, android, apple-watch, asr, byok
+
+---
+
+### 🌟 [115master](https://github.com/cbingb666/115master)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 1,118
+- **核心概述**: 115Master 是 115 网盘增强脚本，内置 XPlayer 视频播放器，支持原画播放和在线字幕搜索。文件管理界面提供视频封面预览和批量操作。脚本适用于 ScriptCat（脚本猫）和 Tampermonkey（油猴）。另装 MCP 服务后，可通过 AI 助手管理文件和离线任务。
+- **大概是做什么的**: 115Master 是适用于 115 网盘的浏览器脚本，装上后可以在浏览器里直接看原画视频、用更顺手的独立界面管理文件，还能在逛网页时随手建离线任务。 [afdian-badge]: https://img.shields.io/badge/爱发电-已有26人发电-d34878?logo=githubsponsors&logoColor=ff92bd https://github.com/user-attachments/assets/28da651a-f960-46c6-b386-74f6722be092 推荐使用 Chrome 130 及以上版本 搭配 ScriptCat（脚本猫） ： 2. 打开 chrome://extensions/ ，按 Chrome 版本开启用户脚本权限（Chrome 138 及以上在脚本猫详情页开启 允许运行用户脚本 ；Chrome 130 至 137 在扩展程序页面开启 开发者模式 ）。 3. 打开 115Master 脚本安装地址，确认安装。 4. 打开或刷新 115 网盘文件列表。页面右下角出现 进入 Space 按钮，说明已生效。 也支持 115 浏览器 35 及以上版本（部分页面体验可能不如 Chrome），脚本管理器可选用篡改猴（Tampermonkey） v5.3.3 及以上版本。 装上 115Master 后，日常看视频、管文件和存资源都能直接在浏览器里完成。 点开网盘里的视频就能直接播放，不用下载到本地。看片时可以拖动进度条预览画面、在线找字幕和自动连播；macOS 用户也可以唤起本地 IINA 播放器（需提前安装）。 点页面右下角的 进入 Space 即可打开独立文件管理界面，搜文件、看图、上传、批量整理和离线下载都更顺手。如果你还在用旧版 115 页面，脚本也会自动补上视频封面和快捷导航。 在任意网页点击磁力或电驴链接，就能直接把任务提交到 115 离线下载，省去来回复制粘贴。不想在某个网站弹出提示时，在脚本管理器菜单里一键关闭即可。 通过 npm 上的 @115master/mcp 把 115 接入 AI 助手，直接用对话帮你找文件和管理离线任务。该服务需要本地安装 Node.js 22.19 或更高版本。 - 遇到安装或使用问题，可以到 GitHub Discussions 问答区 查找解答或提问。 - 想了解具体支持哪些视频格式，见播放器格式支持说明。 - 如果点击磁力链接仍跳转到旧版页面，见旧版磁力清理步骤。 @zhaohappy 提供了 AvPlayer。 使用 115Master 时，请遵守以下约
+- **有什么用**: 适合学习 MCP / 工具调用 / 上下文扩展相关生态，也可以作为 AI 工具接入的参考项目。
+- **技术标签**: 115, 115master, 115pan, bt, file-manager, magnet
+
+---
+
+### 🌟 [Rubylight](https://github.com/RamazanKara/Rubylight)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 547
+- **核心概述**: Free, open-source Windows host for streaming your PC to any screen: play your games, work in your own Windows desktop, or let an AI assistant use the PC with your approval. Low latency, HDR, AMD Radeon and NVIDIA. Works with Moonlight, Artemis and Nightjar.
+- **大概是做什么的**: Play your PC games on your TV, phone or handheld. A free, open-source Windows app that streams your games to Nightjar , Moonlight or a browser. Coming from Sunshine, Apollo or Vibepollo? Your devices stay paired. Rubylight on the PC, Nightjar on the phone. The pictures on this page show a demo library and simulated readings. - Your games on every screen in the house. Phones, tablets, handhelds, TVs, other computers, or a browser. Up to 8K, or 4K at 120 fps with HDR, as far as your graphics card, network and screen allow. - A picture that fits the device. On Windows 11, each device can get a virtual display of its own, in its own shape and refresh rate. Your monitors come back afterwards. - One PC, two people. One plays at the desk while the other works in their own Windows desktop from a laptop, tablet or browser. - Free, without an account. Rubylight has no cloud service. What it sends over the network Get started in three steps 1. Download for Windows and run the installer. It sets up the Windows service and the signed drivers for the virtual display and virtual controllers. Alread
+- **有什么用**: 适合学习 MCP / 工具调用 / 上下文扩展相关生态，也可以作为 AI 工具接入的参考项目。
+- **技术标签**: amd, amf, computer-use, dolby-vision, game-streaming, hdr
+
+---
+
+### 🌟 [antigravity-mobile](https://github.com/GHSaiMo/antigravity-mobile)
+- **项目语言**: Go
+- **星标数量**: ⭐ 302
+- **核心概述**: Multigravity — Open-source (MIT) native iOS & Android mobile companion for Google Antigravity AI Agent. Dynamic Island, APNs approvals, 5h/7d quota widgets & local Go gateway (mgy).
+- **大概是做什么的**: English &nbsp; &nbsp; 简体中文 &nbsp; &nbsp; 繁體中文 &nbsp; &nbsp; 日本語 Türkçe &nbsp; &nbsp; Tiếng Việt &nbsp; &nbsp; 한국어 &nbsp; &nbsp; Português (BR) &nbsp; &nbsp; Русский &nbsp; &nbsp; Español &nbsp; &nbsp; Deutsch &nbsp; &nbsp; Français &nbsp; &nbsp; Bahasa Indonesia &nbsp; &nbsp; ไทย &nbsp; &nbsp; Italiano &nbsp; &nbsp; Polski &nbsp; &nbsp; العربية &nbsp; &nbsp; Українська &nbsp; &nbsp; עברית &nbsp; &nbsp; Bahasa Melayu The Full-Stack Mobile & Remote Companion for Google Antigravity AI Agent. Real-time chats, decision approvals, multi-agent workflows, context watermarks, and quota monitoring on your iPhone, iPhone Duo, iPad, Android, or mobile browser — anytime, anywhere. 🔒 Self-Hosted E2EE Remote Control · Zero OAuth Exposure : The local Go gateway talks directly to the official Antigravity runtime on your own machine over local ConnectRPC — without exposing or extracting Google OAuth tokens, never acting as an API proxy, and never performing account pooling (no phone VPN required; stays paired across desktop account switches). Relay paths enforce mgy-e2ee-v1 zero-knowledge E2EE, and o
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, ai-coding-agent, android, antigravity, antigravity-mobile, dynamic-island
+
+---
+
+### 🌟 [Droidance](https://github.com/ybblab/Droidance)
+- **项目语言**: Kotlin
+- **星标数量**: ⭐ 286
+- **核心概述**: Droidance: 将你的普通安卓手机变成 AI 手机。 Autonomous on-device Android AI agent powered by pure vision. Runs 100% natively on a background virtual display—no root, no PC, no Accessibility Service, and no Termux/Linux sandbox needed. Just pair once via Wireless Debugging, add your API key, and go.
+- **大概是做什么的**: Let your Droid dance. 装在手机上的安卓操作智能体，让手机自己干活。 纯视觉 · 后台运行 · 无需 Root · 无需电脑 Droidance 是一个运行在安卓手机上的开源 AI 智能体。 你只需要说一句话，它就会像人一样「看屏幕、想下一步、动手点」，在 App 里替你把事情做完：比价、点单、查询、预约、整理信息、定时执行…… Droidance 只靠一个多模态大模型 API Key 就能跑起来 ：不用 Root，不用连电脑，也不用开无障碍服务。任务在手机的 虚拟空间 里后台执行，你照常聊天、刷视频、接电话，它在另一块"看不见的屏幕"上安静干活。它 依靠截图理解界面 ，不读取 UI 层级、不依赖无障碍树，人能看懂的界面，它就能尝试操作。 不需要 Root、电脑、数据线或额外硬件。装好 App，完成无线调试配对，填一个多模态大模型的 API Key，就能开始下达任务。已 Root 的设备也可以选择 Root 连接。已启动 Shizuku 的用户也可以选择 Shizuku 并授权。 任务运行在独立的虚拟空间里，不占用主屏幕。你用你的手机，它干它的活；需要时也能随时切过去围观或接手。 不 Dump XML 层级，不使用无障碍服务。自绘控件、WebView 等无障碍树不完整的界面，也能像人一样看着屏幕操作。 - 一部 Android 11 及以上的手机。低内存设备和 Android Go 不支持。 - 无线调试连接无需 Root，配对时需要 Wi‑Fi；Root 连接需要设备已 Root 并授予 Droidance Root 权限。模型服务仍需要可用的网络连接。 - Android 11–13 为实验性支持：系统没有虚拟屏独立焦点，按键和文字输入时会短暂占用主屏焦点；Android 11、12 锁屏后任务无法继续。 - 如果 Agent 提示系统拦截输入，小米系请在开发者选项开启“USB 调试（安全设置）”，OPPO、一加、realme 请关闭“权限监控”，然后重新连接设备。 - 一个支持图像输入和工具调用的多模态大模型 API Key。 1 前往 Releases 下载最新 APK 并安装 2 在「连接设备」选择无线调试、网络调试、Shizuku 或 Root。无线调试可在手机上输入配对码；网络调试可自动查找本机已开启的 ADB 端口，也可手动输入端口并按需授权。 3 添加模型服务商的服务地址、API Key 和模型，用一句话说出你的任务 通知栏无法填写无线调试配对码时，在无线调试页面打开「其他配对方式」。可让 Droidance 与系统设置分屏
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent, aiphone, android, android-app, android-application, automation
+
+---
+
 ## 🕔 2026-12-23 00:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 226 个候选项目中筛选出 6 个未推荐过的新项目。
