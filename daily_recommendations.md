@@ -1,3 +1,67 @@
+## 🕔 2026-12-24 16:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 154 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [WebsiteBench](https://github.com/TIGER-AI-Lab/WebsiteBench)
+- **项目语言**: Python
+- **星标数量**: ⭐ 1,199
+- **核心概述**: Can AI agents rebuild websites through browser exploration?
+- **大概是做什么的**: Paper · HF Paper · Quickstart · Tasks · Run in the cloud · Docs · PyPI · Citation Given a production-level website they can explore through a browser, agents must reverse-engineer a full-stack version that matches its appearance and behavior as closely as possible. 70 websites and 46,916 hidden test cases, on Harbor Hub and Hugging Face. See the task list. Running the benchmark Install Docker and Harbor: Run an agent on all 70 tasks: To run one task, replace --dataset websitebench/WebsiteBench@v1 with --task websitebench/medium@v1 . Check a task with its reference solution: Each trial's reward is in jobs/ / /verifier/reward.txt . The docs cover other agents, downloads and cloud machines. Each task has 302 to 2,016 hidden test cases. A case passes when its functional checks pass and every visual checkpoint reaches a normalized SSIM of 0.99. A task's reward is the share of its cases that pass. The benchmark code, task definitions, and verifier are released under Apache-2.0. The reference websites reproduce third-party sites for evaluation; their content belongs to its owners and is pro
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-evaluation, ai, ai-agents, benchmark, benchmarking, browser-automation
+
+---
+
+### 🌟 [agentsafe](https://github.com/decionis/agentsafe)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 651
+- **核心概述**: Your AI agents act only within the authority you delegate: your policy clears routine calls, exceptions wait for a person, and every decision leaves a record an auditor can check. Open-source runtime for Decionis Control: library, HTTP gateway, MCP proxy and CLI.
+- **大概是做什么的**: A policy firewall for AI agents' tool calls and API writes, with human approval. Your agents act only within the authority you delegate. Send their writes through AgentSafe: routine calls clear on your policy, exceptions wait for a person, and every decision leaves a record an auditor can check. AgentSafe, the open-source runtime for Decionis Control, is for platform teams shipping AI agents and the risk teams who sign off on them. An agent's requests carry a valid credential, so identity alone cannot tell a wrong action from a right one; the decision has to be made on the action itself It needs Node.js 22.14 or later and installs nothing. -y skips npx's prompt, and @1 keeps you on the 1.x line under the compatibility promise; every agentsafe command on this page is written that way. The test checks your boundary: the point between an agent and the API it writes to, where AgentSafe stands (glossary). It sends eight requests, six of them adversarial, to a synthetic target on your machine three ways: directly, through AgentSafe in shadow (it only records), and through AgentSafe enforci
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-security, ai-agents, ai-firewall, ai-governance, api-gateway, audit-trail
+
+---
+
+### 🌟 [lumo](https://github.com/bubugx/lumo)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 758
+- **核心概述**: Lumo · 本地优先的 AI 工作台，支持 Agent 协作、插件扩展与私有部署
+- **大概是做什么的**: 本地优先的 AI 工作台。连接自己的 Agent、模型与项目资料，让需求、设计、开发、验证和交付围绕同一项工作展开；也能从另一台电脑或手机继续跟进。 本地 CLI 与 A2A · Lumo 管家 · 项目与任务 · 角色协作 · 多电脑与移动端 English · 官网下载 · GitHub Releases · 使用指南 · 插件市场 · 参与共建 原生桌面工作台示例。会话、执行过程与交付文件在同一处查看。 如果你正在比较 Orca、T3 Code 与 Lumo，可以从下面几个取舍理解这个项目。Lumo 希望把一项工作的上下文、分工、执行和交付持续组织起来，让你随时知道进展、依据和下一步。 - 从任务开始，按需关联项目。 一句话、一份文件或一个项目，都可以成为工作的起点。会话可以跟进为任务，消息里的独立事项可以另建待办，需求文档、设计稿和其他资料可以关联到任务中。 - 保留自己的 Agent，也保留已有积累。 沿用 CLI 账号和模型配置，为会话与角色选择不同组合；导入已有历史、MCP、Skills 和规则，在已有上下文上继续工作。 - 把分工、交接和复核做成工作过程。 协调者按需要选择角色、安排依赖与文件范围，成员围绕具体任务执行。交接能追溯来源，成果进入复核，发现问题后继续返工。 - 工作环境有明确归属。 执行、项目文件和计划留在所属电脑。其他电脑和手机可以跟进原会话、处理任务与审批；连接、查看和实际执行使用各自的授权边界。 这些选择服务于一个目标： 你可以从单个 Agent 开始，随着工作变复杂，再逐步加入角色、专业工具和其他设备。 前往 官网下载页，选择 macOS Apple Silicon / Intel 或 Windows x64 。移动端提供 Android 预览版，以及支持添加到主屏幕的 iPhone / iPad 移动网页版。发布状态与安装步骤以下载页为准；macOS 如遇系统拦截，可按说明在「系统设置 → 隐私与安全性」确认打开。 在「设置 → Agents → 本地 Agent」重新检测已有 CLI，或打开「安装管理」按提示安装和登录。内置接入包括 Codex、Claude Code、Gemini CLI、OpenCode、Cursor、Kimi、Qwen Code、Kiro CLI、Pi 等。需要调用远端 Agent 时，切换到「A2A Agent」，导入 Agent Card 或填入服务地址。连接与配置说明 新建会话，选择 Agent、模型与权限。已有代码或资料时，从侧栏「添加项目」选择目录，或拖入本机文件和文件夹。一个项目可以关联
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, claude-code, codex, desktop-app, local-first, mcp
+
+---
+
+### 🌟 [scope-recall-hermes](https://github.com/scope-recall/scope-recall-hermes)
+- **项目语言**: Python
+- **星标数量**: ⭐ 543
+- **核心概述**: Local long-term memory for Hermes, Codex, Claude Code, WorkBuddy and dsh agents: one SQLite store, source-backed recall, and tools to inspect, correct or delete what is remembered.
+- **大概是做什么的**: Local-first, source-backed long-term memory for AI coding and desktop assistants. Keep memory on one machine or share one SQLite truth store across your own agents, with verifiable source references, explicit scope boundaries, and optional local ONNX reranking. Release: 4.3.0 · PyPI · GitHub Releases · Changelog. - SQLite truth with source evidence. Captured turns live in a local SQLite database. Structured claims cite exact source revisions and text spans so an assistant can show where an answer came from, and unverified assistant restatements do not silently overwrite owner decisions. - High-precision, small-model-friendly recall. Instead of flooding prompts with noisy chunks, Scope Recall combines lexical, structured-claim, dated, and vector channels with an optional local ONNX cross-encoder ( hs-rerank-1 ). Across 2,094 strictly sealed blind questions on three public benchmarks, single-pass automatic recall beats Naive RAG Top-6 by +23.5pp on MemoryAgentBench Conflict Resolution 32k ( 80.5% vs 57.0% , 2.27 vs 6.00 items/turn), +6.0pp on LoCoMo ( 68.4% vs 62.4% , 2.17× Top-6 preci
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent, ai-agent, ai-memory, claude-code, codex, hermes
+
+---
+
+### 🌟 [Myntra](https://github.com/Link2theWorld/Myntra)
+- **项目语言**: Dart
+- **星标数量**: ⭐ 305
+- **核心概述**: The world wrote back. A free, open-source app for Windows and macOS that helps keep AI coding agents from leaking your real IP address. Your own server, or nothing.
+- **大概是做什么的**: The world wrote back. Myntra is a free, open-source app for Windows and macOS that helps keep AI coding agents from leaking your real IP address. While it's connected, traffic goes through your own server by default, or the system firewall blocks it. You can also open that server like a desktop. Use in mainland China and any fraud or abuse are prohibited. See Prohibited use. Using AI apps on an Android phone is not recommended: your account may be banned. See the Android notes. 普通话 · 粵語 · English · Русский Quick start · Download · Features · Limitations · FAQ You let an AI agent write code and run commands on your computer, and you don't read every line it runs. It may ignore your proxy settings, and so may any script it starts. Either one can bind your network adapter directly, query your ISP's DNS server, or send UDP outside the proxy. One connection like that is enough to expose your real IP address. So Myntra doesn't count on programs to behave. While it's connected, whatever doesn't go through the tunnel is blocked by the operating system's firewall. Limitations lists what it ca
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, ai-coding-agents, android, claude-code, codex, dns-leak
+
+---
+
+### 🌟 [Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)
+- **项目语言**: Python
+- **星标数量**: ⭐ 324
+- **核心概述**: Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
+- **大概是做什么的**: Open-Source Anti-Detect Fingerprint Browser for Multi-Account & AI Agents Visual Proof &amp; Demo · AI Agents &amp; MCP · Benchmarks &amp; Docs · Community &amp; WeChat Group Moltskin is an open-source anti-detect fingerprint browser built on 10 orthogonal C++ patches for Chromium 159 . Every profile runs in a physically isolated environment with its own hardware/Canvas/WebGL/WebRTC fingerprint, dedicated cookies, and per-profile proxy — usable both as a visual desktop multi-account browser and as a profile-isolated stealth Chromium for Antigravity, Claude Code, Codex, Cursor, Playwright, and browser-use over MCP & CDP . Why Moltskin? — v1.0.18 Highlights Pillar What Ships Out of the Box Patched Chromium 159.0.8154.113 ( 39/39 ) Rebased to Dec 17 security release ( 252 CVE fixes incl. V8/Skia/ANGLE/Dawn) + 10 orthogonal C++ patches ( 0001 – 0010 ) + V8 RAII side-effect stealth — 20/20 multi-surface parity, rebrowser-bot-detector 0 red / 0 yellow, Sannysoft 31/0 , BotD bot: false , CreepJS 0% Headless / 0% Stealth , WebRTC No Leak , and external Widevine CDM. 300+ OS Factory Fonts + P
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, anti-detect-browser, browser-automation, claude-code, fingerprint-browser, mcp
+
+---
+
 ## 🕔 2026-12-24 06:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 196 个候选项目中筛选出 6 个未推荐过的新项目。
