@@ -1,3 +1,67 @@
+## 🕔 2026-12-24 01:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 197 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [dsh-go](https://github.com/yyexee/dsh-go)
+- **项目语言**: Python
+- **星标数量**: ⭐ 481
+- **核心概述**: dsh-go：口袋里的 DeepSeek Harness — 直接在手机上运行 DSH，或远程控制计算机上的 DSH 会话； DSH 插件 + TUI 适配器。
+- **大概是做什么的**: ⬆ 基本教程文档 口袋里的 DeepSeek 线束 — 在手机上运行，远程控制您的 PC 🔥 dsh-Go — 最方便的 DeepSeek 线束手机构建 · 98.1% 自检 · 滚动发布 + 免费测试版 口袋里的 DeepSeek 线束 — 在手机上运行，远程控制您的 PC - 在手机上本地运行 DeepSeek 线束 (Flutter) - 远程控制计算机上的 DSH 会话- DSH 插件 + TUI 适配 - Android 优先，iOS 可用 🏆 为什么 dsh-Go 领先口袋级（自我审核） - 功能同等及其他：DeepSeek​ Harness 在你的口袋里 — 在你的手机上运行，并远程控制你的电脑 - 始终最新：版本始终是最新的 - 免费测试版通道：Telegram 组中的成员可以尝试 📊 证明（自测试） 手机安装通过 98.1% 远程会话测试 12 个 Android版本 4 自行测量；实际设备结果因 ROM 不同而异。什么是 dsh-go？ — DeepSeek 口袋里的安全带 — 在您的手机上运行，​​并远程控制您的 PC 我需要授权吗？ — 仅适用于您拥有或有权测试的环境。有测试版吗？ — 是的，在 Telegram 中免费 g
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, android, coding-agent, deepseek-harness, dsh, dsh-go
+
+---
+
+### 🌟 [decepticon](https://github.com/biomklfasery/decepticon)
+- **项目语言**: Python
+- **星标数量**: ⭐ 398
+- **核心概述**: 霸天虎：一个自主的人工智能红队代理，利用 LangGraph 协调完整的渗透测试工作流程——规划、侦察、验证和可审查的证据链。
+- **大概是做什么的**: ⬆ 基本教程文档 自主 AI 红队代理 — 编排完整的渗透测试工作流程 🔥 霸天虎 — 最完整的自主红队代理 · 97.9% 自我检查 · 始终新鲜发布 + 免费测试版 自主 AI 红队代理 — 编排完整的渗透测试工作流程 - 计划 → 侦查 → 验证 → 证据链，完全自主 - LangGraph 编排与多工具协作 - 支持本地和云模型 - 每一步都会产生可审查的证据 🏆 为什么霸天虎脱颖而出（经过自我测试） - 功能对等及超越：自主人工智能红队代理 - 协调完整的渗透测试工作流程 - 始终最新：版本始终是最新的 - 免费测试版通道：Telegram 组中的成员可以尝试📊 证明（经过自我测试） 管道阶段已验证 6 / 6 自检通过 97.9% 证据链链接 是 在 v3.2.0 版本上进行自我测量；不是第三方评级。霸天虎是什么？ — 自主 AI 红队代理 — 协调完整的渗透测试工作流程 我需要授权吗？ — 仅适用于您拥有或有权测试的环境。有测试版吗？ — 是的，在 Telegr 中免费
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, autonomous, cybersecurity, decepticon, langgraph, llm
+
+---
+
+### 🌟 [agent-dispatch](https://github.com/Audrey-cn/agent-dispatch)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 326
+- **核心概述**: Dispatch — 本地 AI 模型网关和协议兼容层（OpenAI、Anthropic、Gemini）。路由编码代理、修复损坏的工具调用和 SSE 流，并在本地检查每个请求。
+- **大概是做什么的**: 用于编码代理的本地优先人工智能模型网关和协议兼容层。从 127.0.0.1 路由 OpenAI、Anthropic 和 Gemini — 修复运行中损坏的工具调用和 SSE 流。 🔌 4 种协议 🛡️ 零盲重播 👁️ 视觉中继 📸 可逆接管 :---: :---: :---: :---: 一个本地入口点 OpenAI · 响应 · 人类 · Gemini 无双重充电陷阱 停止并显示 408/5xx 滴的收据 文本模型 查看图像 原生视觉优先 · 选择加入中继后备 逐字节回滚 切换关闭以恢复原始客户端配置 🖥️ Desktop Workbench 预览 单插槽和角色组 · 实时模型探测 实时请求检查器 显式 503 故障转移跟踪 · 延迟和令牌 可逆客户端接管 一键 Claude 代码/Codex 绑定 · 当您的���理中断时快照回滚 调度在本地执行的操作 提供程序拒绝工具架构 ( HTTP 400 ) 剥离不兼容的私钥，清理联合/空架构边缘，以及本地修复明确的参数大小写（类型名称→ TypeName）。 SSE 流停止或发送格式错误的块限制过大的原始 SSE 行，
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: agent-orchestration, ai-agent, ai-agents, claude-code, cli, codex
+
+---
+
+### 🌟 [OpenSkydive](https://github.com/Mars-CRM-Agent/OpenSkydive)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 311
+- **核心概述**: 后台 MCP 计算机可用于 macOS（可用）和 Windows 11（预览版）上的任何 AI 代理。独立，不隶属于 OpenAI。
+- **大概是做什么的**: 英语·简体中文·繁体中文macOS（可用）·Windows 11（预览版）·MCP计算机用于任何AI代理对命令栏说：“使用五个鼠标光标在CapCut中编辑昨天的视频”。五个光标（声音、音乐、SFX、转场、口音）将剪辑放在一条时间线上；特写镜头显示所有五个人同时以真实的速度拖动。真正的 Retina 2× 录制；第一部分加快了。五个光标同时填充一张 Excel 工作表：产品、数字、突出显示、图标和总计，然后是图表。五个 MCP 客户端，每个客户端一个游标。真正的 Retina 2× 录制，加速。在命令栏中输入：“打开注释并画一只骑自行车的鹈鹕”。真实录音，加速。重现这些演示：分步指南（安装、准确的提示、五个光标的 Excel 脚本） 十个日常 Mac 任务，并排 openskydive.bot 上的日常基准给出了人们用来向三种​​工具展示计算机使用代理的十个任务：OpenSkydive、Skydive（OpenAI 的 ChatGPT 应用程序中使用的计算机）和 Freefall。每个工具在镜头上都有相同的一句话说明：跳伞和自由落体一次，Ope
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, automation, claude-code, computer-use, macos, mcp
+
+---
+
+### 🌟 [awesome-ai-tools](https://github.com/eudk/awesome-ai-tools)
+- **项目语言**: 多语言
+- **星标数量**: ⭐ 628
+- **核心概述**: 19 个类别的 800 多个 AI 工具、模型和学习资源的精选列表：助手、编码代理、图像、视频和音频生成、本地 AI 等。
+- **大概是做什么的**: 由社区维护的精选目录，包含 19 个类别的 800 多个 AI 工具、模型和学习资源。该列表自 2023 年以来一直在维护。它涵盖了助手、编码工具、代理、模型 API、本地和开源 AI、图像、视频和音频生成以及围绕它们的基础设施和学习材料。每个条目都是一行：官方网站的链接以及该工具功能的简单描述。条目在每个小节内按字母顺序排序，因此位置与质量无关。没有人付费才能被列出，也没有链接带有推荐或跟踪代码。已关闭或被吸收的知名产品均记录在AI墓地中。跳转至：从这里开始 · 提供商提供的模型 · 内容 · 基准 · 最近添加 · 添加工具 · AI Graveyard 该领域的新手？这些是每个领域广泛使用的起点。它们按字母顺序命名，而不是排名，并且每个都在其类别中进行描述。 - 聊天助手：ChatGPT、Claude、Google Gemini、Microsoft Copilot — 请参阅 AI 助手和聊天机器人 - 搜索和研究：Elicit、NotebookLM、
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai, ai-research, chatgpt, claude-ai, claude-code, codex
+
+---
+
+### 🌟 [agent-skills.md](https://github.com/futantan/agent-skills.md)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 412
+- **核心概述**: 寻找出色的代理技能
+- **大概是做什么的**: Agent Skills 是 AI 代理技能的目录和浏览器。它索引技能存储库，允许您浏览和预览 SKILL.md 说明，并支持下载完整的技能文件夹以供本地使用。 - Next.js (App Router) 安装依赖项： 启动开发服务器：打开 http://localhost:3000 查看应用程序。
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-skills, ai-agents, claude-code, claude-skills, codex, directory
+
+---
+
 ## 🕔 2026-12-23 20:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 199 个候选项目中筛选出 6 个未推荐过的新项目。
