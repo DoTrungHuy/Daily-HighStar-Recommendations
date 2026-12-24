@@ -1,3 +1,67 @@
+## 🕔 2026-12-24 21:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 156 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [openSkydive](https://github.com/ThinkFlowLab/openSkydive)
+- **项目语言**: Python
+- **星标数量**: ⭐ 326
+- **核心概述**: OpenAI Skydive 的开源替代方案。通过任何型号的语音、文本或 MCP 控制您的桌面。 macOS、Windows 和 Linux。
+- **大概是做什么的**: openSkydive：OpenAI Skydive 的开源替代品 openSkydive 是适用于 macOS、Windows 和 Linux 的免费桌面代理。说出或输入任务，客服人员会通过您的应用程序单击并输入来完成任务。使用任何模型，包括在您自己的计算机上通过 Ollama 或 LM Studio 运行的模型。 Claude Code、Codex、Cursor 和其他 MCP 客户端也可以驱动它。 https://github.com/user-attachments/assets/86c48cc8-d33d-4a9b-8b21-6c6cd51c13e8 openSkydive 在 90 秒内。点击测试实时运行。这四个任务是下面的脚本演示，加速了。旁白是人工智能生成的。与传统代理相比 · 与 OpenAI Skydive 比较 · 从 0.3.1 或更早版本升级？手动安装包含latest.json（或稍后签名的版本）的第一个版本。在 Apple Silicon Mac 上，将应用程序复制到“应用程序”并再次授予 Jiuwen CUA 权限。对于 Apple Silicon 和 Windows x64 上的后续签名更新，请选择“设置”→“更新”→“安装并重新启动”。使用适合您计算机的安装程序。它包括桌面代理。您不需要克隆存储库或安装开发人员
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai-agent, claude, claude-code, codex, computer-use, desktop-agent
+
+---
+
+### 🌟 [agentlint](https://github.com/mauhpr/agentlint)
+- **项目语言**: Python
+- **星标数量**: ⭐ 317
+- **核心概述**: AI 编码代理的本地护栏。检查建议的文件更改和 shell 命令，阻止有风险的模式，并返回可操作的反馈。适用于 Claude Code、Codex、Cursor、Gemini CLI 等
+- **大概是做什么的**: 当您的编码代理工作时捕捉危险行为。 AgentLint 在本地检查建议的文件更改和 shell 命令。它阻止检测到的秘密写入和简单的强制推送到 main 或 master ，警告有风险的操作，并向您的代理提供可以采取行动的反馈。快速入门·文档·集成覆盖范围·规则说明以及受支持的预工具挂钩和标准策略。 AgentLint再次评估修改后的提案；它不会重写您的代码本身。编码代理建议将凭证放入 config.py 中。无秘密规则拒绝写入并返回原因：代理可以用环境变量查找替换文字：凭证查找已解决。修订后的操作将根据现行策略进行检查，任何其他结果仍然适用。 https://github.com/user-attachments/assets/ae9a6b72-8bf7-4b73-abe3-7f0f3b483d3b 观看 53 秒的产品概述。该演示将综合提议的行动作为数据进行评估；它不执行危险的命令。需要 Python 3.11+ 和 pipx 或 uv。最后一个命令使用您的代理名称：
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agentlinter, ai-agents, ai-safety, claude-code, cli, code-quality
+
+---
+
+### 🌟 [PawMuse](https://github.com/ConnorAILaurent/PawMuse)
+- **项目语言**: 多语言
+- **星标数量**: ⭐ 317
+- **核心概述**: 🐾 PawMuse (爪语) — 3D/2D 活体键鼠同步 AI 伴宠（Yamaha C5 四手联弹 · AI 晨晚报 · 4席云端合租 · 实宠照 0.1s 变 3D）| Live 3D Desktop AI Pet for macOS, Windows & Web
+- **大概是做什么的**: 把一只会看鼠标、陪你弹钢琴、送 AI 晨晚报、还能拉室友合租的 3D 活体小宠，养在你的桌面右下角。 简体中文 · English · 🎬 观看 / 下载 3 分 22 秒官方有声全功能宣传片（1080p MP4） ✨ 如果你也喜欢这只陪你码字的 3D 小柴犬，欢迎点亮右上角 ⭐ Star 支持！ 无需折腾复杂配置，支持 网页免装直玩 与 macOS / Windows 原生桌面端 （全新 9 套氛围主题整包全舞台 3D 换肤与商场单行左对齐 · 苹果级亲密度成长工作坊 移至档案下方并配 V1–V10 横向进度轨 · 左侧 9 项侧栏间距精密收紧零裁切 · 内置 ⚡ 自动更新 / 🖐️ 手动更新 与 64 位 SHA-256 强制校验 · 全 12 味厨师宠现场制作美食剧场 · 36 款萌宠 × 74 件衣帽穿搭 × 33 首钢琴联弹）： 平台 推荐安装包 / 入口 大小 适用环境与说明 :--- :--- :---: :--- 🌐 Web 网页版 pawmuse.feixucoffee.xyz 0 MB 浏览器打开即玩，免安装免费领养 24 款经典 3D/2D 宠物 🍎 macOS 桌面端 PawMuse-macOS-arm64.dmg 23.8 MB Apple Silicon（M1–M4，macOS 12+）常驻桌面挂件 + 自动/手动更新切换 + 顶栏「爪语」快捷切换 🪟 Windows 桌面端 PawMuse-Windows-x64-setup.exe 23.5 MB Windows 10 / 11 (x64) 常驻桌面挂件 + 自动/手动更新切换 + 系统托盘一键切换 🎬 官方有声宣传片 PawMuse-Official-Launch-16x9.mp4 106 MB 1920×1080 / 30fps / 3 分 22 秒三角色有声全功能演示（v2.1.6 最新实录） 🔐 完整性校验 SHA256SUMS.txt 285 B 全部 Release 资产的官方 SHA-256 校验值 - macOS 首次打开如遇系统安全提醒，请前往「系统设置 → 隐私与安全性」点「仍要打开」（如经微信等渠道下载遇网络隔离提醒，在终端执行 xattr -cr /Applications/PawMuse.app 即可）； - Windows 首次运行若弹出 SmartScreen 保护提示，点击 「更多信息 → 仍要运行」 即可。详见 📖 完整安装与使用指南 。 - 常驻桌面与顶栏切换 ：点击窗口 最小化 ( - ) / 关闭 ( × ) 或右上角 「📌
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: 3d-pet, ai-agent, ai-desktop-pet, desktop-companion, indie-app, macos
+
+---
+
+### 🌟 [capri-ai-desktop](https://github.com/PatchSenator/capri-ai-desktop)
+- **项目语言**: Python
+- **星标数量**: ⭐ 312
+- **核心概述**: 卡普里岛 卡普里岛 卡普里岛！ Capri — 适用于 Windows 的免费开源 AI 桌面宠物、游戏覆盖和语音伴侣。适用于 Claude Code、Ollama、DeepSeek 和 MCP 的可视化 GUI。加入 Discord 通话、启动 Steam 游戏、评论游戏并离线自动执行屏幕任务。
+- **大概是做什么的**: Capri AI — 适用于 Windows 的赛博朋克桌面宠物、游戏叠加层和语音伴侣 Capri AI Desktop 将您的 Windows 10/11 屏幕变成交互式赛博朋克工作区。您不必盯着黑暗的终端，而是可以看到一个可视桌面宠物和 AI 操作员，它栖息在您的窗口上，以 80 种语言进行交谈，加入 Discord 语音通话，并通过 Claude Code、Codex、Ollama、DeepSeek 和 MCP 服务器自动执行任务。功能 · 快速入门 · 您可以询问什么 · 工作原理 · 路线图 · 常见问题 Capri 目前可作为 Windows 的便携式版本： 格式 下载 最适合便携式 Capri-Portable.zip 从任何文件夹运行 Capri，无需安装 需要 Windows 10 或更高版本。 macOS 和 Linux 版本已在路线图中。 2. 安装和启动 - 便携式：将便携式构建放在任何文件夹中并运行它。无需安装。首次启动时，Capri 会询问要使用哪个助手。登录您的帐户或粘贴 Claude Code 、 Codex 、 Antigravity 或其他支持的助手的 API 密钥。卡普里岛从赛博朋克中汲取视觉线索：Edgerunners 和经典的 netrunner 界面。我
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, ai-companion, ai-girlfriend, ai-waifu, anime, automation
+
+---
+
+### 🌟 [TerpPilot](https://github.com/OnlyTerp/TerpPilot)
+- **项目语言**: Python
+- **星标数量**: ⭐ 303
+- **核心概述**: 与您的电脑交谈。剩下的事情它都会做。与您一起使用 Windows 应用程序的开源语音助手。
+- **大概是做什么的**: 首先要说的十件事 · 它的工作效果如何 · 完全本地运行 · 问题与解答 TerpPilot 是一款适用于 Windows 的开源语音助手，可与您的 PC 一起使用。说出您想要的内容：它会回答，按下您打开的应用程序和选项卡中的真实按钮，在屏幕上绘图，并将工作传递给您的其他人工智能代理。它在后台执行此操作，因此您的鼠标仍然是您的。在 Mac 上？ mac/ 中有一个本机应用程序。它是新的并且作用较少。 “给我画一张火箭如何进入轨道的图表。”按照计划，剪辑的运行速度快了 8 倍。剩下的就是实际速度。您需要 Windows 11，以及其中之一来思考：Claude 计划、ChatGPT 计划、API 密钥或适合您自己的型号的显卡（24 GB 效果最好）。它不需要花费任何费用。它会占用您的一些计划或密钥。计划的安装需要 1 到 4 分钟，PC 上的语音和语音需要 7 到 13 分钟，在具有快速连接的新 Windows 计算机上计时。大约 3 GB 磁盘。您自己的卡的型号是另外 17 GB 左右 什么让您的 PC 具有克劳德计划和本地语音：您的请求、文本，有时还有图片
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, chatgpt, claude, computer-use, desktop-automation, llama-cpp
+
+---
+
+### 🌟 [Wazuh-MCP-Server](https://github.com/alokemajumder/Wazuh-MCP-Server)
+- **项目语言**: Python
+- **星标数量**: ⭐ 310
+- **核心概述**: 用于 Wazuh SIEM 的 MCP 服务器：56 个工具，用于警报分类、威胁搜寻、漏洞、合规性（PCI DSS、HIPAA、GDPR、NIST、ISO 27001）和主动响应。将 Claude 或任何 LLM 连接到您的 SOC。瓦祖赫 4.8–4.14 和 5.0。 OAuth 2.1、RBAC、多集群、气隙就绪。
+- **大概是做什么的**: Wazuh SIEM 的模型上下文协议 (MCP) 服务器。让您的代理或 MCP 客户端（由本地模型支持的 Claude、Open WebUI 或任何使用 Streamable HTTP 的客户端）查询警报、代理、漏洞和合规性数据，并通过基于范围的访问控制和审核日志记录来调度主动响应。网站·快速入门·客户端·工具·安全·配置·文档·变更日志·升级 - 8 个工具集中的 61 个工具，加上第九个选择加入的威胁情报查找：警报、代理、漏洞、威胁分析、合规性（PCI-DSS、HIPAA、SOX、GDPR、NIST、ISO 27001:2022）、管理器/集群运行状况以及通过验证和回滚的主动响应。还有 10 个引导提示（包括用于警报分类、事件响应、暴力破解、IOC 调查和班次切换的 SOC 工作流程）、7 个资源和 3 个资源模板。 - 漏洞优先级：每个漏洞结果可选的 CISA KEV 和 FIRST EPSS 数据，并获取漏洞优先级，它通过利用证据而不是单独的 CVSS 对每个开放的 CVE 进行排名。每天一次完整下载提要
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: active-response, ai, ai-agents, claude, compliance, cybersecurity
+
+---
+
 ## 🕔 2026-12-24 16:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 154 个候选项目中筛选出 6 个未推荐过的新项目。
