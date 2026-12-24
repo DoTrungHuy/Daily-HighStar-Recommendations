@@ -1,3 +1,67 @@
+## 🕔 2026-12-24 06:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 196 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [CyberVerse](https://github.com/dsd2077/CyberVerse)
+- **项目语言**: Python
+- **星标数量**: ⭐ 2,176
+- **核心概述**: Self hosted, real-time digital human agent platform. Build voice-first AI agents with WebRTC, persona memory, tools, RAG, and optional digital-human video.
+- **大概是做什么的**: CyberVerse is an open-source real-time digital-human Agent framework . It uses WebRTC, persona memory, tools, RAG, and optional digital-human video capabilities to help you build AI agents centered on voice interaction. English · 简体中文 · 日本語 · 한국어 Thanks to Compshare (优云智算) for sponsoring CyberVerse! Compshare is UCloud's AI cloud platform, offering on-demand GPU rental and model API services. Its core GPU rental service provides rapidly provisioned GPU instances with usage-based billing for model, algorithm, and application development. Compshare also provides one-stop access to domestic and international models, with support for Claude Code, Codex, and direct API use. Register through this invitation link . Thanks to Vidu S for sponsoring CyberVerse! The Vidu S family of models supports real-time avatar interaction and video editing. Vidu S can turn a single image into a talking avatar whose lip movements, facial expressions, and gestures follow its speech. In CyberVerse, you can define your character’s personality, choose a voice, and talk to them in real time through Vidu’s cloud
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, ai-companion, digital-human, digital-life, jarvis-assistant, lip-sync
+
+---
+
+### 🌟 [piratecontextprotocol](https://github.com/thom-heinrich/piratecontextprotocol)
+- **项目语言**: Python
+- **星标数量**: ⭐ 616
+- **核心概述**: A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.
+- **大概是做什么的**: All you need is a link to connect any internet-enabled LLM to anything you control. Pirate Context Protocol (PCP) is an open protocol that lets AI agents use applications through ordinary HTTPS links. You decide what each link lets an agent read or change. The first page shows the available data and actions. The agent needs a browser or web tool that can open the link. Its permissions determine which follow-up requests it can make. Start a free 60-minute workspace without registration. Add a note or task and copy a read-only or read/write link for your agent. Use test data only. You can delete the workspace early to stop both links. Verify that an agent's first write actually happened. To keep workspaces on your own machine, give a coding agent with terminal access this prompt. Installation guide · Docker · Server source · Temporary workspace source Run the dashboard and MCP editor from this checkout (Python 3.11+) From the repository root on Linux, macOS or WSL, run Open http://127.0.0.1:8766/ . Create a workspace if you need one. To run the standalone agent listener, use pcp serve
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: agent-to-agent, ai-agents, capability-urls, hypermedia, llm, mcp
+
+---
+
+### 🌟 [plugin](https://github.com/VideoAIGuard/plugin)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 857
+- **核心概述**: 面向 B 站、抖音与小红书的 AI 内容治理浏览器扩展：AI 文案评分标注、十万级外部黑名单与社区共享评论屏蔽池
+- **大概是做什么的**: 面向 B 站、抖音与小红书网页端的开源 AI 内容治理浏览器扩展。 项目官网 · vag.xiaobaozi.cn · 如果 VideoAIGuard 帮你高效辨别 AI 文案并净化了评论区，欢迎点一个 Star，让更多 B 站用户找到它。 VideoAIGuard 是一款面向 B 站、抖音与小红书网页端的 AI 内容治理浏览器扩展。在 B 站提供视频 AI 文案评分与标注，在三平台统一提供 突破平台黑名单人数上限的本地十万级外部黑名单 与 AI 复核社区共享屏蔽池 ，帮你快速筛出好内容、长久保持评论区清爽。 分析视频标题、简介与字幕给出 AI 感评分，支持在视频信息区提交「疑似 AI 文案」或「非 AI 文案」标注。 从 B 站原生评论菜单提交「疑似 AI 评论」，本机立即折叠该作者评论，并由服务端复核后同步至共享名单。 平台 视频 AI 文案评分 评论区三分类屏蔽 个人主页三分类屏蔽 十万级本机外部黑名单 社区共享屏蔽池 :--- :---: :---: :---: :---: :---: B 站 （ bilibili.com ） ✅ ✅ 评论右侧「⋯」 ✅ 主页右上角「⋯」 ✅ ✅ 抖音 （ douyin.com ） — ✅ 评论右侧「⋯」 ✅ 主页右上角「⋯」 ✅ ✅ 小红书 （ xiaohongshu.com ） — ✅ 评论右侧「⋯」 ✅ 主页右上角「⋯」 ✅ ✅ - 突破平台黑名单上限（十万级外部黑名单） ：不占用 B 站（1000 人上限）、抖音、小红书原生拉黑名额，本地可容纳 10 万+ 屏蔽账号，并在独立高级设置页支持按平台检索、一键解封与 JSON 导入/导出备份。 - 三平台评论与主页治理 ：在 B 站、抖音、小红书评论区及个人主页原生菜单中一键标记 AI 账号、广告号或诈骗引流，本机零延迟隐藏，并由社区 AI 复核后同步至全网共享屏蔽池。 - 视频 AI 文案评分 ：分析 B 站视频标题、简介与字幕内容，在首页卡片与播放页展示三档 AI 感评分和社区标注。 - 识别无字幕视频 ：可选用 Groq Whisper 转录音频，再进行视频 AI 文案分析。 - 社区共享与众包 ：检测评分、文案标注与三平台屏蔽名单均在后台静默同步，并开放实时共享审核数据看板与开源后端。 - 模型与后端自由 ：支持 OpenAI 兼容、Anthropic 兼容、System One 与本地模型（Ollama / LM Studio / vLLM），并可在高级设置页自由配置多个主用/备用共享后端。 - 保留完全控制权 ：高级设置页提供分平台屏蔽开关、封面角标开关、
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: ai-content-detection, bilibili, blocklist, browser-extension, chrome-extension, douyin
+
+---
+
+### 🌟 [matter](https://github.com/current/matter)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 332
+- **核心概述**: The best way to control Claude Code, Codex and more from any computer or phone
+- **大概是做什么的**: a mac app for running claude code, codex, grok build and your other coding agents side by side, on the subscriptions you already pay for. https://github.com/user-attachments/assets/3fe2f0cd-c7bb-4320-b3a9-657061867bdb Matter drives the agents installed on your machine through their own sign-ins: claude code, codex, grok build, opencode, antigravity, kiro, pi, muse code, fx and any acp agent. - the sidebar starts with the threads waiting on you, and cmd+shift+u jumps to the next one. - subagents spread across every account you've signed in to, starting with the ones that have the most usage to spend before their limits reset. - plan and goal modes, for working out a plan first or describing an outcome to reach. - a tasks board where starting a task opens an agent thread. - the mac notch shows what your agents are doing, and you can approve a request from it. - optional add-ons: bots with their own memory and schedules, a local design canvas, voice mode and claude cloud sessions. they are off until you turn them on. - Matter sends no analytics or crash reports. the feature guide covers
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, claude-code, codex, coding-agents, developer-tools, electron
+
+---
+
+### 🌟 [Awesome-LLM-KV-Cache](https://github.com/Zefan-Cai/Awesome-LLM-KV-Cache)
+- **项目语言**: 多语言
+- **星标数量**: ⭐ 478
+- **核心概述**: Awesome-LLM-KV-Cache: A curated list of 📙Awesome LLM KV Cache Papers with Codes.
+- **大概是做什么的**: Awesome-LLM-KV-Cache: A curated list of 📙Awesome LLM KV Cache Papers with Codes. This repository is for personal use of learning and classifying the burning KV Cache related papers! 📖Trending Inference Topics🔥🔥🔥 📖KV Cache Compression🔥🔥 📖KV Cache Merge🔥🔥 📖Budget Allocation🔥 📖Query-Aware KV Retrieval🔥 📖Cross-Layer KV Cache Utilization🔥 📖KV Cache Quantization🔥 📖Low-Rank KV Cache Decomposition🔥 📖Trending Inference Topics (©️back👆🏻) Date Title Paper Code Recom Comment :---: :---: :---: :---: :---: :---: 2024.05 🔥🔥🔥[DeepSeek-V2] DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model(@DeepSeek-AI) [[pdf]](https://arxiv.org/pdf/2405.04434) [[DeepSeek-V2]](https://github.com/deepseek-ai/DeepSeek-V2) ⭐️⭐️⭐️ 2024.05 🔥🔥🔥[YOCO] You Only Cache Once: Decoder-Decoder Architectures for Language Models(@Microsoft) [[pdf]](https://arxiv.org/pdf/2405.05254) [[unilm-YOCO]](https://github.com/microsoft/unilm/tree/master/YOCO) ⭐️⭐️⭐️ 2024.06 🔥🔥[ Mooncake ] Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving(@Moonshot AI) [[pdf]]
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: kv-cache, kv-cache-compression, kv-cache-quantization, llm
+
+---
+
+### 🌟 [tool-eval-bench](https://github.com/SeraphimSerapis/tool-eval-bench)
+- **项目语言**: Python
+- **星标数量**: ⭐ 458
+- **核心概述**: Deterministic LLM serving & tool-calling benchmark: 109 scenarios, stack doctor, KV-cache & latency probes, quant KL drift, and A/B cards for vLLM, SGLang, llama.cpp, Gemini & Anthropic.
+- **大概是做什么的**: Test whether your LLM serving stack actually handles tool calls, and verify quant fidelity and throughput from the same CLI. tool-eval-bench runs 109 scenarios in total across 16 categories: 69 standard deterministic scenarios in categories A-O plus 40 Hard Mode scenarios in category P on request, targeting OpenAI-compatible /v1/chat/completions endpoints as well as the native Gemini and Anthropic Messages APIs. Where supported by the server, it also checks chat templates, KV prefix-cache behavior, SSE buffering, token-distribution KL drift, throughput, long-context retrieval, toolset scale, accuracy, and llama.cpp /v1/systemone decision models. Each tool-calling scenario observes one assistant conversation against deterministic mock tools with realistic payload noise (not open-ended multi-agent delegation). See for the full benchmark comparison. You can also install with pip install tool-eval-bench , run via development checkout. Run a quick check against a local server (omit --base-url to scan common local inference-server ports and pick the first compatible model listing): Capabil
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agentic, anthropic, benchmark, cli, evals, function-calling
+
+---
+
 ## 🕔 2026-12-24 01:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 197 个候选项目中筛选出 6 个未推荐过的新项目。
