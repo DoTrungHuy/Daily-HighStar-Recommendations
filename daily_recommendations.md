@@ -1,3 +1,67 @@
+## 🕔 2026-12-25 07:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 229 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [LokoSpace-AI-Desktop](https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 1,453
+- **核心概述**: Multi-agent AI desktop & Agent Harness for enterprise FDE. Bring Claude Code, Codex and DeepSeek Harness into one group chat with SOP approvals, MCP and an AI plugin marketplace. On-premises deployment. 企业级 FDE 落地、多智能体群聊、AI 业务插件开发与商业化、私有化部署、端侧算力盒子、FDE 学习实训。
+- **大概是做什么的**: LokoSpace AI Desktop 将行业专业知识转化为可交付的 AI 产品。有哪些事情是您一直知道如何做得更好，但从未有能力去实现的？ LokoSpace 是一款企业多代理 AI 桌面和用于正向部署工程 (FDE) 的代理线束。将 Claude Code、Codex 和 DeepSeek Harness 引入多代理群聊中。运行人机交互 SOP 工作流程并获得批准，将工具与 MCP 连接，并通过 AI 插件市场构建和销售业务插件。有关私有部署和边缘 AI 设备的信息，请联系我们。开源 · 运行您的第一个交易报价 800 个单位每单位 122.32 美元，两次计算均返回 97,856 美元。开发环境 第一步 在 LokoSpace 内部 打开插件工作区。本地开发无需单独登录。按照代理的指导，然后导入并测试您的插件。 Codex、Claude Code 或其他 MCP 客户端 连接 LokoSpace MCP，授权您的帐户并与您的代理一起构建。将插件导入 LokoSpace。根据客户订单检查规则、成本、批准和输出。接受后私下分发
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-collaboration, agent-harness, agent-orchestration, ai-agents, claude-code, codex
+
+---
+
+### 🌟 [traccia-py](https://github.com/traccia-ai/traccia-py)
+- **项目语言**: Python
+- **星标数量**: ⭐ 570
+- **核心概述**: 在 AI 代理运行之前停止其错误的 LLM 或工具调用。 OpenTelemetry 原生 Python SDK，用于跟踪、评估和运行时策略，例如支出上限、循环限制和工具块。可与 OpenAI Agents SDK、LangChain 和 CrewAI 配合使用。
+- **大概是做什么的**: AI代理控制平面。观察、评估、管理和证明您的代理所做的事情。一个开源 Python SDK，用于跟踪、评估、提示管理和运行时治理，基于 OpenTelemetry 构建。文档 · 快速入门 · TypeScript SDK · 免费帐户 · 变更日志 - 观察。 init() 跟踪每个 OpenAI、Anthropic、Gemini 和 Groq 调用，以及每个跨度的令牌和成本。将跟踪发送到 Traccia 或任何 OTLP 后端。 - 评价。使用评估（）在本地或作为保存的实验对数据集上的代理进行��分，并在质量下降或成本或延迟超出限制时使拉取请求失败。版本提示并在运行时加载它们。 - 治理。在运行之前检查每个 LLM 和工具调用：停止超支、循环或调用错误工具的代理。 - 证明。在合规中心保留欧盟人工智能法案和 HIPAA 的证据。 Traccia 中运行一个代理：成本、代币、每个 LLM 和工具调用以及每个调用需要多长时间。无需 Traccia 帐户。此示例需要一个 OpenAI API 密钥。 2. 跟踪您的第一次调用 每个 LLM 跨度都会记录模型、令牌、成本、提示、完成和延迟。它p
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-control-plane, agent-observability, agentic-ai, ai-agents, ai-governance, anthropic
+
+---
+
+### 🌟 [world-taste](https://github.com/StarKnightt/world-taste)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 475
+- **核心概述**: 让您的编码代理体验 3D 世界。艺术指导、真实参考和浏览器检查 Three.js 版本。
+- **大概是做什么的**: 如果它让你的世界变得更美好，星星可以帮助其他建设者找到它。一种代理技能，用于在浏览器中构建 3D 世界，在一天中的实时时间读取为真实地点：三.js、react-三光纤或 WebGPU 场景、浏览器游戏、步行环境、立体模型和电影游乐设施，从摄影到手工制作的任何风格。向代理商询问 3D 世界，您通常会得到相同的东西：平面光、绿色的塑料水、漂浮在天空中的相机。世界品味用过程取代了它。代理宣布世界和人们会记住的一个镜头，选择二十一个艺术方向之一（每个艺术方向都有太阳角度、太阳颜色、雾、曝光和调色板的真实数字），为它计划的每个相机收集真实的参考照片，然后一次构建一个系统：地形、天空和光线、水、草、树木、道具、角色、音频。在每个系统之后，它都会在真实的浏览器中打开世界，从固定摄像头截取屏幕截图，测量帧，将它们放在参考旁边并修复最大的差异。除非有证据，否则世界尚未完成：一张没有任何内容的联系表
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: 3d, 3d-game, agent-skill, agent-skills, ai-agents, browser-game
+
+---
+
+### 🌟 [OpenPE](https://github.com/Open-Power-Electronics/OpenPE)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 512
+- **核心概述**: 面向电力电子工程师的 AI-Native 工作台
+- **大概是做什么的**: OpenPE 是一个面向电力电子工程师的开源 AI 原生桌面工作台，基于原生 KiCad 10 项目文件构建。与代理以及原理图、布局、装配和源代码编辑器一起工作。编辑们共享一个本地项目和撤消历史记录。 OpenPE 检测 Codex、Claude Code、DeepSeek Harness、Pi 和 Antigravity 的本地 CLI，包括选定的桌面安装。在 设置 → 代理 中，检查检测到的路径，使用文件夹按钮选择受信任的 CLI 或恢复自动检测。 OpenPE 会记住该计算机上的每个选择。通过提供商登录。兼容的运行时使用范围工具来检查打开的项目并提出原理图、PCB 和装配编辑或运行支持的模拟。在审阅模式下，您可以决定应用哪些建议的编辑。请参阅代理工具。使用标题栏左上角的切换侧边栏隐藏或显示对话，而不会丢失草稿。在 Workbench 聊天中，输入 @ 以引用原理图元件、网络或图纸。单击发送的参考以在绘图上找到它。在行首输入 / 以开始 n
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent, eda, power-electronics
+
+---
+
+### 🌟 [SaturnCAD-Skill](https://github.com/Haruhi764/SaturnCAD-Skill)
+- **项目语言**: Python
+- **星标数量**: ⭐ 564
+- **核心概述**: 针对可编辑 DXF、AutoCAD DWG 和 PDF 的证据驱动 2D CAD 绘图和质量检查
+- **大概是做什么的**: SaturnCAD-Skill — AI CAD 自动绘图与 AutoCAD 自动化 English · Agent Skill · 工作流 · 验收记录 · 更新日志 SaturnCAD 是我为 Codex 开发的开源 AI CAD 自动绘图 Skill，结合可编辑二维 DXF 制图、限定范围的图纸修改和证据驱动工程验收（OQA）。纯 Python DXF 工作流不依赖 AutoCAD；Windows 完整版 AutoCAD 可用于原生 DWG、PDF 出图。 快速安装 · 工程案例 · 证据驱动 · 适用范围 · 技术证据索引 1.5.0 · 让标注在保存、重开和编辑后保持一致 米制模型标成毫米，重新打开图纸后还能读对吗？在 AutoCAD 2023 的底板样本中，0.2 m 和 0.1 m 的尺寸在移动、恢复、保存和重开后仍显示 200 mm 和 100 mm。A-02 立面图的 12 处旋转尺寸也完成了编辑恢复对照。首次刷新仍可能改变文字留白，详见实测范围与限制。 先看这组图。左、右两份图在保存后都重新读过，16 个跨度、32 个见证点和 652 mm 总长保持一致。同一尺寸链的相邻标注高度变化从 15 处降至 0 处。图像直接取自两份 DXF 的纸空间。相邻层级次数只衡量这条链的可读性，不给整张图打分。 - 试用 · 在新目录运行 · 原创图纸和复现方法 · 这次解决了什么 - 核查 · 工程架构 · 分专业能力 · 完整性能数据 · 证据及限制 出图前可重新读取 DXF，检查线性标注能否按原值、原位置重建。局部修改可追踪相关对象，图纸空间可检查多个视口和字形轮廓。自动���查保留独立审阅要求。 V1.2.0 增加原生任务超时与检查点、五类专业图纸验收、逐页打印对照。适用范围和升级方法见安装与兼容性。 V1.3.0 工程可靠性与智能标注升级 内置 OmniGB 标准题录与五类专业制图配置。可排布指定尺寸和引线、避让填充与延伸线冲突，并以 OQA 核查尺寸量值、尺寸链、文字、图框和工艺连接。支持五种模型单位、原生 CAD 图元、矢量 PDF 提取及叠图。工程参数、条款适用性和专业签认需人工复核。制图配置与验收 五类专业配置的来源和尺寸关联限制见 OmniGB 审计与兼容性。 真实 SaturnCAD 生成的 DXF 几何动画回放与 OQA 验收展示，非 AutoCAD 实时录屏。 工程案例 · Drawing Portfolio 以下为 AutoCAD 2023 原生出图，使用仓库公开的合成参数复现。点击图纸可查看原图。 01 / 阶梯传动轴 02 / 带凸
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: 2d-cad, agent-skills, ai-agents, ai-cad, autocad, automated-drafting
+
+---
+
+### 🌟 [NeuralDeskApp](https://github.com/vakovalskii/NeuralDeskApp)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 332
+- **核心概述**: 多才多艺，几乎本地化，最终合理的助手🔫
+- **大概是做什么的**: 多功能、几乎本地、最终合理的助手 具有本地模型支持的桌面 AI 助手 https://github.com/user-attachments/assets/a8c54ce0-2fe0-40c3-8018-026cab9d7483 - ✅ 任务规划 — 带有进度跟踪的可视化待办事项面板，每个会话都保留 - ✅ 计划任务 — 通过自动执行创建提醒和重复任务 - ✅ OpenAI SDK — 完整的 API 控制，兼容与任何 OpenAI 兼容的端点 - ✅ 本地模型 - vLLM、Ollama、LM Studio 支持 - ✅ 代码沙箱 - JavaScript（Node.js 虚拟机）和 Python（系统子进程）执行 - ✅ 文档支持 - PDF 和 DOCX 文本提取（捆绑，开箱即用） - ✅ 网页搜索 - 用于互联网搜索的 Tavily 和 Z.AI 集成 - ✅ Telegram 解析 - 通过反应、视图、自动滚动旧帖子来渲染 t.me 频道 - ✅ 安全性 - 用于安全文件操作的目录沙箱 - ✅ 跨平台 - Windows、macOS、Linux，具有适当的 shell 命令 - ✅ 现代界面 - React + Tauri，具有平滑的自动滚动和流式传输 - ✅ 消息编辑 - 编辑和重新发送具有历史截断的消息 - ✅ 每个会话
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, ai-assistant, cross-platform, desktop-app, function-calling, llama
+
+---
+
 ## 🕔 2026-12-25 02:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 206 个候选项目中筛选出 6 个未推荐过的新项目。
