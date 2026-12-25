@@ -1,3 +1,67 @@
+## 🕔 2026-12-25 17:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 175 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [local-mcp](https://github.com/ssesweb/local-mcp)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 578
+- **核心概述**: LocalMCP - Zero-server multi-agent orchestration across 67+ AI engines & local system MCP runtime with smart tunneling
+- **大概是做什么的**: Zero-server LocalMCP — for every local AI. No login · Free public URL · ChatGPT / Gemini / Muse / Grok Bot · Codex / AGY / Claude agent mesh · Mobile remote control English · 简体中文 · 繁體中文 · 日本語 · Español · 한국어 · Français · Deutsch · Português All devices · Self-hosted tunnels · 0 telemetry Platform Package Direct Download Windows x64 Installer (Recommended) LocalMCP-win-x64.msi Windows x64 Portable LocalMCP-win-x64-portable.zip macOS Apple Silicon LocalMCP-mac-arm64.dmg Linux x64 Desktop (Coming soon) Stable releases · Preview Android App (Preview) LocalMCP-android.apk - AI Auto-Setup & Config (Win / macOS / Linux) (AGENT SETUP.md) — install, lock a fixed domain, or troubleshoot in one prompt: Connect Gemini, ChatGPT, Muse & Grok Bot in 1 min 01 · Start & Copy URL Click the center ring, then Copy Connector URL . Gemini ( Customize ) · ChatGPT ( Custom MCP ) · Muse · Grok Bot. Check status, search files, edit code, or run commands. Connect Phone & Install Android Open Workbench after connecting and scan via camera for web, or tap Scan QR to Connect PC in the Android app ( Workbench → D
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, android, chatgpt, claude-code, codex, gemini
+
+---
+
+### 🌟 [AgentFigureGallery](https://github.com/Dsadd4/AgentFigureGallery)
+- **项目语言**: Python
+- **星标数量**: ⭐ 431
+- **核心概述**: Self-evolving visual taste memory and scientific plotting reference gallery (16k+ Nature-style figures) for Claude Code, Codex, Cursor, Antigravity, and other coding agents.
+- **大概是做什么的**: Self-evolving visual taste memory for scientific plotting agents. AgentFigureGallery brings together 16,341 visual figure references primarily from Nature and its sister journals alongside open-source plotting code, learns your personal aesthetic preferences over time, and continuously evolves how Claude Code, Codex, Cursor, Antigravity, Gemini CLI, OpenCode, and Windsurf design publication-ready figures. Same synthetic single-cell & spatial dataset across 3 generations — from default prompt-only output ( Gen 0 ) to reference-guided ( Gen 1 ) to a publication-grade multi-panel plate ( Gen 3 ) shaped by personal taste memory. Inspect full-resolution Gen 3 plate & reproducible script → Click to inspect the full-resolution Gen 3 multi-panel sample (100% synthetic, reproducible) Why Self-Evolving Taste Memory? Static prompts produce the same generic plots every time. AgentFigureGallery closes a continuous 4-layer evolution loop that gets sharper with every figure you make: - Generalizes to unseen figures : Liking low-saturation, high-density references boosts similar unseen candidates ac
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-skill, agent-tools, ai-agent, bioinformatics, cell-style, claude-code
+
+---
+
+### 🌟 [agent-trace](https://github.com/Siddhant-K-code/agent-trace)
+- **项目语言**: Python
+- **星标数量**: ⭐ 311
+- **核心概述**: Before you merge an agent's pull request, see what its session did and did not prove. Local, no LLM. Reads Claude Code, Codex, Copilot, Cursor/Grok Build, Gemini CLI and OpenCode sessions, plus Entire checkpoints, git-ai notes and Agent Trace records.
+- **大概是做什么的**: Before you merge an agent's pull request, see what its session did and did not prove. Used by Meta, ByteDance, Zama.ai &amp; more &emsp;&emsp;&emsp; &emsp;&emsp;&emsp; The project is agent-trace. Its package and command are agent-strace , with an extra s , after the Linux tracer strace . It records a coding agent's session as local files, then reads that recording for the pull request. - review posts findings on the pull request. - share writes a privacy-minimized evidence packet for the reviewer. - cognitive-debt shows how much agent-written code merged without review. agent-strace is not the Agent Trace spec from Cursor and Cognition, but review and cognitive-debt read its records and git-ai notes. Entire records agent sessions and can review them with LLM agents. agent-strace grades what a session proved, with no model, and can read Entire checkpoints. Experimental. Do not treat it as a production security boundary without your own threat model, controls, and testing. Restart the agent to load the hooks. Codex users need to review and enable the agent-strace hooks in Settings Hook
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-observability, agent-skills, agent-trace, agents, ai-agents, ai-code-review
+
+---
+
+### 🌟 [mulmoterminal](https://github.com/receptron/mulmoterminal)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 300
+- **核心概述**: Run multiple Claude Code and Codex sessions in parallel — a browser terminal grid that shows which agent needs you. Local, tmux-backed, MIT.
+- **大概是做什么的**: English · 日本語 · 简体中文 · 繁體中文 · 한국어 Run multiple coding-agent sessions in parallel — and see which one needs you. A browser terminal for parallel AI coding agents : several sessions side by side, each in its own cell, with the one that needs you marked in colour. Claude Code is the default and six more CLIs are first-class — Codex, Antigravity, Grok, Muse, GitHub Copilot CLI and Cursor CLI. Vibe coding with a single agent needs nothing but a shell — this is for when you run several and lose track of which is waiting. Sessions survive a reload (tmux), work isolates in git worktrees , and a phone push reaches you when a turn finishes. Every cell is a real pty. htop , lazygit , a dev server and Claude Code are the same kind of object here — which is why the one-session-per-worktree limit applies to agents only , and a shell or a yarn dev launcher can sit in the same worktree an agent is working in. The grid, live — each cell coloured working , done or needs you . https://github.com/user-attachments/assets/0b8dd582-6c0d-4be3-b0b4-3740ad0bdba6 90 seconds, with sound: one agent, then a grid
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-orchestration, agentic-coding, ai-agents, ai-coding, claude-code, codex
+
+---
+
+### 🌟 [zeqi](https://github.com/banbanzhige/zeqi)
+- **项目语言**: Java
+- **星标数量**: ⭐ 308
+- **核心概述**: 择栖 ZeQi · 面向普通人的免费本地 AI 求职决策工作台｜聚合 Boss直聘 / 智联 / 猎聘 / 51job / 央国企 / 广西人才网 / 外聘网，打破市场信息不对称，查真实薪资与技能需求、量化筛岗推荐、自动蹲好岗即时推送抢先机，零代码零提示词一站搞定 AI 背调、专岗简历优化、面试备战与谈薪选 Offer。
+- **大概是做什么的**: 让每一个普通人，都能用 AI 选好下一份工作 聚合 Boss / 智联 / 猎聘 / 51job / 央国企 / 广西人才网 / 外聘网 7 大平台 ，一处看清真实行情、告别来回刷屏； 不做无脑海投 —— 后台免费 24 小时自动蹲岗、打分排雷、高分好岗定制择优推到微信 / 手机 ； AI 拆解求职方向、联网背调公司、据实逐岗改简历、做沟通与面试参谋、算时薪选 Offer 。 B 站视频演示 &nbsp;·&nbsp; 五大核心能力 &nbsp;·&nbsp; 90 秒上手 &nbsp;·&nbsp; 反馈交流群 &nbsp;·&nbsp; 实机演示（宋瓷天青主题 · 示例数据）· 市场行情与技能热榜 TOP20、写字楼商圈热力地图、10 维打星权重与多 Offer 有效时薪对比 · 前往 B 站观看完整视频 免费与防骗声明 ：择栖（ZeQi）面向个人求职者 永久免费 ，唯一官方源码与哈希校验基准为本仓库 GitHub Releases；作者从未在闲鱼、淘宝、小红书、付费社群、课程或任何第三方平台售卖安装包、激活码、会员或代装服务—— 凡遇到收费均属未经授权的倒卖或诈骗，请切勿付款、勿运行来历不明的二次打包程序并及时举报。 先看清行情 ：用「探索寻岗」和 AI 拆解方向，摸清同城 / 全国真实薪资与学历门槛 盯国企避雷 ：免登录追央国企 / 事业单位 / 24365 新公告，临近截止提醒、自动拦下外包与培训贷 据实磨简历 ：只按你的真实经历逐岗改简历、备面试反问，被深挖也不露怯 自动打分择优推 ：多平台后台自动盯新岗，按自定义 10 维标尺打分排雷，只把高分好岗推到手机、抢先机不刷屏 投前看清底细 ：AI 联网查公司口碑与裁员舆情，高薪画饼岗直接劝退 高效闭环复盘 ：逐条确认后低风控发出，沟通回复、面试与拒岗原因一站整理 静默蹲好岗位 ：缩进托盘长期盯盘、不堆垃圾，自定门槛，达标 S/A 高分好机会直推手机提醒 隐身多线推进 ：现东家自动屏蔽、多方向独立追踪，外聘网驻外自动防押金坑 算清再定去留 ：把问出的加班与通勤补进档案重评，折算真实时薪理性选 Offer 公司招人有专业系统自动筛简历、看数据、做背调；择栖把这套能力反过来装到你自己的电脑上。和市面上只管“无脑群投”的脚本不同，择栖专注把三件事做到位： 聚合 7 大平台看清行情、本地免费自动打分择优蹲好岗、按需请 AI 查底细和做决策 ——不用再每天打开七个软件人肉刷屏，让真正适合你的好岗位自动挑出来主动敲门。 求职真实问题 手动刷 App 自动海投脚本 贴 JD 问纯 AI 择栖（ZeQi） :--- :-
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: 51job, ai, boss-zhipin, career, desktop-app, interview
+
+---
+
+### 🌟 [spellbook](https://github.com/majiayu000/spellbook)
+- **项目语言**: Python
+- **星标数量**: ⭐ 310
+- **核心概述**: Cross-runtime skills for Claude Code, Codex, and multi-agent workflows.
+- **大概是做什么的**: 122 Cross-Runtime Skills 7 Claude Code Agents One Command Install A cross-runtime skill library for Claude Code, Codex, and multi-agent workflows. What changes with a skill? In one Python audit, the request alone found 8 of 10 planted issues in 244 seconds. With codebase-audit , the run found 10 in 432 seconds, including setup. It caught a stale cache key and a missing retry setting. A smaller comparison ended in a tie. Try this Experimental workflow on a disposable checkout. Choose your coding agent when prompted. Review this project with codebase-audit. Give the file, trigger and verification steps for each issue. Separate unconfirmed risks. Do not write or edit files. Reproduce one finding before accepting it. Try the fixture or browse individual skills. Tier What it means Recommended Repeated comparisons show a benefit on a specific task. Experimental Try a workflow and verify the result. Evidence is limited or absent. Reference Consult a guide, pattern or template. List available skills with npx skills add majiayu000/spellbook --list . The five workflow bundles are optional. Spe
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-skills, ai-agent-skills, ai-agents, ai-coding-assistant, automation, claude
+
+---
+
 ## 🕔 2026-12-25 07:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 229 个候选项目中筛选出 6 个未推荐过的新项目。
