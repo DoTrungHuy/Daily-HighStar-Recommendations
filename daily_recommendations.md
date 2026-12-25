@@ -1,3 +1,67 @@
+## 🕔 2026-12-25 22:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 173 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [was-node-suite-comfyui](https://github.com/WASasquatch/was-node-suite-comfyui)
+- **项目语言**: Python
+- **星标数量**: ⭐ 1,932
+- **核心概述**: 像专业人士一样创建图像并完成它们，通过即时编辑、遮罩、修饰和电影级颜色。导演人工智能电影，将照片变成高斯溅射世界，并将人工智能代理构建到您控制的模块化、可重复的工作流程中。 ComfyUI 的 860 多个节点、180 多个示例工作流程、具有 RAG 和 MCP 的本地或托管 LLM，无需额外安装即可启动。
+- **大概是做什么的**: ComfyUI 920 个节点。图像、视频、3D、语言模型以及它们之间的管道。麻省理工学院自 2023 年起 · 超过 100 万次下载 · 没有安装，除非您要求安装，否则什么都不会获取 安装 · 里面有什么 · 托管服务 · 节点参考 · 功能 · 195 个示例工作流程 · 模型 · 配置 · 从 v2 升级 程序数学函数的亮点 效果、动画、3D 世界和由块构建的 PBR 材料：噪声、图案、公式、点、实体、声音。实时视图、时间线、无缝循环和图块、进出着色器、编写图形的语言模型以及 192 个蓝图。 9 个示例工作流程 · 观看视频 图像生成和采样 平铺和仿射采样器、噪声整形、移位和调度控制、模型量化、LoRA 堆栈、Steppe 潜在升级。 22 个示例工作流程裁剪和恢复编辑、编辑区域、MiniMax H3 图像、Fibo 2.0、BluePixel 4K。 11 个示例工作流程照片和胶片外观原始风格开发、胶片库存、暗室、烘焙到 LUT 中的外观。颜色、HDR 和范围 级别、LUT、ACES 和颜色空间、线性 li
+- **有什么用**: 适合用于计算机视觉、图像处理、分类检测分割任务学习，也可以参考其中的数据处理、模型结构和实验流程。
+- **技术标签**: animation, audio, color-grading, comfyui, comfyui-nodes, document-processing
+
+---
+
+### 🌟 [t3os](https://github.com/pingdotgg/t3os)
+- **项目语言**: Python
+- **星标数量**: ⭐ 556
+- **核心概述**: 适合您的代理的操作系统。相当马虎。早期阿尔法。当心。
+- **大概是做什么的**: 这是早期的 alpha 版本。谨慎使用。对于所有问题，我提前表示歉意 🙃 t3os 不适合您。这也不适合我。 t3os 是为您的代理而构建的。如果您只有一台计算机，则不应使用 t3os。如果您打算实际打开并查看安装此操作系统的计算机，则不应使用 t3os。如果您想要外部维护良好且可靠的东西，您不应该使用 t3os。如果您想要一个实际的操作系统，t3os 不适合您。如果你发现自己感到沮丧，你的代理没有他们需要的东西，他们浪费令牌调用你的 Mac 不支持的语法，他们在你想做的所有事情上遇到权限错误，他们无法截取屏幕截图来显示他们正在做什么，当你并行工作时，多个线程经常互相干扰并导致问题，你的资源没有得到正确利用，因为随机权限系统浪费了你一半的 CPU，这实际上只是一堆黑客行为。您知道您的机器可以为您的代理做更多事情，而且它是
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, autoinstall, claude-code, codex, computer-use, homelab
+
+---
+
+### 🌟 [lacp](https://github.com/0xNyk/lacp)
+- **项目语言**: Shell
+- **星标数量**: ⭐ 312
+- **核心概述**: 针对 Claude、Codex、Hermes 和其他 CLI 编码代理的本地优先策略、证据、内存和恢复控制。
+- **大概是做什么的**: 编码代理的本地策略、证据和恢复控制。 LACP 通过确定性路由、批准门、执行记录、内存控制和回滚路径封装了 Claude、Codex、Hermes 和其他 CLI 代理。它在您的计算机上运行并保持远程执行选择。开发状态：主要和GitHub版本是v0.10.1。 Homebrew 的最后一次瓶装版本可能会延迟，直到水龙头更新为止； brew install --HEAD 跟踪 main 。 Git 工作树隔离文件，而不是端口 - 请参阅运行时隔离。 - 为什么团队采用 LACP LACP 是本地执行包装器和控制平面。编码代理主机仍然拥有其模型、工具、会话和接口。 LACP 拥有围绕运行的合同：可以在哪里执行、适用哪个风险等级、何时需要批准、必须保留哪些证据以及如何恢复失败的更改。执行风险层、预算、上下文合同、会话指纹以及本地或远程沙箱路由。验证浏览器、API 和合同证据通过 PR 预检和发布门进行体现。内存会话内存、Obsidian 工作流程、摄取、可选
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-harness, ai-agents, claude-code, codex, control-plane, hermes
+
+---
+
+### 🌟 [pi-gpui](https://github.com/bytesbay/pi-gpui)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 306
+- **核心概述**: pi 编码代理的本机 GUI，使用 Rust 和 GPUI 构建。适用于 macOS、Linux 和 Windows（测试版）。
+- **大概是做什么的**: pi 编码代理的本机 GUI，使用 Rust 和 GPUI（Zed 背后的 UI 框架）编写。没有 Electron，就没有网络视图。它通过 RPC 运行您已有的 pi，并具有与您在终端中使用的相同模型、扩展、技能和会话。适用于 macOS、Linux 和 Windows。该应用程序在磁盘上占用大约 25 MB 的空间，其窗口在大约 0.4 秒内打开，空闲时使用大约 75 MB 的内存。 pi 的 Electron 客户端需要 0.5 到 1.1 秒和 190 到 430 MB。在没有打开任何项目的情况下，在 M1 Pro 上使��� 0.1.11 测量速度和内存，计算每个应用程序自己的进程（方法和脚本）。 -111?logo=apple&logoColor=white) -111?logo=linux&logoColor=white) -111?logo=windows&logoColor=white) 网站 · 下载 · 插件 · 中文 此录音中的模型回复是有脚本的，因此拍摄是可重复的。应用程序、文件编辑和货物测试运行都是真实的。 macOS（Apple Silicon 和 Intel、macOS 13 或更高版本）或者从版本下载 Pi-GPUI- -aarch64.zip (Apple Silicon) 或 Pi-GPUI- -x86 64.zip (Intel) 并将应用程序移至应用程序。发布版本均使用开发者 ID 证书进行签名并经过 Apple 公证。这
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-coding-agent, claude-code, codex, coding-agent, desktop-app, gpui
+
+---
+
+### 🌟 [better-claude](https://github.com/midudev/better-claude)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 342
+- **核心概述**: 让您的生活（和 Claude Code）更美好的小插件和模组
+- **大概是做什么的**: midudev 的 Claude Code 插件和模组，plugins/ 中的每个文件夹一个：插件 功能 文件夹快速浏览 Claude 回复中的路径变成链接：将鼠标悬停在其中可通过指针预览，单击它可在 Finder 中显示。 plugins/quick-peek/ 图像预览 将鼠标悬停在粘贴的 [图像 N] 上即可在您书写时以及在发送的提示上查看图片。 plugins/image-preview/ 右下角的 Sub Meter 订阅使用情况：5 小时和每周窗口，作为一个栏。 plugins/sub-meter/ Context Meter 会话的上下文窗口填充，位于提示的正上方：当需要 /compact 时为黄色，当新会话更好时为红色。在 Haiku 5.5 上，plugins/context-meter/ Commit /commit 要求提交 + 推送、仅提交或新分支，然后将您的更改拆分为常规提交。 plugins/commit/ Narrator 单击页脚中的 ⏸︎ narrator off 或 /narrator ，Claude 会用您的语言，用系统拥有的最佳免费语音大声告诉您它在每个回合后做了什么。 plugins/narrator/ Time Machine 更改文件的每个回合都是一个 git 快照：/timeline 将文件恢复到之前的状态
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, claude-code, claude-code-mod, claude-code-plugin, prompt-queue
+
+---
+
+### 🌟 [ponytail](https://github.com/casoukmilert/ponytail)
+- **项目语言**: Python
+- **星标数量**: ⭐ 315
+- **核心概述**: ponytail 是一种代理提示和嵌入式 JavaScript 技能，可以让您的 AI 代理像房间里最懒的高级开发人员一样思考。与 Claude Code 和 Codex 一起使用。
+- **大概是做什么的**: 📘 阅读文档 — 基本教程 让您的 AI 代理像房间里最懒的高级开发人员一样思考 🔥 马尾辫 — 让您的 AI 代理像房间里最懒的高级开发人员一样思考 · 修剪 37% 让您的 AI 代理像房间里最懒的高级开发人员一样思考 - 代理提示/懒惰高级开发人员思考的技能 - 最好的代码是你不写的代码 - 嵌入式 JavaScript 技能 - 与 Claude Code / Codex 一起使用🏆 为什么马尾辫领先（自我测试） - 功能平等及其他：让你的 AI 代理像房间里最懒的高级开发人员一样思考 - 始终最新：版本始终是最新的 - 免费测试版通道：Telegram 组中的成员可以尝试📊 惰性传递自测试 (v3.3.0) 详细行修剪平均 37% 预设已验证 8 / 8 在捆绑预设上测量；因代码库而异。安装一个命令 无需配置 常见问题 什么是马尾辫？ — 让你的 AI 代理像房间里最懒的高级开发人员一样思考 我需要授权吗？ — 仅适用于您拥有或有权测试的环境。有测试版吗？ — 是的，在 Telegram 群组中免费。
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, coding-agent, javascript, ponytail, prompt
+
+---
+
 ## 🕔 2026-12-25 17:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 175 个候选项目中筛选出 6 个未推荐过的新项目。
