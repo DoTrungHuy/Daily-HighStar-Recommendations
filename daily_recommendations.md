@@ -1,3 +1,67 @@
+## 🕔 2026-12-25 02:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 206 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [skills-manager](https://github.com/xingkongliang/skills-manager)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 8,242
+- **核心概述**: 一款轻量级桌面应用程序，用于跨 50 多种编码工具（Claude Code、Codex、Cursor、Copilot、Gemini CLI 等）管理、同步和组织 AI 代理技能。
+- **大概是做什么的**: 一款可跨所有编码工具管理 AI 代理技能的应用程序。 🎬 1.5 分钟介绍 (YouTube) 完整演练（9 分钟） 安装技能 — 市场备份和多设备同步 - 统一技能库 — 从 Git 存储库、本地文件夹、.zip / .skill 存档或 Skills.sh 市场安装技能。所有内容都进入一个中央存储库，默认为 /.skills-manager ，可以在 Settings 中进行自定义。 - 市场 - 从市场浏览流行技能并通过关键字搜索找到它们。 - 您的代理可以管理技能 - Claude Code、Codex、Grok Build 等可以通过驱动技能管理器安装技能、将其部署到另一个代理或报告内容在哪里，��不是在背后写入代理的文件夹 - 因此源、预设、更新跟踪和每个代理状态保持不变。图书馆页面一键设置；请参阅让您的代理管理技能。 - 预设 - 将技能分组到命名预设中。在任何工作区中，单击预设药丸以添加当前代理范围缺少的技能，或单击其旁边的 × 将其删除。应用预设是一次性复制，
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-skills, agent-skills-manager, ai-agents, ai-coding, claude-code, claude-code-skills
+
+---
+
+### 🌟 [seppia](https://github.com/sfumato-ai/seppia)
+- **项目语言**: C++
+- **星标数量**: ⭐ 1,121
+- **核心概述**: 适用于 Qwen4-35B-A3B、Qwen3.6-35B-A3B、NemoChonk-Nano-95B-A7B、Muse-Glimmer-1.5-30B 和 Inkling-2-Mini 的裸机 C++20/CUDA LLM 推理 — 718 tok/s 实时聊天（906 tok/s 代码 DFlash2、787 tok/s Native MTP），1M 上下文 + 视觉（1 个 24 GiB GPU），零 Python
+- **大概是做什么的**: 世界上最快的 LLM 推理引擎之一 - 裸机 C++20 和 CUDA，零运行时依赖性。模型基准服务聊天 UI KV 缓存批处理快速入门构建 CLI 许可证 Anthropic 禁止我们构建此项目，因此我们使用 Gemini Neon。 🚨 SEPPIA 为何存在 🚨 seppia 是一个单二进制 C++20/CUDA LLM 推理引擎 — 没有 Python、没有 PyTorch、没有外部运行时堆栈，在 0 寄存器溢出和 0.00 MiB VRAM 泄漏情况下进行了验证。兄弟项目：sfumato-ai/tela。 - 支持的 GPU：NVIDIA RTX 30 / 40 / 50 系列（sm 86 Ampere、sm 89 Ada Lovelace、sm 120 / sm 120a Blackwell、RTX PRO 6000 和 sm 121 DGX Spark）。发布安装程序附带 sm 86 / sm 89 / sm 120 fatbins — 使用 --preset sm121 for DGX Spark（或 -DCMAKE CUDA ARCHITECTURES=80 for A100）从源构建。不支持 sm 75（图灵/RTX 20/T4）。我们正在疯狂地发货，我们将引入错误、回归并立即修复它们 - 我们处于测试阶段，直到我们达到 v1.0.0 为止，不要认为它稳定但可行 - 爱你们💝 商业和企业许可（ BUSL-1.1 ）：免费用于个人、学术、评估、a
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: blackwell, cplusplus, cuda, gguf, inference, inkling
+
+---
+
+### 🌟 [gbench](https://github.com/google-deepmind/gbench)
+- **项目语言**: Python
+- **星标数量**: ⭐ 358
+- **核心概述**: Gemma 和开放权重法学硕士的评估、服务性能和发布准备基准工具。
+- **大概是做什么的**: gBench：开放模型的性能和功能基准 gBench 是一个用于开放大语言模型 (LLM) 和视觉语言模型 (VLM) 的开源基准测试和评估套件。它衡量其运行的硬件上的服务性能，并在三层中建模能力：学术评估套件、黄金集冒烟测试和代理质量套件。它通过 --remote-endpoint（在 vLLM 和 Ollama 上验证；在 Cloud Run 上，一项允许未经身份验证的调用的服务）与任何兼容 OpenAI 的 /v1 服务器配合使用，或者启动和停止本地 vLLM 服务器本身。 - 三个功能评估层 - 开发人员指南和贡献工作流程 - OpenAI API 兼容性：使用 --remote-endpoint /v1 测量任何与 OpenAI ��容的 /v1 端点（在 vLLM 和 Ollama 上验证；在 Cloud Run 上验证，这是一项允许未经身份验证的调用的服务；请参阅远程端点模式）。 - 三个功能层： 1. 学术和领域评估 ( --evals )：--evals 中的规范 Python 套件以及仅命名套件（涵盖音频/语音套件、门控安全数据集、预训练基本模型套件和 HEA）
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai-evals, benchmark, evaluation, gemma, llm, multimodal
+
+---
+
+### 🌟 [OpenConstructionDesign](https://github.com/datadrivenconstruction/OpenConstructionDesign)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 302
+- **核心概述**: 开源 CAD-BIM 编辑器，您和您的 AI 使用相同的 144 种工具构建相同的模型：桌面、浏览器、CLI、MCP、IFC 输入/输出、ERP 链接。
+- **大概是做什么的**: OpenConstructionDesign 一个免费的开源 CAD-BIM 编辑器，您和您的 AI 使用相同的工具。 AI 代理  ·  项目  ·  示例  ·  手绘  ·  快速入门  ·  格式  ·  视频  ·  与您的 AI 代理一起工作 有三种方法，并且所有方法都以相同的可编辑模型结束。使用编辑器中内置的助手，连接您已有的代理，或者让代理只使用 1. 编辑器中的助手 按 Ctrl+J 并说出您的需要。答案是模型中的草稿，而不是文本块。记录的跑步。使用版本 2.1.0 和云模型的办公室示例：您在第 2 层输入 Furnish 办公室 202、203、204 和 207：桌子和椅子沿着窗户，每个房间都有一个柜子，远离门。一切都已经决定了，不要再问了。代理读取模型，规划 12 个组件，并在规划中以绿色显示它们。从输入到完成草稿的时间为 55 秒。未显示之前对其他请求的尝试。您决定申请或拒绝。申请是一
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: aec, ai, ai-agents, architecture, autocad, bim
+
+---
+
+### 🌟 [PumpDesk](https://github.com/swcstudiospace/PumpDesk)
+- **项目语言**: Python
+- **星标数量**: ⭐ 333
+- **核心概述**: PumpDesk：Memecoin 和加密货币的精算对冲台。由人工智能代理运行的自学习、自我改进的交易台；纸为先，活只能过门。
+- **大概是做什么的**: Memecoin 和加密货币的精算对冲柜台。 PumpDesk 是一个用于 Solana memecoins 和加密货币的自学习、自我改进交易台，由人工智能代理运行。十个专业席位（CHIEF、SCOUT、RISK、WHALE、SNIPER、RUG、EXIT、SHILL、SIGNAL、JOURNAL）侦察、大小、否决、进入、退出和记录每笔交易。该服务台根据自己记录的证据和硬损失限额对每个决策进行定价，就像精算师对风险进行定价的方式一样，它会学习：策略从回测到纸面交易，再到仅根据分级结果进行实时资格，并定期进行检查，重新测试声明的参数集，并通过回滚来提升更好的参数集。它是为交易者而不仅仅是程序员而构建的。您不需要驱动命令行：要求您已经使用的代理（Muse、Dot、Claude Code、Cursor、Grok）将 PumpDesk 克隆到您的机器上并立起办公桌，然后像交易大厅一样与它交谈。版本 0.1.0，包版本（请参阅 pyproject.toml ）。该项目原名为 PumpGrok；请参阅 docs/RENAME.md 了解更改的内容和故意未更改的内容。首先询问您的代理人 P
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: actuarial, agent-skills, ai-agents, algorithmic-trading, backtesting, claude-code
+
+---
+
+### 🌟 [night-market-flow](https://github.com/athola/night-market-flow)
+- **项目语言**: Python
+- **星标数量**: ⭐ 364
+- **核心概述**: 23 个工作流程插件：TDD 执行挂钩、git/PR 工作流程、规范驱动开发、代码审查、文档和 AI-slop 检测、项目生命周期、错误修复、维护自动化、上下文优化、研究和多 LLM 委托。 199种技能，134种命令，57种特工。
+- **大概是做什么的**: 捕获 AI 编码代理的工作流程。 Night Market Flow 将您计划、构建、审查和交付软件的方式打包为一次安装一个插件的技能、挂钩和代理。这些技能是任何代理都可以读取的普通 SKILL.md 文件。 Claude Code 获得了最完整的安装，作为一个带有钩子和斜线命令的插件市场，并且相同的技能导出到 OpenClaw 和 ClawHub。 2026年12月更名。该项目为Claude Night Market，位于athola/claude-night-market。现在是夜市流，因为这些技能适用于任何编码代理。现有的 Claude Code 安装可以继续工作。如果你的包含地脉，就像大多数人一样，它会在告诉你一天后使用保存的数据转移到新名称。 [发生了什么变化，以及现在如何移动或留下][移动]。该书在线：athola.github.io/night-market-flow。克劳德代码新手？从其官方文档开始。有关插件背后的设计原理，请参阅本书。然后在终端��运行 claude --init-only 一次，以进行插件设置。您需要 macOS 附带的 Claude Code 2.1.16+ 和 Python 3.9+ 。 [安装指南][安装]封面
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, architecture-patterns, claude-agents, claude-code-plugins, claude-code-plugins-marketplace, claude-commands
+
+---
+
 ## 🕔 2026-12-24 21:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 156 个候选项目中筛选出 6 个未推荐过的新项目。
