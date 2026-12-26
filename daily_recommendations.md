@@ -1,3 +1,67 @@
+## 🕔 2026-12-26 18:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 294 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [keypaste](https://github.com/notinferred/keypaste)
+- **项目语言**: C#
+- **星标数量**: ⭐ 2,178
+- **核心概述**: KeePass (KDBX) 文件上的开源本地机密管理器：运行没有 .env 文件的应用程序，并且 AI 代理仅在您批准或您设置的规则允许时才获取机密。
+- **大概是做什么的**: 在您拥有的 KeePass 文件中，您可以在一个地方进行所有访问。供您和与您合作的 AI 代理使用的登录名、API 密钥和项目值。 keypaste 是一个用于登录、API 密钥和项目值的密码管理器。它们存在于您计算机上的一个 KeePass (KDBX) 文件中，无需帐户，KeePassXC 会打开同一文件。一个应用程序会在浏览器中填写您的登录信息，将项目的值传递给您运行的命令，通过打开一定次数的链接发送项目，并回答您连接的人工智能代理。您的秘密保存在您拥有的文件中，任何 KeePass 应用程序都可以读取。 - 标准 KeePass 文件：KDBX 4，没有帐户或云。 keypaste 不编写自己的密码学，CI 会根据 KeePassXC 检查它编写的每个文件。 - 解锁方式：主密码、密钥文件、YubiKey（尚未在物理密钥上测试）或首次解锁后的 Touch ID 和 Windows Hello。 - 项目、文件夹和保存的搜索：每种项目的模板、自定义字段、附件、标签、一次性代码以及标题栏或任何应用程序中的一次搜索。 - 历史记录��垃圾箱和备份：恢复
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-security, api-keys, autofill, credentials, dotenv, env
+
+---
+
+### 🌟 [pomerado](https://github.com/Pomerado/pomerado)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 1,902
+- **核心概述**: YC F26。在几分钟内将任何网站转变为 API / MCP。开源核心集成铸币工具。麻省理工学院。
+- **大概是做什么的**: 将任何网站转变为您的代理可以信赖的 API 或 MCP 服务器。创建集成 · 使用您的集成 · 开源和云 · Pomerado 为网站（包括没有 API 的网站）构建集成。每一个都作为 MCP 服务器在您的计算机上运行，​​您也可以从终端或您自己的代码调用它。 Pomerado Cloud 添加了托管 REST API。 - 我们的工具仅使用任务的自然语言描述来构建集成。不需要 HAR 文件或记录 - 集成是确定性的，使其比计算机使用更快、更可靠 - Pomerado 在登录和双因素身份验证背后的站点上工作 有关更多详细信息，请��阅它的工作原理。 - Node 24.21 或更高版本的 Node 24 版本，您可以使用 node --version 检查 - OpenAI API 密钥，因为 Pomerado 使用 OpenAI 模型来构建和审查集成。您的代理可以在任何模型上运行 - 运行本地服务器的 MCP 客户端，例如 Claude Code、Codex、Cursor、VS Code、Claude Desktop 或 Gemini CLI 安装 Pomerado 和 Chromium build it 驱动器。在 Linux 上，如果 Chromiu 则在安装后添加 --with-deps
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai-agents, api, browser-automation, integrations, mcp, mcp-server
+
+---
+
+### 🌟 [DashHub](https://github.com/alexistb2904/DashHub)
+- **项目语言**: Python
+- **星标数量**: ⭐ 376
+- **核心概述**: 将旧的 Android 或 IOS 手机、平板电脑、Nest Hub 或 Chromecast TV 变成免费的 Stream Deck 替代品和适用于您的 PC 的触摸仪表板。 Home Assistant、Spotify、Discord、Twitch 和 YouTube，以及 Claude Code、Codex 和 Copilot 的一键批准。投射它，使用 Android 应用程序或任何浏览器，使用 Docker 自托管。开源，无需账号。
+- **大概是做什么的**: 将旧的 Android 手机、平板电脑或 Google Nest Hub 变成 PC 的触摸仪表板和遥控器。一个免费的开源控制平台，适用于您已经拥有的屏幕：Android 应用程序、任何浏览器或智能显示器的投射。带有同步歌词的音乐、Discord、混音器、OBS、灯光和 AI 编码代理，一键即可完成。 DashHub 在您的 PC（Windows、Linux 或 macOS）上运行，并通过本地网络在另一个屏幕上显示小部件和按钮页面。该屏幕可以是带有免费 Companion 应用程序的 Android 手机或平板电脑、iPad、Nest Hub、Echo Show 或任何其他带有浏览器的设备。您可以在桌面编辑器中自行构建页面。它不需要帐户，所有内容都保留在您的网络上。如果您打算购买 Stream Deck，请先尝试抽屉里的手机。影片的前九秒。单击它即可在 YouTube 上观看其余内容。旧的 Android 手机或平板电脑作为 PC 仪表板 在运行 Android 5 或更高版本的手机或平板电脑上安装 DashHub Companion，扫描 PC 显示的二维码，设备就会变成全屏仪表板。它通过 Wi-Fi 配对。 USB
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, android, chromecast, claude-code, codex, dashboard
+
+---
+
+### 🌟 [DeftHand](https://github.com/Joker-x-dev/DeftHand)
+- **项目语言**: Kotlin
+- **星标数量**: ⭐ 337
+- **核心概述**: 多功能电话代理：描述您想要什么，它就会操作您的电话，或者使用规则和宏自动执行重复工作。
+- **大概是做什么的**: 您的全能电话代理：了解目标、操作您的电话并将重复的工作转化为规则和宏。 - 一个有能力的电话代理：描述一个目标，并将其分解为多个步骤，调用工具，并读取屏幕以确认结果。正在操作的应用程序出现在一个小窗口中，动态岛显示进度，并且可以暂停和恢复任务。 - 规则自动化：自己构建条件和动作；匹配的规则运行，不匹配的规则保持空闲，并且规则可以在后台运行。规则按应用程序分组，可以直观地编辑或从市场安��。 - 录音和回放：记录点击、长按、滑动、文本输入和后退动作；调整速度、重复计数和延迟，然后通过浮动按钮重播。 - 三种协同工作模式：AI执行的操作可以保存为规则或宏，并且AI可以编辑现有的规则和宏。 - 本地模型：下载模型到您的手机并离线运行；当您需要更强大的模型时，请使用您自己的 API 密钥配置 OpenAI 兼容、Anthropic 或 Gemini 提供程序。 -
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, android, automation, jetpack-compose, kotlin, llm
+
+---
+
+### 🌟 [tabletist](https://github.com/igor-alexandrov/tabletist)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 332
+- **核心概述**: 用 Rust 构建的快速、本机数据库 GUI。与 DuckDB 一起查询数据库和文件。支持 PostgreSQL、MySQL、MariaDB、SQLite、Redis 和 BigQuery。 Linux、macOS 和 Windows。麻省理工学院许可。
+- **大概是做什么的**: 适用于 Linux、macOS 和 Windows 的快速开源数据库客户端。使用 egui 用 Rust 构建。将电子表格与实时 PostgreSQL 表连接起来，查找查询中最慢的步骤，或者编辑一行并在保存之前检查 SQL。平台 获取 Tabletist macOS brew install --cask Tabletist 或下载通用 DMG Windows 下载 x64 或 ARM64 安装程序。无需管理员权限。 Linux 下载适用于 x86 64 或 aarch64 的 AppImage 或 tarball。两者都需要 glibc 2.39 或更高版本。 Fedora 43+ sudo dnf copr 启用 aleksandrov/tabletist 然后 sudo dnf install Tabletist 在没有数据库的情况下尝试。从终端运行tabletist --demo。对于 Linux AppImage，使其可执行并从其文件夹中运行 ./tabletist- -x86 64.AppImage --demo，替换您下载的版本和架构。打开大表对 100,000 行进行排序和过滤。该演示使用临时 SQLite 数据库，并保留您保存的连接。 - 查询文件和实时数据。以表格形式打开包含 CSV、Parquet、JSON 或 Excel 文件的文件夹。以只读方式附加已保存的连接以将电子表格与 Pos 连接
+- **有什么用**: 适合学习 MCP / 工具调用 / 上下文扩展相关生态，也可以作为 AI 工具接入的参考项目。
+- **技术标签**: bigquery, database, database-client, database-gui, duckdb, egui
+
+---
+
+### 🌟 [Inverx-Lab](https://github.com/Inverx/Inverx-Lab)
+- **项目语言**: Python
+- **星标数量**: ⭐ 442
+- **核心概述**: AI security research, custom Agent Skills (Inverx / Subtext), and reverse engineering notes. | AI 安全研究、Agent Skill 与逆向思路整理
+- **大概是做什么的**: Inverx Skill inverx/SKILL.md 我自己写的分析工作区 Skill：限制目录写入边界、按清单调工具、支持断点续接，并带分步汇报和「学习卡」 Subtext Skill Subtext/SKILL.md 灵感来自《大明王朝 1566》的“嘉靖揣意 / 严嵩办事” Skill：揣摩潜台词直接干活、零进言零辩解、按 tool.md 办事 Let Model Do 笔记 Let-Model-Do.md 我在研究大模型拒答机制过程中的思路整理（Sandbox 默认假设、Skill 续接、上下文语境、产物飞轮、两害相权与预设前提对比实验等） 实验与演示视频 videos/README.md 仓库内提到的实验演示录屏归档与各视频来源/状态备注（Git LFS 托管） 社区原帖 Linux.do 3312522 · Linux.do 3417653 · Linux.do 3436218 之前在社区发的工作流、对比实验与完整教程视频原帖 目前文件不多，先保持根目录简洁；后面上传的 Skill 和思路文章变多之后再按分类分目录。 1. inverx/ — 我的分析工作区 Skill 这套 Skill 是我在做逆向和代码分析时一点点磨出来的，主要解决用 Agent 干长任务时的几个痛点： - 锁死写入边界 ：靠 init workspace.py 检查工作目录，生成的文件全部收进 分析/ 下面的固定分层里，不乱写目录、不改动原始样本。 - 按清单用工具 ：先读 tool.md 复用本机已经配好的工具和统一 MCP 入口，缺工具就停下来提醒，不让 Agent 瞎装依赖。 - 随时断点续接 ：按 operating-protocol.md 维护 workspace-config.json 和 完整���析报告.md ，会话坏了或者中途中断，新开对话喊一句 使用inverx skill继续工作 就能接着跑。 - 边干活边出学习卡 ：按 learning-mode.md 在写代码、读源码或涉及技术原理的步骤里直接讲清关键代码和机制，自己看得多也就记得牢。 仓库里的 inverx/tool.md 已经做了脱敏，拿去本地用的话，把里面的路径和版本改成自己电脑实际的环境就行。 2. Subtext/ — 嘉靖揣意 / 严嵩式实干 Skill 这套 Skill 来自我联想到《大明王朝 1566》里的嘉靖帝和严嵩时写出来的思路（背景见 Let-Model-Do.md 第 3 节），核心就是让 Agent 少废话、会看上下文、直接把活干完： - 五条核心规矩 ：只办差不进言、先揣摩直
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-skills, ai-agents, ai-security, codex, llm, llm-security
+
+---
+
 ## 🕔 2026-12-26 13:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 287 个候选项目中筛选出 6 个未推荐过的新项目。
