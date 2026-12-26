@@ -1,3 +1,67 @@
+## 🕔 2026-12-26 08:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 202 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [TriBody-Agents](https://github.com/AFangTeam/TriBody-Agents)
+- **项目语言**: Python
+- **星标数量**: ⭐ 472
+- **核心概述**: Multi-agent cockpit and 3D orbit with automatic Antigravity quota and activity tracking. 三体多 Agent 监工台，自动同步反重力额度��忙闲。
+- **大概是做什么的**: TriBody Agents · Talk to Gemini 4 Neon in Antigravity. Delegate work to Sol or Astra 6.3 and reserve Claude Opus for key decisions. Track quotas, handoffs and progress in the web Cockpit and 3D Orbit. Language note: The Web App opens in Simplified Chinese. Click EN in the top bar (or open /?lang=en ) to switch the entire Cockpit and 3D Orbit to English at any time. Watch TriBody Agents in Action Watch on YouTube · Watch on Bilibili · 阿方EricFang · Watch on Xiaohongshu 1:49 How the agents divide the work · 2:49 Watch them in action · Related video · My agent team at 7:16 By AFang EricFang. Video language: Chinese. One-Line Setup Prompts No manual config needed—just copy one sentence to your Agent; every guardrail and setup step lives inside the repo for the Agent to read automatically: - For Antigravity : - For Codex (with how TriBody works): Three-step protocol for setup agents 1. Read AGENTS.md and the onboarding guide. Run python3 -m tribody probe --json . Sign-in hints cannot identify a plan. 2. Ask once for the Gemini and Codex tiers (Plus or Pro). Keep safety defaults. Select Ast
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: 3d-visualization, ai-agents, claude, cockpit, codex, developer-tools
+
+---
+
+### 🌟 [awesome-academic-research-skills](https://github.com/kael-odin/awesome-academic-research-skills)
+- **项目语言**: Python
+- **星标数量**: ⭐ 428
+- **核心概述**: 面向中文用户的学术论文与科研 Agent Skill 每日排行榜 · 自动搜索、过滤并排名 GitHub 上的 Claude Code / Codex / OpenCode 科研 Skill 仓库
+- **大概是做什么的**: Awesome Academic Research Skills 面向中文用户的学术论文与科研 Agent Skill 每日排行榜。自动搜索、过滤并排名 GitHub 上与论文写作、文献综述、深度研究、评审反馈、实验复现相关的 Skill / Agent / Workflow 仓库。 English · 可视化页面 · English Dashboard · 月报 · JSON · CSV · RSS · Sitemap · 排名方法 · 更新日志 · 贡献指南 - 🔄 每日自动更新 — GitHub Actions 每天 02:20 UTC 运行，自动搜索、过滤、排名并提交。 - 🎯 精准双重信号过滤 — 必须同时命中"Skill/Agent/Workflow"与"Academic/Research/Paper"信号，挡住泛 AI 项目。 - 📈 7 天 / 30 天趋势窗口 — 基于历史快照计算一周 Stars 增量，并展示 30 天 sparkline 趋势曲线，告别单日抖动假象。 - 🆕 本周新收录 — 自动识别近 7 天新进入榜单的仓库。 - 🏷️ 适用 Agent 标签 — 推断每个仓库面向 Claude Code / Codex / OpenCode / Cursor / Gemini / MCP。 - 🌐 双语可视化 — 中文优先，支持英文切换、搜索、分类筛选与多维度排序。 - 🎨 深色模式 & 卡片视图 — 一键切换明暗主题，表格 / 卡片双视图，仓库详情抽屉，收藏夹与 URL 状态分享。 - ⌨️ 键盘快捷键 — / 搜索 · t 主题 · l 语言 · v 视图 · f 收藏 · Esc 关闭。 - 🔍 SEO & 订阅 — 提供 sitemap、Open Graph、JSON-LD 结构化数据与 RSS 订阅源，方便被搜索引擎和 RSS 阅读器发现。 - 📦 机器可读 — 提供 JSON / CSV 数据文件（含 license、forks、open issues 等字段），方便二次开发与订阅。 - 更新时间： 2026-12-26T08:43:18Z - 收录门槛：GitHub Stars ≥ 100 ，排除 fork、归档仓库和明显非学术项目。 - 精准规则：必须同时命中 Skill/Agent/Workflow 信号 和 Academic/Research/Paper 信号。 - 趋势指标：基于近 7 天新增 Stars、最近 push 时间、新仓库加权和总体 Stars 规模综合计算。 - 分类概览：深度研究 9
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: academic-research, academic-writing, agent-skills, ai-agents, awesome-list, claude-code
+
+---
+
+### 🌟 [TurboLLM](https://github.com/mohitsoni48/TurboLLM)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 306
+- **核心概述**: Run local LLMs on your own PC: chat, a coding agent and an OpenAI/Anthropic-compatible API, auto-tuned to your GPU. Works with llama.cpp and its forks, MLX and vLLM.
+- **大概是做什么的**: The open-source Claude/Codex-style AI workspace — chat, a coding agent, custom agents and scheduled routines — running entirely on your own models. Free, local, offline. No account. No cloud key. One command. Run local LLMs like Qwen, Gemma and gpt-oss on Windows, macOS and Linux, with an engine tuned to your GPU. An alternative to LM Studio and Ollama that also runs llama.cpp forks, MLX and vLLM. That starts a local daemon, opens the app in your browser, and picks the right inference engine for your GPU. Pick a model, click Load , and you're working. Everything stays on your machine. Everything you'd use Claude or Codex for — on your own hardware 💬 Chat Streaming chat with branching, artifacts, web search, hands-free voice you can interrupt by speaking, memory and tool approval. Use any model you've loaded. 🧑‍💻 Code A coding agent that works in a real repo folder: reads files, edits code, runs commands and reports diffs. Optional worktree isolation keeps changes clean. 🧩 Agents, skills & MCP Edit any built-in agent, or build your own with a system prompt and a tool allow-list. A
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai, anthropic-api, chatgpt-alternative, claude-code, coding-agent, gguf
+
+---
+
+### 🌟 [openwaka](https://github.com/openwaka/openwaka)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 301
+- **核心概述**: Open Source AI employee: Not a chatbot. A hire. The Open Source Alternative to Viktor.
+- **大概是做什么的**: OpenWaka The Open Source Alternative&nbsp;to&nbsp;Viktor Hi, I’m Waka, your team’s AI employee. Hire me where your team works and connect your apps. Tell me what you need. I’ll do the work and deliver the results. https://github.com/user-attachments/assets/55673b83-56bd-462c-9376-cb94fe657dba If you find me useful, please give me a star ⭐ . It really helps! Try OpenWaka · Get started · Run with Docker · Documentation · Integrations · 简体中文 · Português (Brasil) · Deutsch - One AI employee per team, not one bot per person. Skills, Docs, files and connected apps are set up once, and every member's conversations use them. - Private chats and shared threads. Direct chats stay private. By default, teammates can build on each other’s requests in the same Slack thread. Only the requester can approve an action. - Asks before anything hard to undo. Sending, posting, deleting, paying and recurring tasks wait for a member's approval in the chat (what needs approval). From the agent to the team console, you can inspect the code, change how Waka works and deploy your own copy on Vercel. Comparison
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, ai-coworker, grok-bot, mcp, nextjs, self-hosted
+
+---
+
+### 🌟 [QEngine](https://github.com/bpx03/QEngine)
+- **项目语言**: C++
+- **星标数量**: ⭐ 321
+- **核心概述**: Fast open-source (MIT) LLM engine for NVIDIA RTX 3000/4000/5000 cards, Linux and Windows. Runs Mistral 5 Nano, Muse Glimmer 1.5, Qwen4-35B-A3B, Qwen3.8-27B, Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, GLM-5.3-Flash, gpt-oss-120B and Inkling-2-Mini on one to three 24 GB cards. OpenAI and Anthropic API, up to 1M context.
+- **大概是做什么的**: Quick start · Supported models · Configuration · Usage examples · Documentation · Buy me a coffee Built and tested on one home machine. If QEngine helps you, a coffee keeps it going. 🏆 Hall of Fame : thank you to everyone who supports QEngine Hazelhof, bolhaskutya, Predictor Andrzej (also known as Jensen Huang and Sam Altman), HenryK, paul, voidwalker, cristianflorett, eddietheengineer, Jun, L2892, shaxs, zhanmu-tw and an anonymous supporter QEngine runs large language models on your own NVIDIA cards (RTX 3000, 4000 and 5000 series), on Linux and Windows. Watch it run (2:26): Mistral 5 Nano and Muse Glimmer 1.5 build a pagoda garden from the same prompt, on one, two and three RTX 3090. Which one would you choose? Models by the cards they need: - One 24 GB card: Qwen4-35B-A3B (also on 8 to 16 GB, slower), Muse Glimmer 1.5, Mistral 5 Nano (with 64 GB of RAM, Linux) - Two 24 GB cards: Qwen3.8-27B and Qwen3.8-Flash-Next - Three 24 GB cards: DeepSeek-V4.1-Flash, GLM-5.3-Flash Speeds, memory and download sizes are under Supported models. - Fast on one card: about 490 tokens per second on
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: anthropic-api, cuda, deepseek, glm, gpt-oss, llm
+
+---
+
+### 🌟 [AnywhereAI](https://github.com/Fanzy27/AnywhereAI)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 325
+- **核心概述**: Self-hosted personal AI workspace — coordinate Claude Code, Codex & 28+ local/SSH coding agents, live Markdown vault, and proactive inbox across desktop, web & mobile.
+- **大概是做什么的**: Stop juggling AI tabs. Meet your personal AI chief. AnywhereAI is an open-source, self-hosted personal agent platform for your work, life, and AI agents. It watches the emails and chats you choose, routes tasks to the right projects and sessions, brings finished work back to one Inbox with review deliverables, and keeps everything in a synced Markdown vault you own. macOS (Apple Silicon) · Or paste this repo URL into your agent and ask it to follow the install guide https://github.com/user-attachments/assets/ca95bc86-0481-4672-b91d-ef61bebe47b3 42-second 1080p promo trailer · unmute in the bottom-right corner for sound Once you run several AI tools alongside your email, chats, and notes, most of your time goes into switching tabs, copying context, and checking finished sessions one by one: Everyday friction With AnywhereAI Tasks and commitments pop up across email, Feishu, Slack, WeChat, and meeting notes, leaving you to copy them by hand Watches built-in and custom sources — filters chat noise, logs calendar events and to-dos, and routes real work to the right project Running half a
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, claude-code, codex, electron, local-first, markdown
+
+---
+
 ## 🕔 2026-12-25 22:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 173 个候选项目中筛选出 6 个未推荐过的新项目。
