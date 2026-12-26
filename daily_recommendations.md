@@ -1,3 +1,67 @@
+## 🕔 2026-12-26 13:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 287 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [gortex](https://github.com/zzet/gortex)
+- **项目语言**: Go
+- **星标数量**: ⭐ 3,053
+- **核心概述**: Fast code graph and code intelligence with real-time updates. Connect code, infrastructure, docs across multiple repositories and worktrees. One local daemon serves Claude Code, Codex, Cursor, and 18 more agents at once: exact source, callers and blast radius in one call. 258 languages. MCP + CLI. 100% local.
+- **大概是做什么的**: One fast live code graph for your coding agents Your agents stop grepping and re-reading files. Gortex hands each one the exact source, callers and blast radius in one call, across every repository and worktree, fresh after every edit. One local daemon serves Claude Code, Codex, Cursor and 18 more agents in parallel. One signed binary, no npm, pip or dependency chain · 100% local · Apache-2.0 Get started · What your agent can do · Benchmarks · Docs · Discord A coding agent explores code through text: search, read a range, search again, open the next file. Each step is a tool call and a slice of context, and the agent still infers who calls what from text matches. Gortex indexes your repositories into a graph of symbols, calls, types, routes and cross-service contracts, keeps it current as files change, and serves it to your agents over MCP or a plain CLI. - One call instead of a search-and-read loop. Ask for a symbol and get its source, its callers and what a change would break, already resolved by the graph. - One signed binary. Nothing to resolve from a package registry at install
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-tools, code-analysis, code-assistant, codegraph, context-window, context-window-optimization
+
+---
+
+### 🌟 [ps5upload](https://github.com/phantomptr/ps5upload)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 2,008
+- **核心概述**: Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.
+- **大概是做什么的**: Play your PS5 from any screen, and manage everything on it from one app. Free and open source, for a jailbroken PS5. On macOS, Windows, Linux, Android, iPhone or in any browser. In 21 languages. Stream your PS5 to a computer, phone or browser, with a controller, keyboard or touch. 👥 Friends join from a link Open a Play Room, and up to three friends play along on your PS5, from anywhere. 📚 All your games in one place Covers, sizes, updates and DLC, from every drive and folder. Play, move or back up with a click. 📤 Uploads that don't start over Games, folders and archives, checked file by file. If the connection drops, it goes on where it stopped. 🩺 Your PS5 at a glance Temperatures, storage, running work and what needs your attention, for every PS5 you have. 🔌 Set up in minutes It finds your PS5 on the network and ticks off each step with you. Everything it does, in detail - Fast, resumable uploads of games, folders, disk images and .zip / .7z / .rar / tar ( .tar , .tar.zst , .tar.gz , .tar.xz , .tar.bz2 ) / .zst archives (unpacked on the way with nothing extracted to your disk,
+- **有什么用**: 适合学习 MCP / 工具调用 / 上下文扩展相关生态，也可以作为 AI 工具接入的参考项目。
+- **技术标签**: backup, docker, file-manager, file-transfer, game-library, homebrew
+
+---
+
+### 🌟 [blood-browser](https://github.com/context-dot-dev/blood-browser)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 1,493
+- **核心概述**: A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
+- **大概是做什么的**: A whole browser in one 26 MB file. Built for scraping and automation. Written from scratch in Blood . No Chromium inside. Playwright &amp; friends · Windows x64 — Download and review install.ps1 from the latest release, then run it from the download directory in x64 PowerShell. The Windows CLI requires AVX2. To update, run the installer again. Open a new terminal. Grab a page's HTML, after its JavaScript has run: That's it. No Chrome to download, no drivers, nothing else to install. The shell installer works on Linux (x64 and Arm64, glibc 2.28 or newer: Ubuntu 20.04, Debian 10, RHEL 8, Amazon Linux 2023) and on Macs with Apple silicon. With Node, there's nothing to install at all: - Scraping. Runs the page's JavaScript and hands you the finished HTML, text, links or JSON. - Browser automation. Click, type, log in, check out. Keep your Playwright, Puppeteer or Selenium scripts. - Crawling at scale. A 933-page crawl in 29 MB of memory. Headless Chromium took a whole gigabyte. - Screenshots and PDFs. From launch to picture in 20 milliseconds on a small page. - AI agents. An MCP server i
+- **有什么用**: 适合学习 MCP / 工具调用 / 上下文扩展相关生态，也可以作为 AI 工具接入的参考项目。
+- **技术标签**: automation, blood, browser, cdp, headless-browser, mcp
+
+---
+
+### 🌟 [dormer](https://github.com/danielwh2/dormer)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 435
+- **核心概述**: A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS.
+- **大概是做什么的**: Dormer lets Mac apps, scripts and AI agents open web pages, click buttons, inspect layouts and take screenshots. It can also turn a local HTML animation into an MP4. Early alpha. APIs may change. Dormer runs on Apple Silicon Macs with macOS 14 or later. Which engine should I use? - WebKit is the default. Use it for live websites, sign-in flows or a web view inside your app. You can click and scroll in the background without moving your cursor. WebKit needs a logged-in Mac desktop. - Scene is an experimental Rust engine for trusted local HTML. You control the clock, so you can pause an animation, inspect the layout or try a change on a copy of the page. It supports a subset of browser APIs and CSS. From the repository root, run make to build the CLI. You’ll need Apple’s Command Line Tools, Blood 0.0.19, Rust and Cargo. If you already have the SDK, use bin/dormer in the extracted folder instead of build/dormer . Run this example to see how Scene handles a timer. You can leave the clock paused for a minute and the page will still say Waiting . Scene time What happens Page title 0 ms You
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, apple-silicon, avfoundation, blood-lang, browser-automation, macos
+
+---
+
+### 🌟 [chatgpt-tarot-divination](https://github.com/dreamhunter2333/chatgpt-tarot-divination)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 1,061
+- **核心概述**: 灵枢占卜｜融汇东西方 26 门传统与现代占卜术的 AI 占卜与精准排盘平台（紫微斗数、西方星盘、人类图、八字、奇门、塔罗、六爻等），支持简繁英三语、多轮追问对话、4 套主题与长图/海报分享
+- **大概是做什么的**: 灵枢占卜 · AI Divination 融汇东西方 26 门传统与现代占卜术的 AI 占卜与精准排盘平台 在线体验 · 桌面客户端下载 · 一键部署到 Vercel 灵枢占卜 × Infistar 无限星河AI ｜Claude、GPT、Gemini、Grok、DeepSeek 等全家桶，一个 Key，官方价的零头 💥 低至官方 0.1 折，省 99% ：100% 官方纯血模型，不降智、不掺水，每个模型都能验真 ⚡ 上千线路安全冗余自动切换 ：200+ 个模型、16 个品牌，文本 / 图片 / 视频一个 Key 全搞定 🏆 100+ 顶级开源项目推荐 ：自建占卜部署、多轮解牌和签文生成，一个 Key 直接调用各家模型 🎁 灵枢占卜用户专属 ：通过 专属链接 注册直接送 ¥5 🐼 合作推荐：买 AI 别花冤枉钱！怕买贵？怕假模型？怕买错套餐或被坑？花钱前先查【模真真】 🏷️ 怕买贵或选错套餐？【比价 · 套餐】 1,970+ 模型 · 49 万+ 报价，API 中转、包月 Coding 套餐按用量划算度与 163 地区官方订阅/礼品卡同台算清。 🛡️ 怕买到掺假、降智模型？【验真 · 口碑】 10,900+ 中转站 · 16.7 万+ 公开验真报告 + 画鹈鹕模型实测对比，看真实口碑、查套壳降智。 🧭 怕买号踩坑或不知道怎么开？【买号 · 指南】 2,500+ 号商 · 4.9 万+ 商品（成品号/代充/席位），看清价格质保，另附主流 AI 开通与使用指南。 🎁 想找免费额度或让 AI 助手直接查？【羊毛 · MCP】 每日更新官方免费额度与公益站合集，收录 6,700+ AI 软件（含 5,400+ 开源），开放免密钥 MCP &amp; Skill 一键接入。 ⭐ 对用户全部免费 · 自己不卖任何 AI 服务，排名与验真只看数据 👉 去查一查： mozhenzhen.com 观象台首页（朱砂宣纸 · 浅色） 紫微斗数十二宫星盘与流式解盘 生辰八字排盘（玄夜星盘 · 深色） :---: :---: :---: 人类图能量排盘 融合星历与易经 64 卦绘制 SVG 九大能量中心身体图，自动推算五大类型、人生角色、内在权威与激活通道 塔罗牌占卜 78 张伟特塔罗前端真随机洗牌抽牌，支持 4 种经典牌阵、3D 翻牌牌桌、手选牌堆与正逆位解读 东西方双盘合参 基于共享生辰档案联合排布四柱八字、西方本命星盘、生命灵数与玛雅历，由 AI 跨体系交叉印证 奇门遁甲排盘 时家转盘拆补起局，按精确交节时刻排布 3×3 九宫八神、九星、八门、天地盘干、空亡与马星
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: ai-divination, astrology, bazi, chatgpt, fastapi, human-design
+
+---
+
+### 🌟 [oxil](https://github.com/zach0028/oxil)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 317
+- **核心概述**: Zero cold starts. Infinite flow. Local on Mac. Pure Rust + Direct Metal 4 engine (MLX, FITQ & GGUF v3: Mistral 5, Qwen4, Glimmer). https://oxil.dev
+- **大概是做什么的**: Zero cold starts. Infinite flow. Local on Mac. Built for heavy local coding sessions on Apple Silicon (M1 to M6). Frontier models, instant 500K resume, completely offline. Pure Rust + Direct Metal 4 · MLX, OXIL FITQ &amp; Zero-Copy GGUF v3. English 简体中文 繁體中文 日本語 한국어 Français Deutsch Español Português Live Mac Leaderboard · Mac Compatibility · Running long-context coding agents ( OpenCode , Claude Code ) locally on a 64 GB MacBook hits three walls fast: 1. Memory wall : unquantized BF16 KV caches blow past 64 GB above 131K tokens and trigger macOS VM compression ( 0.065 tok/s ). 2. TTFT wall : editing a file in the middle of a 500K-1M conversation, hitting Esc , switching between parallel agents, or restarting the server forces multi-minute recomputation. 3. Generic dispatch overhead : off-the-shelf operator graphs leave unified-memory bandwidth and Metal command-buffer headroom unused. OXIL addresses all three natively on Apple Silicon: 114-189 tok/s lossless Qwen4 coding & batched decode, Mistral 5 Nano 95B on 48 GB Macs ( 34.94 GiB FITQ, 0 MB swap) , a zero- libmlx Universal Direct
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: apple-silicon, claude-code, gguf, inference-engine, llm, local-llm
+
+---
+
 ## 🕔 2026-12-26 08:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 202 个候选项目中筛选出 6 个未推荐过的新项目。
