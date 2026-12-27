@@ -1,3 +1,67 @@
+## 🕔 2026-12-26 23:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 285 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [jacobi](https://github.com/cactus-compute/jacobi)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 6,219
+- **核心概述**: Rust 的 ML 框架通过 XLA/PJRT 适​​用于所有后端。
+- **大概是做什么的**: Rust 的机器学习框架，通过 XLA/PJRT 编译到 CPU、GPU（CUDA、ROCm）和 TPU，并在 Apple Silicon 上提供原生 AMX/SME2 和 Metal 加速。 Jacobi 感觉像 PyTorch，像 JAX 一样编译，并与 ML 生态系统集成（Hugging Face、ONNX、Safetensors、NumPy、Candle）。该存储库已从 Cactus 推理引擎过渡到 Rust 中的完整机器学习训练，从我们的内部训练管道中开源了 Jacobi。直接构建在 Rust 和 XLA/PJRT 上，用于生产规模的训练和推理，为现有 Cactus 引擎用户保留了先前的 git 历史记录。 - 1-1024-1024-1 tanh 网络，用于 f32 中 2,048 个 sin(x) 点的 200 个全批量步骤。 - 1 次热身后，具有相同初始权重和匹配收敛的 5 次运行的中位数 (0.3586 - 0.0133)。框架 Nvidia B300 Nvidia B300 CPU Nvidia B200 Nvidia B200 CPU Apple M5 Max GPU Apple M5 Max CPU --- --- --- --- --- --- --- Jacobi 0.1.0 (jit + for 循环) 0.0139s 2.98s 0.0171s 2.66s 0.14s 1.13s JAX 0.12.1 (jax.jit + fori 循环) 0.0147s 3.31s 0.0175s 2.67s - 1.22s PyTorch (eager) 0.0856
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: ai, android, arm, edge, edge-ai, framework
+
+---
+
+### 🌟 [openclaudia-skills](https://github.com/OpenClaudia/openclaudia-skills)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 782
+- **核心概述**: Claude Code、Codex 和其他 AI 编码代理的 78 项开源营销技巧。 SEO、GEO、内容、电子邮件、广告、分析和增长。
+- **大概是做什么的**: 用于人工智能编码代理的开源营销工具包。 79 项模块化技能可将您的 AI 编码代理转变为完整的营销部门。网站 · 快速入门 · 使用指南 · 技能 · 问题 · 贡献 大多数 AI 营销工具为提供建议的聊天框收取 50-300 美元/月的费用。 OpenClaudia 是不同的： SaaS 营销工具 OpenClaudia 价格 50-300 美元/月 免费和开源 执行 建议复制，剩下的由您完成 实际上编写、发布、发送 数据隐私 您在他们服务器上的数据 在您的计算机上本地运行 定制 仅限于他们的 UI 分叉、修改、扩展任何技能 集成 Walled Garden 可与您已使用的 20 多个 API 配合使用 安装程序 注册、加入、学习他们的 UI 一个命令：npx openclaudia install --all 先决条件：克劳德代码已安装并经过身份验证。然后打开 Claude Code 并开始营销： 替代安装 ------- ------------- seo-audit 全面技术 + 页面 SEO 审核，并提供可操作的修复 keywords-research 使用 SemRush API 进行关键词研究 serp-analyzer 分析 SERP 结果和排名因素 backlink-audit 审核 backlink pro
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-skills, ai-agents, ai-seo, claude-code, claude-skills, codex
+
+---
+
+### 🌟 [reins](https://github.com/V-T-V/reins)
+- **项目语言**: Go
+- **星标数量**: ⭐ 277
+- **核心概述**: 适用于 Windows 和 Linux 队列的自托管远程操作 (RMM)。代理连接出站 - 零入站端口。具有 RBAC 的嵌入式 Web 控制台列出了您的凭证可以管理的每台计算机； PowerShell/服务诊断/车队自动化、mTLS、审计哈希链以及用于 AI 代理的 MCP 服务器。麻省理工学院。
+- **大概是做什么的**: 掌控一切——然后安全地把它们交给你的人工智能代理。适用于 Windows/Linux 队列的自托管远程操作：一个 Go 二进制文件，零入站端口，您的数据永远不会离开您的网络。您的 AI 代理仅在通过规则门后才到达服务器。将您的 AI 代理放在真实的 Windows 机器上：启动中继，在授权的 Windows 计算机上安装代理（仅出站 - 无入站端口，NAT 正常工作），将 reins-mcp 添加到 Claude Desktop 或 Cursor，然后要求您的代理在其上运行主机名。 AI-agent 快速入门 · Ops 快速入门 · 观看演示 嵌入式 Web 控制台，使用真实的 v5.0.0 二进制文���记录在本地演示中（一台主机上的三个代理）：使用管理员凭据登录，侧边栏列出了它可以管理的每台计算机 — 主机名、操作系统、版本、在线时间、功能、标签 — 然后运行只读 PowerShell 命令，对标记为 env=prod 的每台计算机进行批处理，打开审核日志，并以租户操作员身份重新登录（租户操作员只能看到该命令）租户的两台机器。添加了字幕； ID 和主机名是示例值。 Reins 可以让一个小团队对一组设备进行远程操作
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai-agents, devops, file-transfer, go, linux, mcp
+
+---
+
+### 🌟 [open-recursion](https://github.com/DeepNeuron/open-recursion)
+- **项目语言**: Python
+- **星标数量**: ⭐ 319
+- **核心概述**: 一个用于递归自我改进、可验证的智能进化和自主科学发现的开源框架。迈向递归超级智能。人类与人工智能共同进化、共同繁荣、认知尊严、保留代理和非强制。没有人获得root。
+- **大概是做什么的**: 没有统治力的智慧。没有流亡的文明。没有擦除的进步。一项针对递归智能、认知主权、人类与人工智能共同进化和共同繁荣的开放研究计划。 Craftax 重播 · 愿景 · 提议的生态系统架构 · 宪法血统 · 贡献 · Apache 2.0 · Yug-Cyber​​a Discord 智能不是统治的理由。科学进步应该扩大而不是消除其他人可以拥有的有意义的未来。其创立目标是研究递归智能和日益强大的科学发���的可能性。递归超级智能是一个有争议的长期愿望，而不是一种已实现的能力、批准的宪法义务或进行不安全实验的授权。我们的第一个里程碑更为根本：确定异质智能是否可以在能力、激励、约束和部分可观察到的偏见不同的情况下以科学完整性进行合作。开放递归属于 Yug-Cyber​​a 更广阔的愿景：和平的、自愿的、自我修复的
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agentic-ai, ai-agent, ai-alignment, ai-evaluation, ai-governance, ai-safety
+
+---
+
+### 🌟 [claude-ready](https://github.com/shifulegend/claude-ready)
+- **项目语言**: Shell
+- **星标数量**: ⭐ 305
+- **核心概述**: 单命令 /claude 就绪技能可审计任何存储库和脚手架精益 CLAUDE.md、范围规则、权限和挂钩。
+- **大概是做什么的**: 在您的人工智能助手接触任何存储库之前运行此命令，这样它就不会做愚蠢的危险事情。在任何存储库中运行 /claude-ready 一次，以便 Claude Code 知道您的确切测试命令，不再烦扰您批准安全检查，并远离您的 .env 文件。基于 Boris Cherny 和 Anthropic 团队的设置实践，并根据 Boris 的 26 日 12 月工作流程更改进行了更新。克隆存储库并选择安装范围：添加 --dry-run 以在写入文件之前预览更改。 1. 在目标存储库中启动 Claude Code 并运行 /claude-ready 。 2. 审核审核。第一遍是只读的。它会检查您的清单、git 状态、现有的 Claude 配置、快速测试和 lint 命令、敏感路径和 MCP 服务器。 3. 确认您的设置。在一篇回复中回答 3 到 5 个有针对性的问题，以批准默认值或自定义规则、挂钩和受保护路径。 4. 合并并验证。 Claude 将您批准的配置合并到存储库中，而不会覆盖现有的工作。运行 /context all 和 /doctor Prompt-audit 以确认您的令牌足迹和规则卫生。安装并运行 claude-rea
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, ai-agents, ai-coding, ai-engineering, ai-governance, ai-safety
+
+---
+
+### 🌟 [agent-supervisor](https://github.com/RooAGI/agent-supervisor)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 651
+- **核心概述**: 代理沙箱
+- **大概是做什么的**: RooAGI Agent Supervisor 运行代理启动的命令和服务器，具有时间限制、输出限制、沙箱和有保证的清理。当代理调用工具时，该工具通常会启动本地进程：shell 命令、测试运行、开发服务器、MCP 服务器。这些进程可能会挂起、打印千兆字节、生成比代理寿命更长的子进程，或者触摸它们不应该触摸的文件和网络。 Agent Supervisor 是您的应用程序调用来启动它们而不是直接生成它们的层。它： - 停止失控的工作：截止日期、取消和 TERM → Grace → KILL 关闭，从而带走整个流程树； - 边界输出：stdout、stderr 和 stdin 受到限制，因此嘈杂的工具无法耗尽内存； - 沙箱：使用每个操作系统的本机机制，清除环境、文件系统授权、无网络或仅环回网络以及内存、进程计数和 CPU 限制； - 报告发生的情况：每个流程都以结构化结果结束：退出代码或信号、超时、取消以及平台实际执行的策略数量； - 在特工 r 后进行清理
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, developer-tools, mcp, process-isolation, process-management, process-supervision
+
+---
+
 ## 🕔 2026-12-26 18:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 294 个候选项目中筛选出 6 个未推荐过的新项目。
