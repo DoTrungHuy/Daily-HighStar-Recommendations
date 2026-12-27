@@ -1,3 +1,67 @@
+## 🕔 2026-12-27 04:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 280 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [matecloud](https://github.com/mateaix/matecloud)
+- **项目语言**: Java
+- **星标数量**: ⭐ 1,714
+- **核心概述**: 🔥 MateCloud 是一款基于 DDD 架构的 AI 原生多租户微服务开发平台。整合 Java 21、Spring Boot 4.2、Spring Cloud 2026、Spring Cloud Alibaba、Nacos 3、Dubbo 3.3、Spring AI 2.1、Sa-Token、MyBatis-Plus 3.5、Caffeine+Redis、RabbitMQ 与 Vue 3，内置独立智能体微服务（mate-agent），支持 18+ 厂商大模型接入、多专家团队协作、知识库 RAG、分层记忆、技能包、人工审批门禁与灰度运维。
+- **大概是做什么的**: - MateCloud 是 AI 原生 · 云原生 的 DDD 多租户微服务脚手架，基于 Spring Boot 4.2.1 + Spring Cloud 2026.0.1 + Dubbo 3.3.8 + Spring AI 2.1.1 ，单体（ mate-monolith ）与微服务 双形态一键切换 。 - 内置 网关 ( :9010 ) / 认证 ( :9020 ) / 系统管理 ( :9030 ) / 通知 ( :9050 ) / 智能体平台 ( :9070 ) 五大核心服务 + 即插即用 Starter 能力层，完整展示 DDD 四层 + CQRS 读写分离。 - 独立智能体平台 ( mate-agent ) ：支持 18 大主流厂商大模型 （OpenAI 兼容 / Anthropic 原生 / 本地 Ollama，AES-256-GCM 加密存储 Key）、真实多轮对话与思考过程展示、知识库 RAG、三层记忆、技能包、连接器、附件上传、多专家 Team-as-Agent 并行协作、HITL 人工审批门禁与 DLP 安全审计。 - MCP 原生工程闭环（Loop Engineering） ： mate --mcp 把 mate-cli 与业务 @Tool 暴露为 MCP 工具，让 AI Agent 在「观察 → 推理 → 执行 → 反馈」闭环中操作集群——查服务、调 RPC、生成代码、迁移数据库。 - 认证基于 Sa-Token （密码 / 短信 / 验证码登录）； Docker Compose 一键编排， mate-cli 提供脚手架、Nacos 配置、服务发现、健康检查与代码生成。 设计理念： 最小公共、各司其职、Starter = 即插即用能力。 接入层 → 网关（:9010）→ 业务服务（auth / system / notice，Dubbo RPC + DDD 四层）→ 能力层 Starter → 基础设施（MySQL / Redis / RabbitMQ / Nacos / MinIO），可观测性（Actuator / Prometheus / Tracing）横切。详见 总体架构文档。 真实运行截图（前端 admin :3000 + 后端网关 :9010 ），基于 mate-ui 设计系统。 身份接入 · 企微/钉钉/飞书/LDAP MateCloud 提供了完整的部署与开发文档，涵盖架构设计、Starter 使用、CLI 命令、前端开发和生产部署等内容。 - Docker & Docker Compose - Node.js 20+（运
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, alibabacloud, cloudspring, ddd, microservice, microservices-architecture
+
+---
+
+### 🌟 [clawbox](https://github.com/ID-Robots/clawbox)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 300
+- **核心概述**: 🦞 ClawBox — NVIDIA Jetson 上的私人 AI 助手。设置向导、仪表板和 580 多项技能。插上电源，扫描二维码，完成。
+- **大概是做什么的**: ClawBox — 基于 OpenClaw 构建的私人 AI 助理设备 ClawBox 是基于 NVIDIA Jetson 构建的始终在线的私人 AI 助理设备。这个存储库是 OpenClaw OS，每个 ClawBox 上都附带的操作系统。插上电源，加入其设置热点，完成浏览器向导。无需云。由 ID Robots Ltd. 设计、制造并从欧盟发货，该公司是 ClawBox 的制造商，ClawBox 是一种基于 OpenClaw 构建的硬件设备。官方网站：clawbox.com 如果 ClawBox 对您有用，GitHub 上的星标可以帮助其他人找到它。 ▶ 观看：ClawBox：24/7 全天候工作的 AI 员工 ClawBox 是 ID Robots Ltd. 制造的专用个人 AI 助理设备，运行 OpenClaw AI 代理。它是您办公桌上的私人 AI 服务器：NVIDIA Jetson Orin Nano Super (8 GB)，以 67 TOPS 运行本地 AI 模型，您的文件、聊天内容和设置存储在设备本身上。您可以在clawbox.com 上购买一次——没有强制订阅。使用您自己的 API 密钥或已付费的 AI 订阅（Claude、ChatGPT、Gemini、OpenRouter 和 OpenClaw 版本上的 xAI）是免费的：无 ClawBox
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai, ai-agent, ai-assistant, ai-hardware, automation, edge-ai
+
+---
+
+### 🌟 [OpenPhoneUse](https://github.com/joungminsung/OpenPhoneUse)
+- **项目语言**: Kotlin
+- **星标数量**: ⭐ 300
+- **核心概述**: 适用于 Android 的开源 AI 电话代理：它会为您读取屏幕、点击、键入和切换应用程序。适用于 ChatGPT、Claude、Gemini、Grok 和 OpenAI 兼容服务器。无需 PC、root 或 ADB。
+- **大概是做什么的**: English · 한국어 · 日本语 · 简体中文 OpenPhoneUse：适用于 Android 的开源 AI 电话代理 OpenPhoneUse 是一款免费的开源 Android 应用程序，可让 AI 代理为您使用您的电话。用简单的语言说出您想要的内容。它会读取屏幕、点击、键入并在应用程序之间移动，直到完成。它是一个Android AI代理，也称为电话使用或移动使用代理。无需 PC、root 或 ADB。该按钮可下载预发布版 1.0.0 Beta 1 (OpenPhoneUse-v1.0.0-beta.1.apk)。更喜欢以前的稳定版本？下载0.0.10。 Android 11 或更高版本 · 免费且获得 MIT 许可 · 如何安装 · 网站 说一次。事情就完成了。它按照您的方式使用屏幕，因此它可以在您已有的应用程序中运行。无需特殊集成。 - 比较价格。它会检查亚马逊、百思买和沃尔玛，然后用表格、链接和最便宜的商店进行回答。 - 为其他��设置电话。它找到正确的设置，然后将文本和显示大小一直调大，并启用粗体文本。 - 查找一些内容，然后采取行动。它会找到今天的日落时间，然后为您设置闹钟。您还可以要求最快
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: accessibility-service, agentic-ai, ai-agent, android, android-agent, android-automation
+
+---
+
+### 🌟 [muse-switcher](https://github.com/lucaisgrowing/muse-switcher)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 222
+- **核心概述**: 适用于 Meta Muse (muse.ai) 的超轻型本机桌面客户端（macOS 和 Windows）：隔离多帐户切换、实时配额切换、E2EE 移动同步、群聊和 SKILL/MCP 管理
+- **大概是做什么的**: 适用于 Meta Muse (muse.ai) 和 Muse 代码的超轻本机 macOS 和 Windows 工作站 macOS 14+ 本机 (4 MB · Swift 6 + WebKit) · Windows 10/11 本机 (4.5 MB · Rust + Tauri v2) · Android 本机 (5 MB · Kotlin + Compose) · 零电子赞助商和媒体套件 操作系统级帐户隔离 专用的每个帐户 UUID 容器 ( WKWebsiteDataStore) macOS / Windows 上的 WebView2 配置文件）、即时 ⌘1–9 / Ctrl+1–9 切换、空闲休眠 每帐户身份验证代理 专用 HTTP / SOCKS5 代理和自定义时区；内置 Windows 环回身份验证中继（用户：pass + 可选？front=主机：端口链），带屏蔽 UI 显示 Muse 代码热切换代理安全 /.config/muse/settings.json 管理器，带 7 个内置预设 + 本地环回代理（磁盘上无明文 API 密钥，零终端重启） ��用情况和代币分析 每个帐户 Muse 配额增量/轮数/估计代币 + 精确的外部 BYOK 代币跟踪、14 天趋势图和CSV / JSON 导出 Mobile Companion ( Muse Relay ) 通过二维码同步的全屏 PWA：实时桌面聊天历史记录、一拇指切换器、直接 LAN/Tailscale 或 4G/5G A
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: account-switcher, ai-client, apple-silicon, cookies, group-chat, macos
+
+---
+
+### 🌟 [opencities](https://github.com/william-wei-zhu/opencities)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 132
+- **核心概述**: 一起以 3D 方式建设我们的城市。真实城市和国家公园的 100% 开源 3D 地图。
+- **大概是做什么的**: OpenCities 是真实城市和国家公园的 100% 开源 3D 地图。所有代码和城市数据都在这里。你可以添加你已经使用的人工智能，并在你自己的项目中免费使用任何城市。现场观看：opencities.dev。选择一个化身并在任何城市中漫步，可以步行、乘坐可以跳跃的汽车或在魔毯上。认识在同一城市漫游的其他人，并用表情符号向他们打招呼。飞往一座城市的五个顶级地标，赢取徽章并在护照上盖章。该网站支持 19 种语言。为地图做贡献 将其粘贴到 Claude Code、Codex、Antigravity、Grok Build 或任何编码代理中：每个新地点都遵循相同的规则：它在地球上有一个真实的位置，保持轻便和快速，与邻居对齐，并列出五个最著名的地标，这些地标成为网站上的一个游览。这就是有一天所有城市都可以加入到一张地球地图中的方式。指导一切的六项原则：开放、努力、不破坏、速度、忠于真实的地方、简单和快乐。或者单击 opencities.dev 上的任何建筑物以获取提示
+- **有什么用**: 适合学习 MCP / 工具调用 / 上下文扩展相关生态，也可以作为 AI 工具接入的参考项目。
+- **技术标签**: 3d, cities, maps, mcp, open-data, open-source
+
+---
+
+### 🌟 [pi-rust](https://github.com/yannelli/pi-rust)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 105
+- **核心概述**: pi 代理工具的嵌入式 Rust 端口，带有扩展，专为与 pi 进行 1:1 奇偶校验而构建。
+- **大概是做什么的**: pi-rust 是 pi 编码代理工具的一个嵌入式 Rust 端口，专为与 pi 进行 1:1 奇偶校验而构建。在这个文件中，“upstream pi”是原始的 pi，是用 TypeScript 编写的。 - 直接替换：pi-rust 与 pi 命令相同，它会读取您的 /.pi/agent 设置。会话文件、设置密钥、配置路径以及 RPC 和 JSON 事件与上游 pi 字节逐字节匹配，因此两者可以使用一个设置。 - 扩展：您的 TypeScript 扩展、技能、提示模板、主题和 pi 包按原样工作。扩展在带有 Node 内置模块的嵌入式 QuickJS 引擎上运行，因此 pi-rust 不需要 Node.js 或其他 JavaScript 运行时。要在 Node 22 或更高版本上运行它们，请将 extensionRuntime 设置为 "node" 。 - 1:1 奇偶校验：Parity 工作流程每天将 pi-rust 与上游 pi 进行比较并更新奇偶校验报告。与上游 pi 的差异列出了每个预期的差异。一个二进制文件包含以下部分： - 来自许多提供商的大型语言模型 (LLM) 的流 API。 - 调用工具的代理循环。 - pi 编码代理，具有命令行界面 (CLI)。网站和文件
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: agent-client-protocol, ai, ai-agent, anthropic, claude, cli
+
+---
+
 ## 🕔 2026-12-26 23:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 285 个候选项目中筛选出 6 个未推荐过的新项目。
