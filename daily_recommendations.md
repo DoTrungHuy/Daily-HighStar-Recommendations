@@ -1,3 +1,67 @@
+## 🕔 2026-12-27 14:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 263 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [synara](https://github.com/Emanuele-web04/synara)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 2,480
+- **核心概述**: Free, open-source agentic development environment (ADE) for Claude Code, Codex, Cursor and more
+- **大概是做什么的**: The free, open-source agentic development environment (ADE) for Claude Code, Codex, Cursor and more. Projects, provider sessions, execution surfaces, and review tools in one local-first desktop application. Workspace layer Responsibility -------------------- ------------------------------------------------------------- Project Repository context, settings, and related work. Thread Task-specific conversation, state, files, and history. Provider session The authenticated coding-agent runtime executing the task. Workspace tools Changes, terminal, browser, files, editor, previews, and Git. Synara is early-stage software. APIs and interface details remain under active development. 1. Projects, threads, and context Organize work around projects and threads. Projects define the workspace; threads preserve the task-specific conversation, state, files, and history. - Project-aware navigation and conversations - Provider and model selection per task - Thread history, status, recaps, notes, and side chats - Search and quick access across active work 2. Integrated workspace tools The tools surro
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agentic-development-environment, ai-agents, claude-code, codex, coding-agents, cursor
+
+---
+
+### 🌟 [awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills)
+- **项目语言**: Python
+- **星标数量**: ⭐ 996
+- **核心概述**: A community catalog of 2,384 agent skills for Meta's Muse personal assistant by Abhit Tomar— curated, safety-reviewed, and free to use. You can use for any agents.
+- **大概是做什么的**: Built for Muse. Useful anywhere skills are supported. 950 original agent skills + 2,535 curated imports = 3,485 skills , Muse-first and written in portable SKILL.md format for other compatible agents. Search the catalog, open any SKILL.md , copy it into chat — free. v1.0.0 · Changelog 🌐 Browse the live catalog · ⭐ Star this repo · ♥ Sponsor on GitHub · ♥ Support: Sponsor on GitHub (goal $1,000/mo) · Featured partner $150/mo · ⭐ star & share. 🛡️ Safety: originals are docs-only markdown; imports are pinned, attributed snapshots — 25 attack-execution imports removed 2026-12-27. Read any skill before installing. SECURITY.md Search 3,485 skills → open a SKILL.md → copy with one tap → paste into Muse. Built and maintained by Abhit Tomar — founder & developer (portfolio). Project What it is museaicodes.com Independent guide hub for Meta's Muse AI — guides, referral codes, jobs, specialist kits, daily news ProfitAI.in Practical AI tools for business and creators EditPDF Free in-browser PDF editor — nothing uploaded Dayfolio Offline-first daily planner / journal app for Android FogClear (Fo
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-skills, ai-agents, ai-agents-automation, ai-skills, awesome, awesome-list
+
+---
+
+### 🌟 [workdaddy-M87](https://github.com/M87shaonv/workdaddy-M87)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 375
+- **核心概述**: WorkBuddy 与 CodeBuddy 系列桌面端的非官方开源增强工具，WorkDaddy 与 CodeDaddy 独立桌面应用面板，覆盖 WorkBuddy、WorkBuddy AI、WorkBuddy Code CN 与 WorkBuddy Code 四个产品：多账号独立备份与点切即用、扫码登录、会话同步与共享会话池、会话连接图、静默签到与定时自动化、主题外观、积分汇总、存储管理与双源更新，另含官方 CLI 插件。面板由本机守护进程经回环地址提供，不向官方客户端注入脚本，不修改官方安装包；账号、会话与配置全部留在本机，支持 Windows、macOS 与 Linux
+- **大概是做什么的**: 给 WorkDaddy / CodeDaddy 的独立桌面面板 ：多账号切换、会话同步、签到与自动化、主题外观和电脑管理都在一个窗口里。四个产品共用一套面板，分别适配 WorkBuddy、WorkBuddy AI、WorkBuddy Code CN（原 CodeBuddy CN）与 WorkBuddy Code（原 CodeBuddy）。 非官方开源项目 ：WorkDaddy-M87 是 WorkDaddy / CodeDaddy 桌面端增强工具的社区维护版，与 WorkBuddy、WorkBuddy Code 官方及其团队无隶属关系，也未经其背书或赞助。项目以独立桌面应用运行面板，不向官方客户端注入脚本，不修改官方安装包；账号、会话与配置全部保存在本机。WorkBuddy、CodeBuddy 及相关名称、标识与资源归其权利人所有。 下载最新版 · Gitee 发行版 · CLI 插件 · 常见问题 · 开发与构建 - 仓库 M87shaonv/workdaddy-M87 · 镜像 M87monster/workdaddy-M87 - 当前版本： 5.2.0.23 ， DAEMON BUILD ID = release-5.2.0.23-standalone-app - 支持平台：Windows 10/11、macOS 11+、Linux amd64 / arm64 - 支持产品：Workbuddy、Workbuddy国际版、Workbuddy Code、Workbuddy Code国际版、Workbuddy Code CLI 主题与外观 浅色 / 深色 / 毛玻璃；WorkDaddy 另提供经典与六套配色；毛玻璃主题支持壁纸、文件夹随机轮换、背景蒙版与背景模糊；自定义图标、低负载模式、中英文切换 账号面板 面板内直接切换、无需重启；扫码登录、加密备份与迁移导入、账号健康与签到状态、积分汇总、排序、备注与账号脱敏 会话同步 关闭 / 同步会话 / 共享会话池；连接图、自动同步、删除同步、跨账号复制、会话搜索与加密导出导入 自动化 静默签到、连续登录奖励、派猫猫旅行模板，按产品能力提供；定时调度、全局账号范围、纯 HTTP 与本地状态任务、公开任务发现与导入导出 电脑与更新 允许 / 持续禁止 / 会话结束后自动睡眠；存储占用统计与预览清理；GitHub 与 Gitee 双源更新、SHA-256 校验、Windows 轻量运行时更新 5.2.0.22 起面板由本机守护进程直接提供，以独立应用窗口运行，启动器在后台拉起对应官方客户端 Windows 使用原生启动器内
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: account-switcher-best-tool, ai-agents, cdp, codebuddy-plugins, codedaddy, electron
+
+---
+
+### 🌟 [octop-harness](https://github.com/TencentCloud/octop-harness)
+- **项目语言**: Python
+- **星标数量**: ⭐ 213
+- **核心概述**: A production-grade agent runtime engineered from the Harness Engineering philosophy.
+- **大概是做什么的**: A production-grade agent runtime engineered from the Harness Engineering philosophy. What is Octop Harness? · Why Octop Harness? · octop-harness is a production-grade agent runtime built on the harness engineering theory. At its core it is a thin, battle-tested encapsulation and engineering layer around deepagents — we take the elegant create deep agent primitive from deepagents and package it with everything you need to run agents in production: multi-provider model routing, persistent memory, browser/search tools, a multi-agent registry, pluggable storage backends, and a terminal CLI. 💜 A tribute to deepagents. octop-harness stands on the shoulders of deepagents (by the LangChain team). Our HarnessAgent ultimately delegates to deepagents.create deep agent , and everything else — model routing, backends, tiered memory, the agent registry, CLI, and ACP — is the engineering we added on top. deepagents gives us the agentic foundation; Harness gives it a home for production. What is Octop Harness? Feature Description --- --------- ------------- 🧩 Built on deepagents A faithful, produc
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent, agent-framework, agents
+
+---
+
+### 🌟 [flink-agentic-streams](https://github.com/apache/flink-agentic-streams)
+- **项目语言**: Java
+- **星标数量**: ⭐ 513
+- **核心概述**: Flink Agents is an Agentic AI framework based on Apache Flink
+- **大概是做什么的**: Apache Flink Agents is an Agentic AI framework based on Apache Flink. Prerequisites for building Flink Agents: Unix-like environment (we use Linux, Mac OS X, Cygwin, WSL) Python 3 (3.10, 3.11, 3.12) To clone from git, enter: We provide a script to build Flink-Agents from source This scrips will build both java and python part, and install the Flink-Agents dist jar to python wheel package. Contribution Guidelines. See the Apache Flink website for how to join the slack workspace. We use flink-agents-user for user-facing discussions and trouble-shootings, and flink-agents-dev for developement related discussions. There is a weekly online sync. Everyone is welcome to join. Please find the schedule, agenda for the next sync, and records of previous syncs in this github discussion page.
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent, agentic-ai, agentic-framework, ai, distributed, event-driven
+
+---
+
+### 🌟 [ada](https://github.com/miantiao-me/ada)
+- **项目语言**: Go
+- **星标数量**: ⭐ 378
+- **核心概述**: Headless Agent for ADEs, shells, and CI. One Go binary with a CLI and native Agent Client Protocol (ACP) support.
+- **大概是做什么的**: Ada is a headless coding agent. Launch it from an ADE over ACP, run a task from your shell, or stream JSON events to a CI job. One Go binary handles sessions, tools and permissions. It includes MoeJS for JavaScript plugins and Codemode. On macOS (Apple silicon) or Linux, install Ada with curl. On Windows, use PowerShell. Both installers verify the download checksum. Run ada --version to check the installation. With Node.js 22 or later, run Ada once with npx ada or install it globally. On Apple silicon or Linux, add this repository as a Homebrew tap and install the stable release. With mise, install the latest stable binary on macOS, Linux or Windows. Run ada update to see the upgrade command for your package manager. Standalone builds check for updates daily or when you run ada update . The default model is deepseek/deepseek-flash . Set DEEPSEEK API KEY or choose another model with --model . After signing in, pass a listed codex/ or grok/ model to -m provider/model or type /model provider/model during a conversation. - Any model. Anthropic, OpenAI, Gemini, DeepSeek, OpenRouter, Ollam
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: acp, agent, agent-client-protocol, ai-agent, ci, cli
+
+---
+
 ## 🕔 2026-12-27 04:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 280 个候选项目中筛选出 6 个未推荐过的新项目。
