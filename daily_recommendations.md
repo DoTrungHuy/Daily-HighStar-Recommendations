@@ -1,3 +1,67 @@
+## 🕔 2026-12-27 19:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 274 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [llm-wiki-v2](https://github.com/crow-hq/llm-wiki-v2)
+- **项目语言**: Python
+- **星标数量**: ⭐ 368
+- **核心概述**: 一个 LLM wiki，用于您的文档和代理的记忆，作为链接的 Markdown 注释，您可以打开和编辑。一个小分类器决定每个事物的归档位置以及合并成什么；法学硕士只写。与让 LLM 决定相比，提交申请所需的 LLM 代币少 63%。答案引用注释。 MCP 服务器、Python 库、CLI。任何提供商或完全本地的。
+- **大概是做什么的**: LLM Wiki 引擎 · 2.0 Metal Crow 将您的文档和 AI 代理的记忆转变为链接 Markdown 笔记的 LLM wiki。您可以打开和编辑每个注释，每个答案都会引用它们。一个小分类器决定每个东西的去向以及它合并到哪个音符中； LLM只写笔记和答案。与这个让 LLM 决定的库相比，提交一份文件需要的 LLM 代币减少了 63%，并且问题中排名第一的注释在 92% 的情况下是正确的，而不是 73%。当一份文件修改或撤回较早的文件时，两者会链接起来，并且答案将使用当��版本。在 PyPI llmwiki2 上，在 Python 中导入 llmw2 ，以及基于其构建的桌面应用程序 Crow 。我想… 首先转到一家公司或专业大脑查看我的文档 uvx llmwiki2 演示 公司和专业大脑 我所有项目的一个内存，由 Claude Code、Codex 或我自己的代理共享 uv 工具安装“llmwiki2[mcp]”，然后 llmwiki2 设置 代理内存 机器人的内存比其进程寿命长 llmwiki2 mcp 机器人大脑预览 在 Python 中构建和校准我自己的大脑 pip install
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-memory, ai-agents, claude-code, document-management, karpathy-llm-wiki, knowledge-base
+
+---
+
+### 🌟 [agent-capsule](https://github.com/agentcapsule/agent-capsule)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 280
+- **核心概述**: Capsule 是您的动态代理技能，可以从任何线束中的会话中提取并在任何线束中恢复。
+- **大概是做什么的**: 在任何安全带上自由移动您的特工！跨 Claude Code、Codex、DeepSeek Harness 和 Pi 接手中间任务，而无需重新解释上下文或丢失未提交的工作。正确完成的可互操作上下文——超越静态 AGENTS.md 和 SKILL.md ，以零令牌跨线束承载实时会话本身（历史记录、工具跟踪、技能和工作区）。 https://github.com/user-attachments/assets/2b8cc570-a00d-4618-8376-2a2160abf24a Agent Capsule 将对话与选定的文件、工具历史记录和技能一起保存在便携式 .capsule 文件中。切换机器或客户端，或者将工作交给可以看到���尝试过的内容以及选择当前方法的原因的队友。继续在另一个客户端中编码 在您的项目中运行 cap 会话，然后 cap move 1 --to codex 以移交第一个会话 将您的进度转移到另一台计算机上 运行 cap save 1 -t paper -o paper.capsule 。传输文件，然后使用 cap load paper.capsule --to pi --into ./paper-copy 打开它 查找上个月的决定 使用 cap recall --local 收集本地聊天记录，然后使用 cap History "cache" 进行搜索 使用 macO
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent, container, harness, interoperable, interoperable-context, migration
+
+---
+
+### 🌟 [groundlens](https://github.com/groundlens-dev/groundlens)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 259
+- **核心概述**: GroundLens 是一个确定性验证引擎。根据源记录检查数字、日期和结构化字段。应用您的政策并保留用于人工智能保证和治理的签名证据。
+- **大概是做什么的**: 确定性验证引擎 根据来源检查数字、计算、日期和结构化字段。没有第二个法学硕士。应用您的政策并保留用于人工智能保证和治理的签名证据。 🤔 已经在担任法学硕士& 8209;as& 8209;法官？保留它。借助法官启用的策略，GroundLens 首先运行精确的检查。失败将停止向法官发出呼叫。您的法官只能看到精确检查无法拒绝的答案。首先进行精确检查，不需要 LLM 法官 通过、审查或失败，并带有签名记录 根据您的答案测量通过内容的错误率 Rust 引擎：用于相同检查的相同内容哈希 Python 3.10 或更高版本。基础包在本地运行，无需模型、API 密钥或其他 Python 依赖项。决定 有支持吗？发生了什么 PASS 是 状态与 /status 匹配。失败 否 答案显示已关闭。记录上写着“开放”。审查 是 O
+- **有什么用**: 适合学习 MCP / 工具调用 / 上下文扩展相关生态，也可以作为 AI 工具接入的参考项目。
+- **技术标签**: ai-governance, audit-log, audit-trail, eu-ai-act-compliance, guardrail, guardrails-ai
+
+---
+
+### 🌟 [NBA-Machine-Learning-Sports-Betting](https://github.com/kyleskom/NBA-Machine-Learning-Sports-Betting)
+- **项目语言**: Python
+- **星标数量**: ⭐ 1,820
+- **核心概述**: 使用机器学习进行 NBA 体育博彩
+- **大概是做什么的**: 使用机器学习的 NBA 体育博彩 该项目使用球队统计数据和体育博彩赔率来预测 NBA 比赛的获胜者和总比分（大小盘）。它提取从 2007-08 赛季到当前赛季的球队数据，构建比赛特征，并运行经过训练的模型来估计获胜概率和总结果。它还输出预期值和可选的凯利标准股权规模。 - 输赢盘和总计预测（XGBoost 和神经网络模型）。 - 期望值计算和可选的凯利标准尺寸。 - 从支持的体育博彩或手动输入中提取赔率。 - 数据处理管道和模型训练脚本。 - 用于浏览输出的 Flask Web 应用程序。 1. 收集统计数据和赔率：获取数据从 NBA 端点提取每日球队统计数据并将其存储在 SQLite 中。获取赔率数据从 SBR 中提取体育博彩赔率和比分，并将它们存储在单独的 SQLite 数据库中。 2. 构建游戏功能：Create Games 将团队统计数据、赔率、分数和休息天数合并到训练数据集中。 3. 训练模型：src/Train-Models 中的 XGBoost/NN 脚本适合输赢线和总计模型。 4. 预测今天：main.py 获取
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai, data-science, deep-learning, gambling, gpt, keras
+
+---
+
+### 🌟 [pi-posthorse](https://github.com/fitchmultz/pi-posthorse)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 327
+- **核心概述**: 通过保存的任务注释、最近的消息和可搜索的历史记录，让长时间的 Pi 任务在上下文窗口之间移动。
+- **大概是做什么的**: 当一个长任务填满 Pi 的上下文窗口时，Posthorse 会启动一个新窗口，其中包含最近的消息以及指向任务注释和早期工作的指针。 Pi 可以查找原始对话，包括工具结果和图像，而不是依赖模型来总结进度。使用官方 Pi 或 Fitch Pi 1.9.0 或更高版本以及 24.x 或 26.13.1+ 内的 Node.js 24.22.3+。在 shell 中运行：在长时间的调试会话中，询问：保存失败的测试、我们已排除的内容以及任务注释中要尝试的下一个内容。当 Pi 空闲时，在编辑器中尝试以下操作： /rollover 阅读任务注释，检查当前差异，然后继续调试。这会保留最近的消息和简短的恢复记录，然后发送您的消息。翻转本身不会进行模型调用。如果对话已经适合最近的尾部，Pi 就会发送您的消息。单独使用 /rollover 来保持空闲状态。 - 自动翻转可以安全地保留尽可能多的最新消息，以及早期输入和工具结果的简短记录。 Pi 可能会提醒模型先更新其注释。您无需采取任何行动。 - 找到早期的工作。让 Pi 读一个 n
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: coding-agent, context-window, llm, pi, pi-extension, pi-package
+
+---
+
+### 🌟 [Veda](https://github.com/vahmoh/Veda)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 305
+- **核心概述**: Agentic-Native 操作系统
+- **大概是做什么的**: Agentic-Native 操作系统 用 Rust 编写的操作系统，系统内置有代理：将其用作桌面，或将屏幕交给它。两种模式 · 屏幕截图 · 快速启动 · 使应用程序具有代理性 · 架构 · 文档 Veda 0.2.0 电影，不到四分钟，讲述一个在 Wi-Fi 关闭的情况下代理工作的操作系统：说“嘿 Veda，将我的壁纸切换到沙丘”，就完成了。该代理通过与您的键盘和鼠标相同的代码在每个应用程序中工作，并在发生任何难以撤消的事情之前询问您。这里的一切都是 Rust，从 UEFI 引导加载程序和微内核到窗口系统和应用程序。系统中的代理 启动时的服务，当您说出其名称时就会唤醒。它的模型、它的声音甚至它的名字都是设置。操作，而不是屏幕抓取 应用程序声明运行与键盘和鼠标相同代码的键入操作。内置的提供了超过 100 个。同意模型无法跳过系统保留敏感和破坏性的操作，直到您允许它们，并且只有桌面 shell 可以回答。微型机
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agentic-ai, agentic-operating-system, ai-agent, ai-assistants, ai-operating-system, artificial-intelligence
+
+---
+
 ## 🕔 2026-12-27 14:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 263 个候选项目中筛选出 6 个未推荐过的新项目。
