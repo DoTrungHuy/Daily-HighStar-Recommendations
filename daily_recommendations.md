@@ -1,3 +1,67 @@
+## 🕔 2026-12-28 05:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 194 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [agentrail](https://github.com/agentrail-co/agentrail)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 458
+- **核心概述**: Open-source Agent Experience (AX) platform. See how AI agents discover, choose, and use your product and fix where they get stuck.
+- **大概是做什么的**: Open-core outside-in infrastructure for AI agents: 139-check local Agent Readiness CLI &amp; GitHub Action, passive cross-surface SDKs, deterministic journey linking, and self-hosted agent simulations. Open Source vs. Cloud · External AI agents move across your docs → browser → auth → API → MCP server → CLI without shared cookies, often without running JavaScript, and fail silently when OpenAPI schemas, llms.txt , OAuth metadata, or MCP tool descriptions drift. Traditional web analytics split one agent run into disconnected hits, basic scanners stop at robots.txt , and blanket bot blockers break paying customers' coding agents while missing multi-account farming rings. Problem Traditional Stack (Web Analytics / Static WAF) Agentrail :------------------------- :------------------------------------------------- :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- Pre-ship readiness Manual checks or robots.txt / llms.txt linters 139 checks across HTTP, OpenAPI,
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: a2a, agent-analytics, agent-evals, agent-readiness, ai-agents, cli
+
+---
+
+### 🌟 [ChaosIntelligence](https://github.com/Cattmonkey/ChaosIntelligence)
+- **项目语言**: Python
+- **星标数量**: ⭐ 451
+- **核心概述**: 把智能体当函数，把想法写成程序。Agent-native functional language with a CLI, Web IDE, goal-driven bots and live UI. Source-available; no AI training.
+- **大概是做什么的**: Chaos 是一门能把智能体当作函数调用的编程语言。 在同一个 .chaos 文件里，你可以让智能体起草方案，用普通函数验证结果，再把通过验证的版本交给下一轮。终端、网页 IDE 和 SDK 都能运行这份程序。 量子计算仿真 从模拟测量结果估计未知角度 · 生物智能探索 用合成信号观察记忆消退 · 底层神经网络引擎 训练模型并检验更新 在浏览器里体验三个实验。前两项是软件模拟，第三项回放 Mac GPU 上的训练记录。 准备好 Python 3.9+，在对应目录打开终端。三种入口都返回 42 ，无需联网或模型密钥。 你拿到的是什么 macOS / Linux Windows PowerShell 仓库源码，有 bin/ 和 examples/ ./bin/chaos -c '40 + 2' .\bin\chaos.cmd -c '40 + 2' 目录包，有 main.chaos ./chaos -c '40 + 2' .\chaos.cmd -c '40 + 2' 已安装命令行 chaos -c '40 + 2' chaos -c '40 + 2' 在解压后的目录包里执行这三条命令。源码目录将 ./chaos 换成 ./bin/chaos ，已安装 CLI 则用 chaos 。 双击新生成的 report.html ，就能查看四个小组的进度图，点击表头排序。程序从演示数据算出已完成 102 项、进行中 15 项。离线文件保留图表和表格交互，实时网络需在 IDE 中运行查看。 想看程序学习？试试 ./chaos run --example neural 。六次观测后，两层网络对一组新输入的预测从 0.10 变为约 0.55 ，目标是 0.50 。这个实验只用 Chaos 标准库。 用 std/fleet 把任务分给已注册的电脑。一台打开测试网页，另一台运行预设的终端检查。两台分别交回证据，由函数核对页面标题、地址、退出码和输出。 源码版 0.158.0 起，不传输入只返回 "Task" ，可以离线试用。按配置步骤连接独立的 NVIDIA NOCA Lite 测试机后，再执行双机检查，或让视觉智能体翻页查找样本号。默认只读，动作需宿主开放及项目授权。 ▶ 观看或下载 60 秒短片 · 打开交互演示的方法 · 中文字幕 · 复核五轮数据 · 更多影片 让模型读四个数，判断信号是上升还是下降。每次训练后，程序都用另两条序列检查新模型。第四轮的验证误差是 0.04186 ，第五轮变成 0.05935 。决定留下哪一版的代码只有一行。 完整示例把卷积、转置、Transfor
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agentic-ai, ai-agents, cli, developer-tools, functional-programming, generative-ui
+
+---
+
+### 🌟 [claude-unlimited](https://github.com/DevDock-AI/claude-unlimited)
+- **项目语言**: Python
+- **星标数量**: ⭐ 433
+- **核心概述**: Rotate Claude and GPT subscriptions and API keys seamlessly inside the Claude Code CLI — switch on usage limits without interrupting your session, all from a local dashboard. 100% local.
+- **大概是做什么的**: When one account hits its usage limit, your session doesn't. Claude Unlimited pools your Claude (Pro · Max · Ultra), ChatGPT/Codex and Grok subscriptions, plus Anthropic and Gemini API keys, into one continuous supply for Claude Code. When an account runs dry, the next one takes over on the very next request — same session, same context, same terminal. You keep typing. Claude Pro · Max · Ultra ChatGPT Codex · Plus · Pro 🔑 API keys Anthropic · Gemini · gateways one Claude Code session that never stops You never notice the switch. It happens between requests , in the background. No logout, no handover, no restarting the session — the account underneath you changes and nothing else does. Often the dashboard's activity log is the only place you'll find out it happened. Why Claude Unlimited The problem it removes Features What you get How it works The flow, and why nothing leaves your machine Install One line Add a Claude subscription One command Add a ChatGPT / Codex subscription One command Add a Grok subscription One command, with a risk to read first Add an API key Dashboard only Add
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: ai-tools, anthropic, chatgpt, claude, claude-code, codex
+
+---
+
+### 🌟 [awesome-selfhosted-ai](https://github.com/glincker/awesome-selfhosted-ai)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 357
+- **核心概述**: Curated list of self-hosted open-source AI: local LLMs, chat UIs, agents, MCP servers, RAG, speech and image generation. Health-checked weekly, dead projects removed automatically.
+- **大概是做什么的**: Awesome Self-Hosted AI Open-source AI you can run on your own hardware or server. Contents · Live health table · Unmaintained · Submit a project 331 projects across local LLMs, chat interfaces, agents, MCP servers, RAG, speech and image generation. A weekly job checks every project against the GitHub API. Anything archived, deleted or silent for over a year moves to UNMAINTAINED.md, so the list does not rot. - Agents and Automation (34) - Chat Interfaces (11) - Coding Assistants (28) - Document AI and OCR (10) - Fine-Tuning and Training (10) - Home and Personal AI (13) - Image and Video Generation (13) - LLM Runtimes and Inference (38) - MCP Servers and Gateways (21) - Model Gateways and Routers (12) - Observability and Evals (19) - RAG and Vector Databases (24) - Search and Knowledge (14) - Speech and Audio (16) - Vision and Multimodal (5) - Source-Available (26) Agents and Automation - Agent Development Kit - Python toolkit for building and evaluating LLM agents, with multi-model support. - AgentField - Framework for writing agents that run as backend services, with durable runs, i
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, awesome, awesome-list, homelab, llm, local-ai
+
+---
+
+### 🌟 [tair-kvcache](https://github.com/alibaba/tair-kvcache)
+- **项目语言**: C++
+- **星标数量**: ⭐ 302
+- **核心概述**: Alibaba Cloud's high-performance KVCache system for LLM inference, with components for global cache management, inference simulation(HiSim), and more.
+- **大概是做什么的**: Tair KVCache is Alibaba Cloud's high-performance KVCache system designed for Large Language Model (LLM) inference scenarios. Through technologies such as distributed memory pooling and dynamic multi-level caching, it achieves acceleration and efficiency improvement while reducing resource costs. Currently, the global KVCache management system Tair KVCache Manager and the LLM inference simulation system Tair KVCache HiSim have been open-sourced. Tair KVCache Manager The repository uses a multi-component layout under src/ ( src/master , with src/common , src/server , and src/client reserved for upcoming shared and open-sourced components). The KVCM Master source lives directly under src/master/ (build with bazelisk build //src/master:main ), while existing client SDKs and Python connectors remain under kv cache manager/ ( client/ , client java/ , manager client/ , py connector/ ) for now to preserve downstream Python wheel compatibility. For full details on the repository restructure and developer migration steps, see the Repository Restructure and Migration Guide. Tair KVCache Manager
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: hisim, kv-cache, kvcache, llm, simulator
+
+---
+
+### 🌟 [hermes-router](https://github.com/lioisme/hermes-router)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 337
+- **核心概述**: A self-hosted, OpenAI-compatible multi-provider AI gateway — one Rust binary.
+- **大概是做什么的**: A self-hosted, OpenAI-compatible multi-provider AI gateway — one Rust binary. English 简体中文 日本語 한국어 Português Name notice — Hermes Router is an independent self-hosted AI gateway. It is not affiliated with, endorsed by, or connected to Hermes Agent or any other product or project that uses the name “Hermes”. The shared name is coincidental. AI providers ship incompatible APIs, quotas and billing models. Hermes Router puts one OpenAI-compatible endpoint in front of them — with metered wallet billing, per-user keys, routing policies and a web console — while shipping as a single Rust binary with the console embedded. - One binary — Rust + rustls + bundled SQLite. Linux builds are static musl; Android builds ship libc++ shared.so . Runs on Linux, Windows, macOS and Android, including a Magisk module. - Transparent proxying — unknown request parameters (reasoning controls, provider-private options, top k , …) pass through; same-protocol bodies are relayed without re-encoding. - Request-final billing — every inference call checks balance, routes to an upstream, meters the response, and com
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: ai-gateway, anthropic, api-gateway, gemini, llm, openai
+
+---
+
 ## 🕔 2026-12-27 19:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 274 个候选项目中筛选出 6 个未推荐过的新项目。
