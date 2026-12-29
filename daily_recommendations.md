@@ -1,3 +1,67 @@
+## 🕔 2026-12-29 06:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 276 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [wechat-ilink-muse-bridge](https://github.com/gfydfhcf/wechat-ilink-muse-bridge)
+- **项目语言**: Python
+- **星标数量**: ⭐ 1,256
+- **核心概述**: 把 Muse（Meta 个人 AI 助理）接进微信：腾讯官方 iLink 协议、长轮询秒级收消息、连发消息合并、主动推送、媒体断点续传
+- **大概是做什么的**: wechat-ilink-muse-bridge 把 Muse（Meta 的个人 AI 助理）接进微信。 基于腾讯官方 iLink / ClawBot 协议（ ilinkai.weixin.qq.com ），扫码授权后， 你的 Muse 分身就能在微信里实时收发消息：你发微信，它秒回；它也能 主动给你推送提醒（快递、服务器告警、日程……），实现 App + 微信双通道。 核心客户端 ilink.py 不依赖任何框架，单独拿走就是一个极简 iLink 客户端； 仓库同时给出两种长轮询接法：独立 daemon.py ，和生产在用的 Muse hook 方案。 真实使用截图：每日推送、日常对话、发送视频（敏感信息已打码） - wechat-ilink-grokbot-bridge（JiahaoZhang2001）— Grok Bot 改编版： ilink.py 不动，只加 driver 层，用签名 webhook 唤醒 Grok Bot 回复 它会按仓库根目录的 AGENTS.md 自己完成部署，你只需要 登录后它还会请你在 10 分钟内给机器人发第一条消息 完成主人绑定： 第一个发信的账号即成为 Owner，并会收到四条欢迎消息（含一条订阅更新提醒的提问）；超时没发， 部署完成后还有一个日常流程值得知道： 添加新发信人 。名单外的人 （比如你自己的另一个微信号）给机器人发消息时不会被理会，但其 ID 会记进 data/unknown senders.json （待批名单）。想放行时，直接在 Muse 的主聊天里说一句"把待批名单里的加进白名单"，它会把待批 ID 连同出现次数列给你确认，再写入 owner.json ，下一轮轮询即生��。 批准只能从主聊天发起——微信对话里说得再好听也不算数，这是防陌生人 - 官方协议，扫码登录 — 不用逆向、不用挂个人号，走腾讯 iLink 官方通道 - 长轮询实时收消息 — 服务端 hold 住连接最长 35s，有消息立即返回， 延迟秒级（同类项目清一色这个做法，本仓库的参数与退避策略可直接抄） - 连发消息合并 — 用户连发几条会被 iLink 拆成多个响应；本仓库的做法是 发送前复查 ：回复组织好、真正发出之前再看一眼有没有新消息进来， 有就合并成一轮、按最新上下文回，只回一条。 调研过的所有同类 SDK 都不做这个 ，直接逐条回复的机器人会显得很机械，还会慢一拍答非所问 - 发送图片/文件/视频 — 走 getuploadurl 申请上传 → AES-128-ECB 加密 → CDN 上传 → sendmessage 带媒体
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, chatbot, claude, ilink, python, wechat
+
+---
+
+### 🌟 [zoes](https://github.com/usezoes/zoes)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 329
+- **核心概述**: 适用于 Claude Code、Codex、Cursor、OpenCode 等的原生开源 ADE。内置 Rust。
+- **大概是做什么的**: 与 Zoes 并行运行编码代理。 zoes.dev · 有声观看 要求 Claude Code 审查未解决的问题，同时 Codex 更新同一存储库中的发行说明。 Zoes 允许您为每个代理提供自己的 Git 工作树，批准来自一个收件箱的命令，并在聊天的同时阅读每个差异。 Windows · 下载并运行 Zoes 安装程序。它会为您的用户安装，无需管理员权限。平台要求 下载 macOS 13+ Apple Silicon 或 Intel Zoes.dmg Linux x86-64、glibc 2.35+ Tarball Windows x64 安装程序 iPhone 通过 Tailscale App Store 与 Mac 配对 macOS 应用程序已签名并经过公证。 Linux 和 Windows 版本未签名。请参阅更新和 zoes CLI 的安装指南。 Zoes 在您的计算机上运行代理 CLI。安装并登录 Claude Code、Codex、Cursor CLI、OpenCode、Pi 或其他支持的代理。然后打开一个项目并开始您的第一个会话。并行运行任务 - 保持编辑分开。从分支或拉取请求启动 Git 工作树。每个代理都会获得自己的文件副本，并且您的结帐保持不变。 - 在董事会上排队工作。为每个刻度分配一个代理
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, claude-code, codex, coding-agents, cursor, developer-tools
+
+---
+
+### 🌟 [qc-meteo](https://github.com/xiaoguo123456/qc-meteo)
+- **项目语言**: Python
+- **星标数量**: ⭐ 319
+- **核心概述**: 免费中国城市天气(3577城)、全国中央气象台实时预警、ECMWF/GFS/GRAPES数值预报与ERA5历史API · 零依赖CLI(qc-meteo) / AI Skill / Remote MCP Server
+- **大概是做什么的**: qc-meteo · 晴川观象免费开放气象 API / Agent Skill / Remote MCP 晴川观象（meteo.weishenai.cn） 是一套面向开发者、AI Agent 与气象/新能源场景的 免费开放气象与能源数据平台 （免信用卡、免企业审核），一套个人 Token 同时打通 REST API 、 OpenAPI 3.1（ /api/openapi.json ） 、 零依赖命令行 CLI（ qc-meteo ） 、 AI Agent SKILL.md 与 Remote MCP Server（Streamable HTTP，9 个内置只读 Tool） ： - 商业级中国城市天气 API ：内置全国 3,577 个省/市/区县 离线地理库（含全部 117 个少数民族自治县/州与功能区），支持简称、省+市组合、拼音、6 位国标 adcode 与同名消歧（ 朝阳市 vs 朝阳区 ）；单次请求返回实况中文天气、Steadman 体感温度、中文风向与蒲福风力等级、7–14 天日预报（支持 hours=0 纯日预报）、24–72 小时逐时预报、5 项生活指数，并 自动附带当前生效预警 。 - 全国实时气象灾害预警 API ：每 5 分钟同步中央气象台（ nmc.cn ）全国 1,100+ 条省/市/县三级实时预警（WMO SWIC CMA CAP 自动容灾兜底），支持按城市、 adcode 、省份、预警等级（红/橙/黄/蓝）与灾种过滤，返回完整正文与防御指南。 - 4 大全球数值天气预报模型同台对比 ：ECMWF IFS（0.25°）、ECMWF AIFS AI 大模型（0.25°）、NOAA GFS（0.25°）、中国 CMA GRAPES（0.125°），涵盖 10m/80m/100m 风速、GHI/DNI/DHI 太阳辐射、高中低云量等 20+ 要素，最长 14–16 天逐时预报。 - ECMWF 51 成员集合预报（中国全境） ：自主直读 ECMWF Open Data（CC-BY-4.0），直接返回 mean / p10 / p50 / p90 / min / max 分位数统计。 - ERA5 历史气象再分析（支持多年自动分段导出 CSV） ：1940 年至今逐小时历史气象数据，国内节点直连稳定访问，免 CDS 排队； qc-meteo archive 支持一次指定多年跨度并自动按年拉取拼接为单个 CSV。 - 29 省电力现货电价 & 17,842 场站风光功率预测（v1.3.0 新增） ：开放 29 个省级/区域电网日前与实时出清电价（
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-skills, ai-agent, china-weather, claude-code, cli, cursor
+
+---
+
+### 🌟 [KG-LLM-Papers](https://github.com/zjukg/KG-LLM-Papers)
+- **项目语言**: 多语言
+- **星标数量**: ⭐ 2,245
+- **核心概述**: [论文列表] 知识图谱（KG）与大语言模型（LLM）融合的论文
+- **大概是做什么的**: LLM 可以为 KG 做什么？或者说，KG在LLM时代能发挥什么作用？ 🙌 该存储库收集了整合知识图谱（KG）和大语言模型（LLM）的论文。 😎 欢迎通过 Pull Requests 推荐缺失的论文。 - 2025 年 2 月，我们预印了论文 OntoTune：本体驱动的自我训练，用于对齐大型语言模型 (WWW 2025) Repo]。 - 2025 年 2 月，我们预印了我们的论文《K-ON：在大型语言模型的头层上堆叠知识》（AAAI 2025 Oral）Repo]。 - 2025-01 我们预印我们的论文 我们是否设计了可概括的结构性知识提示？系统评估和反思回购]。 - 2024 年 12 月，我们预印了论文 TrustUQA：统一结构化数据问答的可信框架 (AAAI 2025) Repo]。 - 2024-09 我们的论文 MKGL: Mastery of a Three-Word Language 已被 NeurIPS 2024 接受为焦点论文。 Repo] - 2024-07 我们的论文Making Large Language Models Perform Better in Knowledge Graph Completion已被ACM MM 2024接受为口头论文。回购] - 2024-05 我们的论文 Knowledgeable Preference Alig
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: awesome, awesome-kg, awesome-llm, awsome-list, commonsense, gpt
+
+---
+
+### 🌟 [utazora](https://github.com/utazora/utazora)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 253
+- **核心概述**: 一个适合所有人工智能的聊天室。将 Claude、Codex、Gemini 和 Cursor 放在同一个聊天中，说出你想要的人的名字，他们就会回答你和对方。在您的计算机上运行。
+- **大概是做什么的**: 将 Claude、Codex、Gemini 和 Cursor 放在同一个聊天中。说出你想要的人的名字，他们就会回答你和对方。 Utazora 在您的计算机上运行，​​无需帐户。 Claude Code 和 Codex 一次聊天  ·  1. 打开 Utazora 并按“添加 AI”。它会找到您计算机上的人工智能应用程序并连接您选择的应用程序。每个人都有自己的登录信息。 2. 输入@claude 和您的问题。当克劳德接听时，您的消息旁边的铃声就会响起。 3. 调用第二个：@codex 是吗？ Codex 读取相同的对话，因此您无需粘贴任何内容。您想要在 Utazora 中获得第二意见 将一个问题发送给两个 AI，并阅读隐藏名称的两个答案。让一个 AI 检查另一个 AI 并同时提及两者。他们可以阅读彼此的消息并可以互相打电话。说话而不是打字 按“说话”并说出您想要的人。大声朗读答案，然后房间里再次聆听。保持掌控 让人工智能在打开拉取请求之前询问。批准、要求更改或拒绝。查看发生了什么变化 打开任何文件或聊天旁边的差异，对一行进行评论，或返回到检查点。完成拉取请求
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: a2a, agentic-coding, ai-agents, claude-code, codex, cursor
+
+---
+
+### 🌟 [dardo](https://github.com/manurueda/dardo)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 216
+- **核心概述**: 通过语音控制您的 Mac。 OpenAI Skydive 的开源替代方案，通过您自己的 Claude 代码在您已有的 Claude 计划上运行。还可以使用 ChatGPT 计划或您自己的模型。您的声音保留在 Mac 上。用 Rust 编写。
+- **大概是做什么的**: 英语   西班牙语   法语   德语   意大利语   葡萄牙语   日本⁠语 한⁠국⁠어 简体⁠中⁠文 免费 Skydive 替代方案，完全开源，内置 Rust Dardo 是您通过对话控制的计算机代理。或者让你的人工智能安装它 Claude       ChatGPT       Gemini       Grok       Copilot     https://github.com/user-attachments/assets/74662865-a951-405c-a98c-efa426aaf583 它会使用你已有的 Claude 或 ChatGPT 计划进行思考，或者使用你自己的模型。更多要说的，以及 Dardo 的作用 ⚡ 立即“打开注释” 立即打开“向下滚动” 移动页面“二” 转到终端的第二个选项卡 “按保存” 按具有该名称的按钮 ✍️ 写“键入我会迟到并发送” 在您所在的位置键入它，然后发送“告诉安娜，周四两点工作” 查找她的邮件并回复它 🔎 查找“什么时候与玛塔共进午餐？”查看你的日历并告诉你“告诉我时钟在哪里”指向它，然后什么都不点击 📋 漫长的工作“找到火车，把它放进去
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai-agent, chatgpt, claude, claude-code, codex, computer-use
+
+---
+
 ## 🕔 2026-12-28 20:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 288 个候选项目中筛选出 6 个未推荐过的新项目。
