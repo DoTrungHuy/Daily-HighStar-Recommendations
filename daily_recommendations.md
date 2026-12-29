@@ -1,3 +1,67 @@
+## 🕔 2026-12-29 16:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 154 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [busbar](https://github.com/GetBusbar/busbar)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 748
+- **核心概述**: 人工智能系统的自托管执行边界。在一个快速 Rust 二进制文件中管理模型（6 个原生 LLM 协议，36 对）、MCP 工具、A2A 代理和实时流。
+- **大概是做什么的**: 人工智能系统的自托管执行边界。在人工智能采取行动之前，控制人工智能可以去往何处、可以使用什么、获得什么权限、可能花费什么以及保留哪些证据。 Busbar 位于人工智能应用程序和它们可以到达的目的地之间：对于通过 Busbar 路由的流量，操作员可以在到达批准的目的地之前验证、管理、路由和记录模型调用、工具使用和代理委派。 Busbar 是一个自托管、客户操作的静态 Rust 二进制文件。它将提供商凭证保留在边界，保留受支持的本机 SDK 工作流程，并将策略、预算、路由、弹性和执行证据置于一个执行点。本自述文件今天演示的内容：Busbar 的模型执行平面 - 本地提供商协议、凭证边界、路由、预算、弹性和审计证据。 MCP 工具治理和 A2A 代理信任使用相同的执行边界模型。六种模型线协议，双方都是一流的：OpenAI、OpenAI Responses、Anthropic、Gemini、Cohere 和 Bedrock Converse。相同协议路由逐字节与 c 相同
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: a2a, ai-agents, ai-gateway, anthropic, bedrock, claude
+
+---
+
+### 🌟 [elpis](https://github.com/fsiaonma/elpis)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 634
+- **核心概述**: Elpis 是一个 TypeScript 全栈框架，用于使用 AI 编码助手构建和维护 Web 应用程序。跨 HTTP 端点和可选代理共享业务规则。
+- **大概是做什么的**: 人工智能编码助手的全栈框架，用于构建和维护传统系统和人工智能应用程序。 English · 简体中文 · 英文指南 · 网站 · 3.0 的新功能 · 从 2.2 升级 · 变更日志 为您的编码助手提供变更背后的规则和调用者。检查应用程序实际读取的内容以及用户听到的内容。您可以在禁用代理运行时的情况下运行 Web 应用程序，或者在端点和代理之间共享授权和字段选择。在没有 API 密钥的情况下尝试运行库存示例并在成功查找后捕获错误的答案。维护现有系统 描述一项操作并向您的编码助理提供一份清单。保留当前的框架。创建应用程序 使用 aiRuntime: false 构建 CRUD 列表或运行调用真实技能的离线代理。尝试在没有模型密钥的情况下使用 Node.js 22.12.0+、npm 和 POSIX shell 在空目录中启动。库存示例使用合成数据和固定模型。本地代理循环在没有数据库或 Docker 的情况下运行。在终端中查找这些行。输出 示例验证的内容 stock.read O
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, ai-assisted-development, full-stack, langgraph, nestjs, typescript
+
+---
+
+### 🌟 [mobile-runner](https://github.com/nassim-arifette/mobile-runner)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 674
+- **核心概述**: 在您自己的计算机上同时运行 Android 和 iPhone。亲自点击它们或让您的人工智能代理在两者上测试您的应用程序。
+- **大概是做什么的**: 在一台计算机上同时运行 Android 和 iPhone。 Studio 在您的浏览器中显示实时屏幕。从 CLI 或使用 AI 代理测试相同的设备。设备组 · 六部 iPhone 和六个 Android 模拟器在一台 Linux 主机上一起运行。所有 20 个屏幕截图 · v0.2.0 中的新增功能 - 在每次启动之前启动一组设备并进行内存检查。仅重试启动失败的设备。 - 上传一次版本，选择接收者并比较安装前后的 RAM。 - 在 Studio 中与 Android 一起打开 x86Sim。 x86Sim 0.22.1 目录列出了五个 Apple 设备系列的 85 个变体。 - 将 AI 代理连接到 52 个 MCP 工具，其中 42 个具有结构化结果。客服人员可以在点击之前检查会话和可见控件。发行说明 · 先前版本 · 内存基准测试并排。在任一手机上点击、滑动或输入。接管。暂停代理在一部电话上的输入。运行测试。比较两部手机的每个步骤。新设备。在开始配对之前检查 RAM。第一个屏幕截图显示了实时会话。其他三个使用演示会话。浏览完整的胆
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: adb, ai-agents, android-emulator, appium, cross-platform, ios-simulator
+
+---
+
+### 🌟 [kurlo](https://github.com/stormhop/kurlo)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 445
+- **核心概述**: 快速、免费、开源 API 客户端。 HTTP、GraphQL、gRPC、Kafka、NATS、RabbitMQ、MQTT 和 SOAP，在您的存储库中保存为 YAML。使用 Go 而不是 Electron 构建。没有帐户，没有付费计划，没有遥测。
+- **大概是做什么的**: 快速、免费、开源 API 客户端。 HTTP、GraphQL、gRPC、Kafka、NATS、RabbitMQ、MQTT 和 SOAP，在您的存储库中保存为 YAML。内置AI代理，可选。使用您自己的模型、Claude Code 或 Codex。没有帐户，没有付费计划，没有遥测。 Kurlo 是用 Go 和系统 WebView 构建的，而不是 Electron。 Kurlo Bruno Postman Insomnia ----------------- ------------------------ -------- --------- ---------- 打开时间 0.66 s 1.34 s 1.69 s 2.39 s 内存 185 MB 456 MB 497 MB 704 MB 下载，macOS 33 MB 175 MB 202 MB 387 MB 在配备 M4 Pro 的 Mac 上 5 次热启动的中位数，22 2026 年 12 月。15 秒后所有应用程序进程的内存。库尔洛 3.3.4、布鲁诺 4.4.0、邮差 12.42.1、失眠 13.5.0。整个团队免费 每个功能对于任何规模的团队都是免费的。您可以通过任何 Git 主机共享工作区，并且无需注册。将 Kurlo 与 Postman、Insomnia 和 Bruno 进行比较。 - Git 工作区。每个请求都是一个���读的 YAML 文件，在 API 更改时在同一拉取请求中进行审核。 - 代理模式。选修的。使用您自己的模型、Claude Code 或 Codex 来运行请求、解释故障并编写测试
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, api-client, api-testing, claude-code, codex, desktop-app
+
+---
+
+### 🌟 [mobilerun-agents](https://github.com/droidrun/mobilerun-agents)
+- **项目语言**: Python
+- **星标数量**: ⭐ 493
+- **核心概述**: Mobilerun 的本地代理运行时。将简单语言的目标转化为 Android 和 iOS 手机上的行动：运行快速决策模型、规划器/执行器或通过代理切换进行宏重放。在您的机器上运行；使用它来运行和比较代理的基准。
+- **大概是做什么的**: 在 Mobilerun 设备上运行模型引导任务和受保护的宏重放。使用默认代理设置、打开的模拟器和现有邮箱。使用 Framework 2.0 和 Core 3 安装此附加组件。使用 agent.run() 直接启动任务。要保留用于列出和查找运行的集合，请在同一 async with 块中使用任务。对于类型化输出，将 Pydantic 模型类作为输出 schema= 传递给 run() 并从 result.output 读取经过验证的数据。调用者拥有该设备和所有选定的资源。 Mobilerun 框架提供 mobilerun 代理运行。该附加组件提供默认代理操作员、其选项以及下面的设置命令。使用作为 emulator-5554 运行的本地 Android 模拟器：在环境中设置提供程序 API 密钥或使用代理提供程序 add 保存它。配置文件命名可重用模型，包括 Jev (TypeSafe)。设置者选择一个选择者或一个计划者和执行者，并为 Jev 提供可选的 LLM 委托。请参阅代理 CLI 指南。代理运行可能会将屏幕内容发送到模型并产生提供商费用。代理运行在其 c 内执行，无需每个操作批准
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: agent-evaluation, agent-workflows, ai-agent, android-automation, benchmarking, computer-use
+
+---
+
+### 🌟 [co-op](https://github.com/LeoBernazzoli/co-op)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 322
+- **核心概述**: 在编码代理写入合并冲突之前捕获它。为 Claude Code、Codex 和其他编码代理上的团队提供的插件，并为您的团队运行一个小型中继。
+- **大概是做什么的**: 在编码代理写入合并冲突之前捕获它。 Claude Code 的免费开源插件，适用于在一个存储库上由 2 到 5 人组成的团队。单独尝试  ·  设置  ·  我收到邀请  ·  指南  ·  您的编码代理无法看到您队友的代理正在做什么。两者都更改同一行，都完成，合并时 git 会停止。在您的代理编辑队友正在更改的文件之前，合作社首先尝试合并。如果两者发生冲突，您的代理会被阻止一次并看到队友未完成的台词。它将其更改放在其他地方，建立在他们的基础上，或者再次发送相同的编辑：没有任何内容被锁定。一个工具栏，两个代理代码中的相同故事。 Maya 的代理刚刚在刷新后放置了暗模式按钮，尚未提交。乔纳斯的经纪人准备在那里放一个搜索框。如果没有 co-op ，git 会在合并时停止，必须有人来解决：有了 co-op ，Jonas 的代理会在写入该行之前读取此内容：它将搜索框放在 Refresh 之前。 co-op 什么也没说，后来 git 合并��两者：编辑是脚本
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-coordination, agentic-coding, ai-agents, ai-coding-agents, claude-code, claude-code-hooks
+
+---
+
 ## 🕔 2026-12-29 06:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 276 个候选项目中筛选出 6 个未推荐过的新项目。
