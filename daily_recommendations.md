@@ -1,3 +1,67 @@
+## 🕔 2026-12-28 20:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 288 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [paperbat](https://github.com/TargetZero1/paperbat)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 1,342
+- **核心概述**: 使用纯 Rust 构建的免费离线 PDF 编辑器。 6.3 MB 桌面应用程序（Tauri + Leptos WASM）、36 个命令 CLI 和 23 个工具沙盒 MCP 服务器。
+- **大概是做什么的**: 您的 PDF，在您的机器上。什么都没有离开它。一个免费的离线 PDF 编辑器、46 个命令的 CLI 和 44 个工具的 MCP 服务器，采用纯 Rust 构建。隐私和下载。您的文档严格保留在您的计算机上，没有帐户，没有上传，也没有遥测。仅从 GitHub Releases 下载二进制文件并根据 SHA256SUMS.txt 验证它们。 Windows 二进制文件当前尚未签名，而 SignPath Foundation 开源代码签名正在接受审查（请参阅 SmartScreen 和防病毒警告）。 - SmartScreen 和防病毒警告 - 安全和隐私 - 社区和下一步 7.23 MB Windows 安装程序 · 38 个桌面工具 · 46 个 CLI 命令 · 44 个 MCP 工具 · 21 种语言 · 0 种遥测 真实编辑 单击现有文本或图像以更改真实 PDF 内容流中的措辞、字体、粗细、颜色、大小或位置。完全撤消/重做、查找和替换以及 Ctrl+V 图像粘贴。 100% 离线本地 OCR、PKCS 12 .p12 / .pfx 签名、具有可配置权限的 AES-256 加密、真正的内容流编辑以及无需云上传的 Word/Markdown/HTML 导出。离线 OCR 和���拉伯文脚本比较
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: adobe-acrobat, adobe-acrobat-alternative, cli, cross-platform, desktop-app, hayro
+
+---
+
+### 🌟 [prod-code](https://github.com/alex09x/prod-code)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 390
+- **核心概述**: 通过 MCP 为 AI 编码代理提供远程代码智能和构建服务器：语义导航、安全重构、在远程节点上构建和测试。
+- **大概是做什么的**: 在此输入代码。在那里建造。将编辑器和 Git checkout 放在笔记本电脑上。第二台机器对代码进行索引并运行您的构建和测试。快速入门 · ▶ 观看演示 · prod.codes · 参考 English · Русский · 简体中文 · Español · Português (Brasil) · 日本语 · Deutsch · Français · 한국어 · ארר 编辑器返回什么 LSP / MCP / CLI → prod-code → prod-code-server → gopls · rodx · go · Cargo 查找定义 → double.go:2:6 prod-code def --symbol Double 运行一个测试 → 得到 5 → 通过 prod-code 测试 TestDouble 让代理安装它 将此块复制到具有终端访问权限的代理中。它会询问要使用哪些机器。您可以按原样粘贴它。代理指南 · 纯文本 通过 SSH 尝试一台主机 使用brew install alex09x/apps/prod-code 安装这两个命令。这导致服务停止。将 build-box 替换为受信任的 SSH 别名。对于 Go，主机需要 Go 和 gopls。在您的笔记本电脑上运行此命令并保持终端打开。 prod-code setup --ssh build-box --language go 添加更多主机或在登录时启动 手动设置两台机器 手动安装 · SHA256SUMS 两个角色都有本机做
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai-agents, clangd, claude-code, code-intelligence, coding-agents, developer-tools
+
+---
+
+### 🌟 [GCPU](https://github.com/Generated-Computers/GCPU)
+- **项目语言**: Python
+- **星标数量**: ⭐ 372
+- **核心概述**: AI 代理的操作系统，完全在 GPU 内运行。
+- **大概是做什么的**: 用于人工智能生成代码的安全、快速的计算机。模型、代理及其沙箱共享一个 GPU，因此代码永远不必离开它。第一个令牌速度提高 2.4 倍，vLLM 为 80 毫秒，vLLM 为 193 毫秒，一个 A100 上有 16 个用户 130 倍更快的沙箱 1,000 次独立工具轮转：0.72 秒对比 94 秒，主机 RAM 提示中使用 bwrap 0 字节明文，文件和代码仅在以 2,471 tok/s 启动后在 GPU 0.00 CPU 内核上解密； vLLM 需要 1.49 您可以构建什么 · 与 Claude Code 或 Cursor 一起使用 · 您使用过的每台计算机都由 CPU 负责，GPU 作为其助手。 CPU 将工作交给 GPU，等待，返回结果并决定接下来发生的事情。人工智能代理不适合这种设计。代理在 GPU 上思考，但每次执行操作（运行测试、编辑文件、调用 git ）时，工作都必须往返于 CPU 之间：代理每次都会进行此行程，每个任务数百次。每次行程都会延迟下一个令牌，使 CPU 核心和容器保持忙碌，并将数据以明文形式保留在主机内存中。 GCPU 完全消除了这个行程。 GCPU 在 GPU 内部重建计算机。时间表
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agents, coding-agents, inference, inference-engine, inference-server, llm
+
+---
+
+### 🌟 [dsh-redteam-mode](https://github.com/Jueze-2019/dsh-redteam-mode)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 330
+- **核心概述**: DSH RedTeam 模式：把 DeepSeek Harness 变成红队作战指挥台——一个靶标名称拉起信息收集/漏洞检测/漏洞利用/内网渗透四个角色，资产与战果实时落入本地 SQLite 事实库（仅供已授权测试）
+- **大概是做什么的**: DSH RedTeam 模式运行在 DeepSeek Harness（DSH）里，用来组织红队测试流程。 给它一个已授权的靶标单位名称，它会按“信息收集 → 资产梳理 → 漏洞发现 → 漏洞利用 → 内网信息收集 → 内网渗透”的顺序安排智能体，并把过程、证据和 仅限已获授权的攻防演练、渗透测试和安全研究。未授权的扫描、探测、入侵 本项目是智能体编排、事实库和报告工具，不包含、也不提供绕过模型安全 围栏的能力，包括所谓“破甲”、越狱、绕过审核或规避模型安全策略。 智能体仍受 DSH 和所用模型的安全策略约束。仓库不内置攻击工具或工具 - 角色分工 ：主会话负责计划、派活和汇总，信息收集、资产梳理、漏洞发现、 漏洞利用、内网信息收集、内网渗透六个执行角色各自完成具体工作；执行角色 - 本机事实库 ：资产、端口、漏洞、凭据、访问会话、WebShell、隧道、得分、 证据截图和 POC 都写入本机 SQLite，面板和报告使用同一份数据。 - 单资产漏洞发现 ：按 surface / web / auth / cve / app 五项逐个资产检查， 批量扫描只作为候选，不代替单资产深挖；未完成的资产不能直接收口。 - 内网覆盖度 ：主机拿到权限后继续跟踪文件、凭据、提权、Web、数据库和 横向移动，未完成项会持续回到下一步队列。 - 隧道认证 ：对外隧道必须配置认证；frp 用 token，chisel/suo5 用用户名密码， ���据先落库再登记；只有本机回环监听可以不带认证。 - 得分与报告 ：按内置得分规则记录命中、权限和证据，报告给出资产证明、 - 控制台 ：右侧栏提供态势、资产、成果、报告、资源五个分区，共 9 个页面； 面板跟随当前会话绑定的靶标，多会话并行时不会看串。 - 知识与技能 ：随包提供 41 个技能，覆盖信息收集、单资产深挖、漏洞验证、 内网、隧道和报告；技能缺工具或环境变量时会直接说明，不提供自动安装。 目前包含 63 个工具、41 个技能和 7 个角色。 安装后重启一次 dsh web ，在助手栏选择“红队模式”。7 个执行角色预设（ redteam-worker ） 仍注册供主会话通过 agent preset 调用，但不再显示在模式选择器里；红队相关的模式入口只保留 「红队模式」一个（DSH 自带的 standard / chat / ptc / minimal / cordis 照常显示）。 - DSH 能正常运行 dsh web - 建议在专供演练的 Kali 虚拟机中运行 1. 在红队模式会话中发送已授权的靶标单位名称。 2. 先运
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, attack-surface, deepseek-harness, penetration-testing, redteam, security-tools
+
+---
+
+### 🌟 [Dev-Mastery](https://github.com/MikaStiebitz/Dev-Mastery)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 601
+- **核心概述**: 通过玩耍来学习 Git、SQL、Python、Rust、AI 代理等。浏览器中有 11 个交互式应用程序，可免费启动，无需帐户。
+- **大概是做什么的**: 通过使用工具来了解开发人员使用的工具。十一款适用于 Git、SQL、Python、Rust、AI 代理等的浏览器游戏。免费启动，无广告，无需安装。在 devmastery.org 上玩 · 大多数教程都是您阅读的内容。这些你玩。你输入命令和代码，游戏就会像真正的工具一样回答，你破坏的任何东西都是真实的。 11 款游戏共有 750 多个关卡。游戏 你在那里做什么 ------------------------------------------------------------------- ------------------------------------------------------------------------------------------------- 🌿 Git 掌握模拟存储库中的真实 Git 命令，并带有实时提交图 🗄️ SQL 掌握在浏览器中对真实 SQLite 数据库进行查询 💻 掌握终端 模拟 Linux shell 中的文件、管道、权限和脚本 🌐 掌握网络 模拟路由器和交换机上的子网划分、VLAN、路由和 ACL 🐍 Python 掌握真正的 Python在浏览器中，通过运行代码来检查 🦀 Rust Mastery 所有权和借用，编译器作为你的陪练伙伴 🤖 Agentic Mastery 提示、编码代理、MCP se
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, css, education, educational-game, gamification, git
+
+---
+
+### 🌟 [Hemoglobin](https://github.com/G-man3207/Hemoglobin)
+- **项目语言**: Python
+- **星标数量**: ⭐ 125
+- **核心概述**: 在 Blood 中从头开始构建的网络浏览器，对于人类和人工智能代理来说都是原生的。没有 Chromium、WebKit 或 Gecko。首先是Linux。
+- **大概是做什么的**: 一个可以与代理共享的浏览器，用 Blood 从头开始​​编写。命令是 hemo 。您当前所在的页面有一些错误。告诉 Claude Code 或 Codex 看一下。通常，代理会启动自己的浏览器，该浏览器未登录且不在您所在的位置。一旦您同意，它就会进入您打开的选项卡。当您观看并继续使用该页面时，它会看到您所看到的内容并点击。如果没有窗口，同一程序仅适用于代理和脚本。它测试 Web 应用程序、运行 Playwright 和 Puppeteer 套件以及读取网站。页面以短文本形式出现，每个命令都会说明其更改的内容。其中没有任何内容来自其他浏览器。 HTML 和 CSS 引擎、布局、字体、绘画、JavaScript、WebAssembly、视频解码器、网络代码和窗口都是我们自己的，在一个 37 MB 的程序中，除了 C 库之外什么都不需要。它很年轻。许多网站可以工作，有些则不能，而且没有人���核其安全性。暂时不要用它来做银行业务。 curl -fsSL https://raw.githubusercontent.com/G-man3207/Hemoglobin/main/install.sh sh 这个p
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: agent-native, agentic-browser, ai-agents, blood, blood-lang, blood-language
+
+---
+
 ## 🕔 2026-12-28 15:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 295 个候选项目中筛选出 6 个未推荐过的新项目。
