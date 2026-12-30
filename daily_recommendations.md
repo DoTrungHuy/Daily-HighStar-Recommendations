@@ -1,3 +1,67 @@
+## 🕔 2026-12-30 07:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 202 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [open-intelligent-ui](https://github.com/wzc520pyfm/open-intelligent-ui)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 1,748
+- **核心概述**: 没有组件目录的智能生成 UI — 该模型在 UI SDK 和 DESIGN.md 上构建页面。
+- **大概是做什么的**: 没有组件目录的智能生成 UI — 该模型在 UI SDK 和 DESIGN.md 上构建页面。文档（中文），每个示例都是实时绘制的 · Playground 该模型编写类似 MDX 的标记；渲染器将​​该流转换为实时界面。 UI SDK 提供了 55 个小部件的行为，模型将它们组合到您的设计中。 parseDesign / designToCss 将 DESIGN.md 标记转换为 CSS 变量，书面指导进入系统提示符 - 交换 DESIGN.md 以获得另一个主题。动作来自于设计系统的动作标记和动作技能。接口、状态、事件和数据 I/O 完全由模型编写。这四个组件都不是预先构建的组件——每个组件都是 apps/playground/src/demos/ 下的 IUI 标记，与模型在生产中编写的语言相同。 A2UI 和 OpenUI 让模型从预定义的组件目录中进行选择和组合。目录所具有的就是界面可以具有的：行为和外观绑定到同一个组件，因此新的形状意味着首先注册一个新组件。这个项目将两者分开。 UI SDK提供行为
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ag-ui, agent, ai, designmd, generative-ai, genui
+
+---
+
+### 🌟 [muse-agent-operations-kit](https://github.com/Chisiki1/muse-agent-operations-kit)
+- **项目语言**: Python
+- **星标数量**: ⭐ 504
+- **核心概述**: 随着时间的推移，用于操作个人人工智能代理 (Muse) 的采用套件：自我改进循环、验证规则和操作机制的生命周期管理，由机械门强制执行 - 包含参考实现脚本。
+- **大概是做什么的**: Muse 代理操作套件 个人 AI 代理的操作机制，由机械门执行 英语 日本语 西班牙语 随时间操作个人 AI 代理 (Muse) 的采用套件。它以接收AI直接读取并采用的指令的形式规定了一套完整的运行机制：自我完善循环、验证纪律、有效性审查以及机制的整合和退役、定时执行设计以及外部内容的安全边界。三个想法处于中心位置： - 通过大门强制执行。关闭、升级、发布和报告均由机械检查（账本整理、检查脚本或仅接受完整工作的门）支持，因此结构本身决定合规性。中央检查器的参考实现包含在 script/ 下。 - 按角色划分，记录在账本中。原则、记录、账本、验证和执行是不同的层，具有不同的事实来源。每个机制、资产和义务都记录在分类账中，并且计数或状态是可记录的
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-operations, ai-agent, ai-agent-framework, llm-agent, mechanical-gates, muse
+
+---
+
+### 🌟 [setall](https://github.com/setall-ai/setall)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 310
+- **核心概述**: 开源人工智能员工：不是聊天机器人。雇用。 Viktor 的开源替代品。
+- **大概是做什么的**: OpenWaka Viktor 的开源替代方案嗨，我是 Waka，您团队的 AI 员工。在您的团队工作的地方雇用我并连接您的应用程序。告诉我你需要什么。我将完成工作并交付结果。 https://github.com/user-attachments/assets/55673b83-56bd-462c-9376-cb94fe657dba 如果您觉得我有用，请给我一个星⭐。这真的很有帮助！尝试 OpenWaka · 开始使用 · 使用 Docker 运行 · 文档 · 集成 · 简体中文 · 葡萄牙语（巴西） · 德语 - 每个团队一名人工智能员工，而不是每人一名机器人。技能、文档、文件和连接的应用程序设置一次，每个成员的对话都会使用它们。 - 私人聊天和共享线程。直接聊天保持私密。默认情况下，团队成员可以在同一个 Slack 线程中基于彼此的请求进行构建。只有请求者才能批准某项操作。 - 在发生难以撤消的事情之前先询问。默认情况下，向公司外部人员发送的消息、公开帖子、付款和永久删除会等��成员在聊天中批准（哪些内容需要批准）。从代理到团队控制台，您可以检查代码、更改 Waka 的工作方式和
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, ai-coworker, grok-bot, mcp, nextjs, self-hosted
+
+---
+
+### 🌟 [open-maker](https://github.com/afterlight-engineering/open-maker)
+- **项目语言**: Python
+- **星标数量**: ⭐ 307
+- **核心概述**: 如果你能描述它，你就能做到。 Open Maker 是一款免费的开源 AI 文本转 CAD 工具，可在您自己的 Mac 或 Windows PC 上使用 Claude Code、Codex 或 Cursor 进行 3D 打印。由 Afterlight Engineering 开发的 Claude 3D Builds 的替代方案。
+- **大概是做什么的**: 如果您能描述它，您就可以在您自己的 Mac、Windows 或 Linux 计算机上将其用于 3D 打印的免费 AI 文本到 CAD。 Claude 3D 构建的替代方案。 Beta 告诉 Open Maker 您想要什么，您已经使用的 AI 会以 3D 方式进行设计。改变你喜欢的任何东西，把它拆开，在你的桌子上看到它，然后 3D 打印它。它是开源的，可以使用 Claude Code、Codex、Cursor、OpenCode 或您自己的 Anthropic API 密钥在您自己的计算机上运行。或者在浏览器和手机上免费启动。请在我们的网站上查看 · Afterlight Engineering 在浏览器中，转至 open-maker.app。无需安装任何东西，人工智能已经存在。它也适用于您的手机。在您自己的计算机上，将其粘贴到终端中，或者在 Windows 上粘贴到命令提示符中：在 Mac 和 Linux 上，它会安装 Open Maker 并在浏览器中打开它，您的 Mac 不会阻止您。在 Windows 上，它会安装该应用程序并打开它。当我们在 Windows 11 上尝试时，蓝色警告没有出现。同一条线稍后再次开始。你需要 Node。没有节点？在 Mac 上，使用这一行，在 Linux 上，使用这一行。在 Windows 上，
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: 3d-builds-alternative, 3d-design, 3d-modeling, 3d-printing, 3mf, afterlight-engineering
+
+---
+
+### 🌟 [yepanywhere](https://github.com/kzahel/yepanywhere)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 576
+- **核心概述**: 适用于 Claude Code、Codex、Antigravity、pi、OpenCode 和 Grok 的自托管远程管理程序 — Web、桌面、iOS、Android、Chrome 扩展、Fleet Inbox 和 alpha 代理 API。
+- **大概是做什么的**: 您所有的编码代理。每个设备。自托管且开源。尝试交互式演示·桌面和移动应用程序·用于编码代理的完整浏览器工作区和移动应用程序。 Yep Anywhere 在您控制的机器上运行 Claude Code、Codex、Antigravity 等（包括实验性 Grok Build、pi 和 OpenCode 集成）。从任何现代 Web 浏览器或 iOS 启动、监督和协调会话（批准、差异、文件和配对服务器） 服务器拥有每个代理进程，因此当您关闭选项卡时，工作会继续运行 在浏览器中打开 http://localhost:3400 （需要 Node.js ^22.16 ^23.11 =24.10 ）。更喜欢安装程序？获取已签名的 macOS/Windows 桌面测试版、App Store 上的 iOS 应用程序（173 个国家和地区，不​​包括法国和中国大陆；iOS 17+）、Google Play 上的 Android 应用程序（177 个国家和地区，不​​包括法国），或尝试零安装互动演示。 - 建筑私有。没有托管产品帐户。普通会话直接使用自己的登录名运行官方提供商 CLI，无需提供商代理；仅可选Ag
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, antigravity, claude-code, codex, coding-agents, developer-tools
+
+---
+
+### 🌟 [graphai](https://github.com/receptron/graphai)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 375
+- **核心概述**: GraphAI 是一个异步数据流执行引擎，它允许开发人员通过将代理工作流程描述为 YAML 或 JSON 中的声明性数据流图来构建代理应用程序。
+- **大概是做什么的**: GraphAI 是一个异步数据流执行引擎，它允许开发人员通过将代理工作流程描述为 YAML 或 JSON 中的声明性数据流图来构建代理应用程序。 TypeScript API 文档 - typedoc 的 API 文档 - 面向开发人员的 GraphAI 示例 - 面向最终用户的 GraphAI 示例 用于从脚本文件 (MulmoScript) 生成播客和视频内容的 CLI 工具。自动执行从结构化 MulmoScript 文件创建音频、图像和视频的过程。 - Mulmocast 中的 GraphAI 代理 - Mulmocast 中的 GraphData - script.ts 的故事 - 交互式创建 mulmo 脚本.ts - 从 url.ts 创建 mulmo 脚本 https://www.npmjs.com/package/graphai https://www.npmjs.com/org/graphai https://www.npmjs.com/org/receptron https://github.com/receptron/graphai-demo-web Grapys - GraphAI GUI 工具https://github.com/receptron/grapys
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agentic-workflow, ai-agents, async, dataflow, declarative, llm
+
+---
+
 ## 🕔 2026-12-30 02:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 153 个候选项目中筛选出 6 个未推荐过的新项目。
