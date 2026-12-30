@@ -1,3 +1,67 @@
+## 🕔 2026-12-30 02:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 153 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [AutoFA](https://github.com/NVIDIA/AutoFA)
+- **项目语言**: HTML
+- **星标数量**: ⭐ 1,057
+- **核心概述**: 诊断已知的故障模式并发现代理跟踪中新出现的故障模式，构建可重用的知识库。
+- **大概是做什么的**: 模型和代理线束的自动故障分析。快速入门 · 工作流程 · 文档 · 教程 · 贡献 奖励告诉您代理失败了，而不是原因。 AutoFA 是一个工具包，用于读取已完成的评估运行（本地 NeMo Gym 和 Harbor 文件夹或远程 EvalRDL 运行）并从互补角度解释其失败：自下而上的发现和自上而下的分类法分类在相同的数据上并行运行。 - 屏幕优先：运行预检检查，标记代理进行评估的部署。 - 发现（自下而上）：让 Claude Code 或 Codex 挖掘重复故障机制的痕迹，编写可重用的 Python 检测器，并测量其覆盖范围���支持证据。 - 分类（自上而下）：使用 LLM 或代理法官使用固定分类法中的一种模式来标记每个失败的部署，将模型故障与线束故障分开。 - 衡量：在发现的同时或发现之后，比较正确和不正确的部署之间的令牌、上下文、回合、工具使用和成本。 - 探索和分享：在 l 中浏览故障卡、源跟踪和突出显示的证据
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-debugging, agent-traces, ai-agents, error-analysis, evals, evaluation
+
+---
+
+### 🌟 [easygame](https://github.com/paipiange2/easygame)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 463
+- **核心概述**: 拍片哥EasyGame（原 ai-minigame-publisher）— AI 小游戏多平台一键发布与小白可视化工作台（400+ OpenGame 模板、扫码/填 Key 登录、可选 AI 二创、17 平台一键上架）| Visual studio & one-click publisher for 17 platforms
+- **大概是做什么的**: 拍片哥EasyGame — AI 小游戏多平台一键发布与可视化工作台（原 ai-minigame-publisher ） 简体中文 English 在线预览 / 平台选择器 更名与更新日志 Linux.do 📢 更名说明（最新官方版本为 拍片哥EasyGame / easygame ） ：本项目自 v2.2.0 起由原名 ai-minigame-publisher 正式更名为 拍片哥EasyGame （仓库与 Skill 名 easygame ） ，全部历史 Release（v1.0.0 ～ v2.1.0）与提交记录均完整保留（详见 CHANGELOG.md）。老用户之前安装的旧版可继续使用；重新运行一键安装脚本会自动升级为 easygame 、清理旧 Skill 目录，并自动继承原 /.ai-minigame-publisher/ 里的 AI Key 与平台凭证。 装完这个 Skill，就能让你的 AI Agent（Antigravity、Claude Code、Codex、Cursor 等） 一键发布 或 按需勾选发布 AI 小游戏到 17 个国内外主流平台 ，并自带 v2.0 本地可视化工作台（ publish.mjs studio ） ：打开即可秒逛 36 个精选 OpenGame 热门模板 并动态拉取全部 400+ OpenGame 模板目录 ， 不配置大模型也能零代码改皮试玩 + 勾选/全选一键上架 ；若配置了任意 OpenAI 兼容大模型，还支持一句话二创改玩法。 10 秒安装（直接发一句话给 AI Agent） 不想开终端？把下面这句话 直接复制发给你的 AI Agent （Antigravity、Claude Code、Codex、Cursor 等），它会自动识别你的系统并装好： Windows (PowerShell) 也可以先 git clone https://github.com/paipiange2/easygame.git ，再直接运行仓库根目录的 install.ps1 / install.sh 离线安装。 如果国内直连 GitHub 较慢，可先设置加速镜像前缀（例如 PowerShell： $env:GITHUB PROXY="https://ghfast.top/" ；macOS/Linux： GITHUB PROXY=https://ghfast.top/ ），下载失败时也会自动回退 git clone 。 脚本会自动安装到 /.agents/skills/easygame （若本机装有 Claude Code，也会同步安
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-skill, ai-agent, bilibili, claude-code, codex, douyin
+
+---
+
+### 🌟 [gingiris-skills](https://github.com/Gingiris-1031/gingiris-skills)
+- **项目语言**: Python
+- **星标数量**: ⭐ 324
+- **核心概述**: 用于研究、内容、SEO/GEO 和增长的有证据支持的人工智能技能。双语指南、完整的工作示例和基于任务的安装。
+- **大概是做什么的**: 将产品问题转化为研究、内容和增长决策。对于 Product Hunt 和 SEO/GEO 上的开源 AI 代理工作流程，请从此存储库中的 gingiris-launch 或 gingiris-seo-geo 开始。 Iris 在 18 个月内将 AFFiNE 的 GitHub 星数从 0 增加到 33K 后构建了这些工作流程。为与 AI 代理合作的创始人和增长团队提供的开源库。带上您的产品背景和源材料；使用有针对性的工作流程来制作竞争对手简介、文章、发布计划或可审查的实验。英语 · 简体中文 · 日本语 · 한국어 · 示例 · 快速入门 · 完整目录 · 网站 如果此技能对您有帮助，请在 GitHub 上给 Gingiris Skills 一颗星。欢迎在问题中提供反馈和实际用例。探索所有技能 · Gingiris 需要 Node.js/npm 和支持技能的代理。为您所执行的任务安装工作流程；在安装程序中选择您的实际代理。给它一个具体的简介：对于另一项任务，替换技能名称。如果任务本身不��楚，请安装gr并描述当前的瓶颈。对于可重复使用的起始概要，请使用项目概要模板。是
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-skills, ai-agent, ai-startup, claude-code, content-marketing, geo
+
+---
+
+### 🌟 [MemT-1.0](https://github.com/MemTensor/MemT-1.0)
+- **项目语言**: Python
+- **星标数量**: ⭐ 686
+- **核心概述**: MemT-1.0 官方存储库
+- **大概是做什么的**: 🚀🚀 我们很高兴地宣布 MemT-1.0-Pro [MemT × NVIDIA] 发布！ MemT 推理代码现已在 Apache License 2.0 下提供。 MemT-1.0 是新一代的内存基础模型，它使持久、动态演化的内存成为模型计算的固有部分。 MemT-1.0 集成了动态本地存储器和可训练的超级存储器，以保留和利用历史信息，而无需在推理时访问原始上下文。其持久状态的大小保持不变，与 128K 历史长度的全上下文 KV 缓存相比，存储量减少了约 66 倍。该项目做出了三个主要贡献： 内存架构。引入 MemT-1.0，改进了内存存储和利用率，并引入混合存储 (MoS) 以实现可扩展的内存容量。培训和评估。开发主干准备和两阶段训练管道，由 34B 数据代币和专用基础设施支持。评估记忆力和一般能力。扩展和应用。研究内存扩展并演示用于经验引导代理编码的本机内存。模型
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai-agents, deepseek, llm, long-context, long-term-memory, memory
+
+---
+
+### 🌟 [sculta-rattle](https://github.com/ShuaixinHuang/sculta-rattle)
+- **项目语言**: Python
+- **星标数量**: ⭐ 348
+- **核心概述**: Sculta 是一个使用 Rattle 构建的开源 3D 建模引擎。 AI 助手使用 MCP 设计参数化零件、编辑模型并检查机械装配是否存在干扰。
+- **大概是做什么的**: Sculta 是用 Rattle 开发的开源三维建模工具。 通过 MCP，让 AI 根据尺寸生成参数化零件、检查齿轮干涉或制作机构运动动画。设计底板时，指定孔位、槽宽和型腔深度，即可一次生成 STEP 实体和 PDF 三视图。用离线 Studio 查看模型、转换格式。 Sculta is an open-source 3D modeling toolkit built with Rattle. Connect an AI assistant via MCP to create parametric parts, check gear interference, or animate mechanisms. For a mounting plate, specify hole positions, slot widths, and pocket depths to generate a STEP solid and a three-view PDF drawing in one call. Use Studio offline to inspect models and convert files. 性能 · Benchmarks / 模型 · Gallery / 宣传片 · Films / 快速开始 · Quick start / 迁移 · Migration 性能对比 · Box benchmarks 28.1× −14.9% 10/10 :---: :---: :---: 盒体生成吞吐量 Box throughput OBJ 批量导出耗时 Batch export time 输出逐字节一致 Byte-identical runs Sculta Rattle vs. Sculta 原版 · Original Sculta / 10 轮中位数 · Median of 10 runs Sculta Rattle 与原版 Sculta 在同一台 AMD EPYC 9V74 上使用 rustc 1.85.1 编译，表中耗时取 10 轮中位数。 Sculta Rattle and original Sculta were built with rustc 1.85.1 on the same AMD EPYC 9V74 host. Times are medians of ten runs. 每轮任务 · Workload Sculta Sculta Rattle 结果 · Result :--- ---: ---: ---: 50 万个盒体 · 500k boxes
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: 3d-engine, 3d-graphics, 3d-modeling, ai-agents, ai-native, cad
+
+---
+
+### 🌟 [argo](https://github.com/taxueseek/argo)
+- **项目语言**: Python
+- **星标数量**: ⭐ 313
+- **核心概述**: 跨 300 多个来源的 AI 代理的多引擎搜索和深入研究，主要是中文和英文，具有多语言支持和 MCP / CLI。
+- **大概是做什么的**: AI搜索和子技能·taxueseek技能套件的一部分：plainspoken-writing（AI语气去除）·session-digger（跨智能体记忆）·taxue-invest（投资研究）·taxueskills（决策框架）·taxue-creative-style（插图风格）·ime-lexicon（IME词典工具包）。 DeepSeek Harness (DSH) 插件：plugin-fast-adapt（插件升级检查器）·dsh-files（文件夹上传和文档解析）·taxue-dsh-artisan（可视化创建）·dsh-plugin-guard（安装前审核）。反重力插件：agy-tune（反上下文膨胀和 4.5 ms 切片保护；与 Argo 的紧凑输出配对）。 Argo 是一款专为 AI 代理构建的开源本地+网络搜索、网络获取和证据验证引擎。它在XiaoDou (小豆)、Grok bot、Claude Code、Codex、Cursor、WorkBuddy、Antigravity、DeepSeek Harness (DSH) 和任何 CLI / MCP / Skill 主机中开箱即用，可在 18 种语言的数百个 Web 源以及本地文件和代码 ( local-seek ) 之间进行路由，在 API 密钥不存在时回退到无密钥引擎，并从整页文本中验证事实。对于AI银
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: academic-search, agent-skills, agent-tools, ai-agent, claude-code, claude-code-skills
+
+---
+
 ## 🕔 2026-12-29 21:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 269 个候选项目中筛选出 6 个未推荐过的新项目。
