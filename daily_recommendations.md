@@ -1,3 +1,67 @@
+## 🕔 2026-12-30 17:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 156 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [microsandbox](https://github.com/superradcompany/microsandbox)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 9,660
+- **核心概述**: 🧱 local and cloud microVM for AI agents
+- **大概是做什么的**: ——&nbsp;&nbsp;&nbsp;easy, fast, programmable microVMs for untrusted workloads&nbsp;&nbsp;&nbsp;—— Microsandbox runs AI agents and untrusted workloads inside hardware-isolated microVMs in our hosted cloud, in your own VPC, or locally on macOS, Linux, and Windows: coding agents, user code, plugins, CI jobs, dev environments, scrapers, and automation. - Hardware Isolation : Hardware-level isolation with tiny virtual machines. - Fork & Snapshot : Fork live sandboxes[^demo]. Save running sandbox state and restore later. - Cross Platform : Runs on Linux, macOS, and Windows. - OCI Compatible : Runs standard container images from Docker Hub, GHCR, or any OCI registry. - Docker-Like Workflows : Familiar image, command, shell, and volume workflows. - Instant Startup : Average boot times[^boot-time] under 100 milliseconds. - Embeddable : Spawn VMs right within your code. No setup server. No long-running daemon. - Secrets That Can't Leak : Unexploitable secret keys that never enter the VM. - Long-Running : Sandboxes can run in detached mode. Great for long-lived sessions. - Agent-Ready : Your ag
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-sandbox, agents, ai-agents, cloud, docker, golang
+
+---
+
+### 🌟 [LocalMaxxer](https://github.com/LocalMaxxer/LocalMaxxer)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 1,268
+- **核心概述**: Qwen 4 at 100 tok/s and DeepSeek V4.1 at 30 tok/s on an 8 GB GPU. Private, offline and free. Rust + Vulkan engine for Windows, Mac and Linux.
+- **大概是做什么的**: LocalMaxxer: Qwen 4 At 100 tok/s And DeepSeek V4.1 At 30 tok/s On An 8 GB GPU Qwen 4 at 100 tok/s &nbsp;&nbsp; DeepSeek V4.1 Flash at 30 tok/s Runs any model from Hugging Face, with bots that work while you sleep. For NVIDIA, AMD, Intel and Apple Silicon. On Windows, Mac and Linux. Private, free and 100% offline. Operating&nbsp;system Size Install Instructions Download &nbsp; Windows 112&nbsp;MB Windows 10 or 11. Open it, pick a folder and click Install . No admin rights needed. Download &nbsp; macOS 94&nbsp;MB Apple Silicon only (M1 or newer), macOS 13 or newer. Open it and drag LocalMaxxer to Applications . The first time, allow it under System Settings &gt; Privacy &amp; Security &gt; Open Anyway . Download &nbsp; Linux 125&nbsp;MB Open a terminal in your Downloads folder and run sh&nbsp;LocalMaxxer-linux-x64.run Download Operating&nbsp;system One-shot install: paste it in PowerShell (Windows) or a terminal (Mac, Linux) &nbsp; Windows irm https://github.com/LocalMaxxer/LocalMaxxer/raw/main/install.ps1 iex &nbsp; macOS curl -fsSL https://github.com/LocalMaxxer/LocalMaxxer/raw/main/
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, local-ai, local-llm, mixture-of-experts, moe, offline-ai
+
+---
+
+### 🌟 [quietharness](https://github.com/runesleo/quietharness)
+- **项目语言**: Python
+- **星标数量**: ⭐ 718
+- **核心概述**: QuietHarness — AI 一人公司操作系统（AI One-Person Company OS）：机会研究、产品研发、内容生产、Agent 协作的开源工具与工作流。
+- **大概是做什么的**: QuietHarness — AI 一人公司操作系统 从发现机会、研究信息，到开发产品、生产内容、分发与反馈：一套从真实工作中持续提炼的 AI 一人公司（OPC）开源体系。 一个人负责目标、商业判断和关键授权，让 AI 承担可委派的工作。QuietHarness 把可复用的执行规则、业务工具、工作流实验和真实案例连接成一张地图；不要求你复制我的私人环境。 第一次使用： 把 官方安装说明（install.md） 交给你已经在用的一个 AI 编程 Agent，让它在一次性练习项目完成一次可验证的小任务。不改全局规则，十分钟是目标而非耗时承诺；查看首次成功练习。 让 Claude Code、Codex 或 Cursor 更可靠地完成任务 Core：隔离试用 可独立安装 从机会信号走到有证据的研究简报与待审内容 OPC First Workflow Preview 可运行离线实验 管理长期任务、交接、验收和人工决策 OPC Layer · Attention Inbox · Chat Export 实验 / 示例 读取社交内容、长视频与播客，生产研究和视频 业务工具目录 独立开源仓库 将已审 X 正文排期并核验回执 X 内容发布 Skill 独立工作流与离线比较器；真实提交需已有获准发布器 审视 AI 项目、验证精简机会 System Evolution Skill 独立手动调用试用版；首轮只读 理解九类业务的组合方式、案例与后续开放路线 完整公司能力地图 · 案例索引 架构 / 分阶段开放 先选一个真实问题。 可以直接试用 Core，或运行离线业务闭环，不必安装其他模块。独立业务工具按各自仓库文档使用；完整公司级调度、商业与用户运营仍在分阶段开放，当前不是一键搭建的自主公司。 Git 历史与现有安装契约保持不变；官方地址为 runesleo/quietharness 。新成果如何持续归入这里。 OPC First Workflow Preview 从一条虚构机会信号出发，生成研究简报和待审内容，演示进程接力、严格本地产物验收，以及哪些事项才需要创始人关注。只需 Git 和 Python 3 标准库，无需 API Key、账户或网络请求（取得源码后）。这是确定性离线实验，不是自主 AI 公司或真实多模型执行。 仅在上一步成功并打印完整路径后继续。先将路径保存到终端之外的持久记录，确认已保存后，再在同一终端执行： QuietHarness Core：可靠执行基础层 给你已经在使用的 AI 编程 Agent 装上一层极小、可回滚的工作边界：先看现状、保留无关改动、按风险验证
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-harness, agent-workflow, ai-agents, claude-code, codex, cursor
+
+---
+
+### 🌟 [wainscot](https://github.com/FrigadeHQ/wainscot)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 673
+- **核心概述**: An easier way to use AI on your own computer. A free, open-source alternative to Claude and ChatGPT that runs open-weight models like Gemma and gpt-oss locally on Mac, Windows and Linux. Private, and works offline.
+- **大概是做什么的**: It’s the same free, open source app. Your chats, settings and downloaded models stay on your computer. An easier way to use AI on your own computer. A free, open-source alternative to Claude and ChatGPT. Fill out PDFs, work through documents, and much more. Free, private, and works offline. Wainscot picks the best frontier open-weight model that fits your computer and sets everything up for you. Help · Contributing · MIT license
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai-agent, ai-assistant, chatgpt-alternative, claude-alternative, desktop-app, electron
+
+---
+
+### 🌟 [claudus](https://github.com/HHAKOBIAN/claudus)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 321
+- **核心概述**: A free, open-source code editor and GUI for Claude Code on Mac, Windows and Linux: see each step, check every change, run several agents at once
+- **大概是做什么的**: A desktop editor for Claude Code. See what Claude Code does, and work faster with it: follow each step, agent and subagent, check every change, answer questions right away, and start the next task meanwhile. Claudus is a free, open-source app with a graphical interface (GUI) for Claude Code on macOS, Windows and Linux. Early version (0.1). Claudus runs the Claude Code you already have. It is an independent project, not made or endorsed by Anthropic. You need git and Claude Code. If Claude Code is missing, the setup guide installs it with Anthropic's own installer. On Windows, it must be the native install ( claude.exe ). Mac with an M chip Claudus-mac-arm64.dmg Mac with an Intel chip Claudus-mac-x64.dmg Windows Claudus-windows-setup.exe Debian, Ubuntu Claudus-linux-amd64.deb (ARM: Claudus-linux-arm64.deb ) Other Linux Claudus-linux-x86 64.AppImage (ARM: Claudus-linux-arm64.AppImage ) The first time you open it: - Mac: macOS asks whether you want to open an app from the internet. Choose Open . Claudus is signed by HAKOBI-TECH LTD and checked by Apple. - Windows: the installer is not s
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, ai-coding, anthropic, claude, claude-code, claude-code-gui
+
+---
+
+### 🌟 [cc-pane](https://github.com/wuxiran/cc-pane)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 571
+- **核心概述**: Desktop command center for parallel AI coding: run Claude Code, Codex, Gemini and other CLI agents side by side, orchestrate master/worker sessions, and follow them from the web, iPhone or Android.
+- **大概是做什么的**: The desktop command center for parallel AI coding. Run Claude Code, Codex, Gemini and other CLI agents side by side, orchestrate them as master and workers, and keep an eye on every session from your browser or phone. English 简体中文 日本語 한국어 Español Français Português Watch the 90-second tour Captures are recorded from CC-Panes running against a demo workspace; agent output is simulated. - One window for every agent. Real terminals for Claude Code, Codex, Gemini, Antigravity, Grok, Kimi, Cursor, OpenCode and more, in tabs and split panes. - Parallel work that stays organized. Workspaces, projects and session cards show what is running, what is done and what needs you. - Orchestration built in. A master session dispatches workers over the bundled ccpanes MCP, and staged workflows wait for your approval between stages. - Shared configuration. Launch profiles bundle CLI, credentials, model, MCP servers, skills and YOLO; one library serves every agent. - Away from the desk. Built-in web access and native iPhone, iPad and Android clients reach the same sessions. - Local-first and open source
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai-agents, ai-coding, claude-code, codex, coding-agents, cross-platform
+
+---
+
 ## 🕔 2026-12-30 07:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 202 个候选项目中筛选出 6 个未推荐过的新项目。
