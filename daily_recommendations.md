@@ -1,3 +1,67 @@
+## 🕔 2026-12-31 18:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 223 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [llama-stack](https://github.com/ramonw18/llama-stack)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 586
+- **核心概述**: Llama Stack is a unified API layer for running open model inference and agents. Includes provider abstraction, tool calling support and eval workflows, with Windows setup scripts.
+- **大概是做什么的**: Llama Stack - Local Inference API Layer on Windows 10/11 &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; Llama Stack, unified provider API, open model inference, agent workflows, Windows setup 💻 Open the Setup Guide The user is an independent ML engineer who builds internal tooling for small language model apps. They have run Llama Stack on Windows for about eight months, mostly wiring local inference behind a single API so their tools stay provider-agnostic. Q: What does a normal day with Llama Stack actually look like for you? Most mornings start with a quick check that the inference endpoint is up, then I spend the day switching between providers without touching app code. The provider abstraction is the whole point for me: my client talks to one API, and I decide per request whether it hits a local model or a hosted one. Q: How do you start a new project in Llama Stack? I scaffold from the Windows setup scripts, then define providers in the stack config before writing any app logic. Getting the provider list settled first sounds boring, but it saves rework later when a model
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: agent, alternative-to-llama-stack, beginner-llama-stack, guide-setup-llama-stack, large-language-models, llama
+
+---
+
+### 🌟 [gpt-pilot](https://github.com/hui-labs/gpt-pilot)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 581
+- **核心概述**: For developers who automate browser work, Gpt Pilot is the Windows app that drives a real browser session from a written task and returns the results.
+- **大概是做什么的**: Gpt Pilot - Browser Automation App on Windows 10/11 &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; Gpt Pilot - browser automation, task runner, Windows app, web scraping Windows 10/11 Setup Guide A QA lead at a mid-sized e-commerce company, using Gpt Pilot for about eight months to run repeatable browser checks and pull competitor pricing data without writing scripts from scratch. Q: What does a normal day with Gpt Pilot actually look like for you? Most mornings start with a task file I wrote the week before, run against the live site. Gpt Pilot opens a real browser session, follows my written steps, and dumps the results into the output pane. I skim the log, fix one or two selectors, and move on. It is closer to proofreading than programming. Q: How do you start a new task in Gpt Pilot? I open the Task Editor and write the steps in plain language first, then tighten them into concrete actions. The step preview panel is where I catch nonsense before running anything. I keep each task under fifteen steps. Longer than that and a failure halfway through is annoying to diagnose. Q:
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: agent, beginner-gpt-pilot, chat-gpt-tutorial, codegen, deepseek, developer-tools
+
+---
+
+### 🌟 [pi-lens](https://github.com/apmantza/pi-lens)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 572
+- **核心概述**: Real-time code feedback for AI coding agents: language servers, linters, formatters, tests and structural analysis. For pi, and any MCP client.
+- **大概是做什么的**: pi-lens gives AI coding agents fast, language-aware feedback while they write and edit code. It is an extension for the pi coding agent, with an experimental MCP server for other hosts. An AI agent working with pi-lens? Read the agent guide. It explains the findings you will see and how to respond. An AI agent changing pi-lens itself? Read AGENTS.md and CONTRIBUTING.md . A one-line-per-doc index for agents is in llms.txt . Or from git: pi install git:github.com/apmantza/pi-lens . Requirements: Node.js =22.19.0 and a pi host of 1.8.0 or newer. An older pi drops the findings pi-lens gives the agent at the end of a turn. There, pi-lens warns in interactive modes ( tui and rpc ) with a message naming the version it found, records pi-host-unsupported once per session, and gives print and json modes no warning. A host whose package manifest or version cannot be read records pi-host-version-unreadable once per session without naming a version. Release QA baseline lists the certified hosts. See Troubleshooting for npm v12, Android, and skills-manifest notes. Install it and start a session. T
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, ast-grep, coding-agent, diagnostics, formatter, language-server-protocol
+
+---
+
+### 🌟 [liseur](https://github.com/chmouel/liseur)
+- **项目语言**: Kotlin
+- **星标数量**: ⭐ 321
+- **核心概述**: Open-source EPUB reader and remote library client for Android, with audiobooks and a Kindle-inspired reading experience
+- **大概是做什么的**: Liseur is an open-source ebook reader and audiobook player for Android. Read a book, listen to it, or do both with the text highlighted as the narrator goes, and switch whenever you like without losing your place. - Audiobooks, built into the EPUB or paired through liseur-sync, streamed or downloaded. - Books from your phone, calibre-web, Komga, BookOrbit, liseur-sync or any OPDS catalog, with your place synced down to the sentence. - A reading companion, dictionary, vocabulary flashcards, translation and read aloud. - Focus Reading, one sentence at a time. - Google Drive sync and Hardcover on the Play build. - No ads and no account. Home, ready to read or listen. The player tucked under the text. A character profile from the companion. Pick your font, theme, margins and spacing, for one book or the whole library. Highlight, take notes and look up words without leaving the page, and footnotes open right where you are. When a book isn't in your language, translate a passage or the whole page. With liseur-sync and Liseur Narrate, you can translate a book and switch languages in one mul
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: ai-assisted, android, calibre-web, ebook-reader, epub, epub-reader
+
+---
+
+### 🌟 [seekr](https://github.com/seekr-osint/seekr)
+- **项目语言**: Go
+- **星标数量**: ⭐ 935
+- **核心概述**: Self-hosted OSINT workspace for people, accounts, cases and evidence. Username, email, phone, IP and domain lookups, graph and map views, and an MCP server for AI clients.
+- **大概是做什么的**: A self-hosted workspace for collecting, checking and organizing OSINT data. seekr keeps everything you learn about a person in one place: identifiers, online accounts, relations, organizations, pictures and notes. It runs the lookups itself (username scans, email, phone, IP and domain lookups and more) and stores the results next to the data they belong to. It is a single binary with an embedded web interface and a SQLite database. None of its core features need an API key; a few optional integrations do. AI clients such as Claude can work with seekr directly through its built-in MCP server, or seekr can run the research itself with any OpenAI-compatible model API (built-in AI agent). Either way, with guardrails: everything the AI adds is marked as a suggestion for you to review. - People are targets or sock puppets. Each has a profile (name, aliases, birthday, gender, nationality and so on), tags, and free-form notes. The search on the People page also looks inside the notes and shows the matching line. Every saved version of the notes is kept (up to 100 per person), so an older one
+- **有什么用**: 适合学习 AIGC 图像检测、Deepfake 检测、图像取证和伪造痕迹分析，也可以作为你做 AI 生成图像检测算法的参考。
+- **技术标签**: ai-agent, case-management, cybersecurity, digital-forensics, email-osint, golang
+
+---
+
+### 🌟 [TinyLLM](https://github.com/jasonacox/TinyLLM)
+- **项目语言**: Python
+- **星标数量**: ⭐ 358
+- **核心概述**: Setup and run a local LLM and Chatbot using consumer grade hardware.
+- **大概是做什么的**: TinyLLM? Yes, the name is a bit of a contradiction, but it means well. It's all about putting a large language model (LLM) on a tiny system that still delivers acceptable performance. This project helps you build a small locally hosted LLM with a ChatGPT-like web interface using consumer grade hardware. To read more about my research with llama.cpp and LLMs, see research.md. - Hardware Requirements - Ollama Server (Option 1) - Keeping models resident (no reloads) - vLLM Server (Option 2) - Llama-cpp-python Server (Option 3) - Using Several LLM Servers Supports multiple LLMs (see list below) Builds a local OpenAI API web service via Ollama, llama.cpp or vLLM. Serves up a Chatbot web interface with customizable prompts, accessing external websites (URLs), vector databases and other sources (e.g. news, stocks, weather). Hardware Requirements CPU: Intel, AMD or Apple Silicon GPU: NVIDIA (e.g. GTX 1060 6GB, RTX 3090 24GB) or Apple M1/M2 OS: Ubuntu Linux, MacOS Software: Python 3, CUDA Version: 12.2 With Docker and Ollama installed: Open http://localhost:5000 to start chatting. Note: Insid
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: artificial-intelligence, chatbot, large-language-models, llama-cpp-python, llm, openai
+
+---
+
 ## 🕔 2026-12-31 13:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 156 个候选项目中筛选出 6 个未推荐过的新项目。
