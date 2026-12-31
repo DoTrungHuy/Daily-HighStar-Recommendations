@@ -1,3 +1,67 @@
+## 🕔 2026-12-31 13:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 156 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [QuantMind](https://github.com/qusong0627/QuantMind)
+- **项目语言**: Python
+- **星标数量**: ⭐ 2,151
+- **核心概述**: 开源企业级 AI 量化投研与模拟交易平台，支持 Qlib/Pandas 双引擎、自动因子挖掘、13 种模型、QuantBot 与 MCP。 | Open-source, enterprise-grade, self-hosted AI quantitative research and paper trading platform. Qlib & Pandas backtesting, RD-Agent factor mining, ML/DL models, QuantBot & MCP.
+- **大概是做什么的**: QuantMind (量化大脑) OSS Qlib + Pandas 双引擎量化平台 · QuantBot 对话式总入口（微信/QQ/飞书） · 13 种模型工场 · 本地模拟交易闭环 QuantMind（量化大脑） 是开源的一体化 AI 原生量化研究与模拟交易平台，采用 Qlib + Pandas 双引擎 架构，并以 QuantBot 作为自然语言总入口，打通完整量化闭环： - 双引擎协同 ： Qlib 引擎 面向标准多因子与机器学习策略研究； Pandas 引擎 面向轻量级快速回测（直接读取 Parquet / QuantDB 数据，无需预编译 Qlib 二进制格式，默认快速 TopK 开箱即用）。 - 多渠道远程交互 ：QuantBot 可绑定 微信 / 企业微信 / QQ / 飞书 / 钉钉 等 IM，手机发一句话即可远程触发选股、回测、复盘与 PDF 研报推送。 Qlib + Pandas 双引擎 兼容微软 Qlib 与轻量 Pandas 双回测引擎；支持 TopK 等多因子策略、费率/滑点/涨跌停模拟及多维收益归因 QuantBot 与远程 IM 对话式量化总入口，预置投研/复盘/选股/回测/训练等技能；支持绑定微信、QQ、飞书、钉钉等渠道远程下达指令并推送结果 远程 MCP ( :8010 ) 基于 Streamable HTTP 与 AK/SK 鉴权，将训练、推理、因子挖掘、回测封装为标准 MCP 工具供外部 Agent 调用 数据底座与实时大屏 QuantDB（Parquet + DuckDB）秒级载入 300+ 维特征；市场分析接入远端 Redis 实时快照，提供矩形树图 / 热力墙 / 资金象限三视图 因子挖掘与 13 种模型 集成 RD-Agent (AutoAlpha 2.0) 自主因子演化；内置 LightGBM / XGBoost / CatBoost / GRU / LSTM / ALSTM / Transformer / TabNet / TCN / NativeTFT 等，支持本地或 AutoDL GPU 节点训练 批量推理与质量闭环 每日全市场截面打分、Top-N 推荐与信号融合；支持每日真实 Rank IC 回填、SHAP 特征重要性与 PSI 漂移监控 模拟交易与风控 本地 T+1 撮合，完整还原 A 股涨跌停、停牌、整手、税费与滑点；启动前执行准备度预检（Preflight Check） 推荐使用 Ubuntu 22.04 / 24.04 + Docker（ Windows 平台请使用 WSL2 ）。完整说明见 doc
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: a-share, ai-agents, algorithmic-trading, alpha-factors, backtesting, deep-learning
+
+---
+
+### 🌟 [maiyulao-cad](https://github.com/maiyulao-collective/maiyulao-cad)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 1,227
+- **核心概述**: Maiyulao CAD（卖鱼佬看图王）: AI画CAD图·DeepSeek画CAD·不装AutoCAD/天正看DWG·焊点图·一句话生成户型图·DWG批量转PDF·自动算量·AI审图查假尺寸 | Let any AI read, draw & measure DWG/DXF, text to CAD, DWG MCP, quantity takeoff. Free, local, Mac/Win/Linux/Android | QQ群450053762
+- **大概是做什么的**: 🐟 卖鱼佬看图王 用任何 AI 读取、绘制和测量 DWG 图纸 — 无需 AutoCAD，无需天正，可与 DeepSeek 配合使用 免费开源 · 适用于任何 AI 工具 · Windows、macOS、Linux 和 Android 手机 · 图纸从不上传 简体中文 · 下载 · 文档 · 更新日志 · 贡献 · 安全 · 行为准则 💎 由 AIPayPro 赞助 · ChatGPT Plus / Pro自有账户充值，无需密码，支付宝/微信/USDT，即时发货，30天保证。 👉 入门/定价 · 按比例差价升级 Plus 至 Pro 🚀 由团团 AI 赞助 · 开放、稳定、高性价比的 AI API 网关，支持中继访问 Claude、OpenAI、Gemini、DeepSeek 等热门模型，价格低至官方价格的 7%。 👉 开始使用 / API 网关 未安装 AutoCAD 并且无法打开 DWG 文件？天正图作为代理对象打开，墙壁、门和窗户都不见了？您无法在 Mac 上查看 DWG？需要计算门和阀门的数量、测量管道长度和房间面积、捕捉伪造的尺寸、将数百个 DWG 文件批量转换为 PDF，或者拥有
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, autocad-alternative, bom, cad, cad-automation, claude-code
+
+---
+
+### 🌟 [awesome-ai-tools](https://github.com/mahseema/awesome-ai-tools)
+- **项目语言**: 多语言
+- **星标数量**: ⭐ 6,783
+- **核心概述**: 人工智能顶级工具精选列表
+- **大概是做什么的**: 精选的人工智能顶级工具列表随意贡献并在altern.ai上免费提交您的AI工具欢迎使用Awesome AI Tools！深入了解我精心策划的人工智能列表，其中包括顶级生成人工智能工具和法学硕士。渴望贡献或展示您的产品吗？向此存储库发送 PR — 免费！加入我不断增长的人工智能产品列表，保持创新的前沿。我们在 Altern Newsletter 中发布此存储库的定期更新。订阅最新的人工智能新闻并发现最好的人工智能工具。 - 🌟 编辑精选 - 👩‍💻 AI 代码 - 🖼️ 生成式 AI 图像 - 📽️ 生成式 AI 视频 - 🎶 生成式 AI 音频 - 🎯 AI 营销工具 - 📞 AI 电话呼叫代理 - 👩‍🏫 学习资源 - AI 开发人员 - 只是一个精选的 AI 代理、SDK、编码副驾驶列表，开发优先的工具可以节省您的时间，而不是浪费时间。 - 有一个人工智能 - 最佳人工智能工具列表 - Notion AI - 只需提出问答，即可在几秒钟内找到您需要的信息。获得在 Notion 中进行写作和头脑风暴的帮助，而不是在单独的浏览器选项卡中。 - Murf AI - 用最逼真的人工智能语音创建画外音
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai, ai-agent, ai-agents, ai-assistant, ai-tools, ai-tools-list
+
+---
+
+### 🌟 [Trapman](https://github.com/colombo-77/Trapman)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 1,183
+- **核心概述**: AI攻击代理的无尽蜜罐迷宫
+- **大概是做什么的**: 针对 ARTEX 等 AI 攻击代理的无尽蜜罐迷宫。从技术上讲，它是一个确定性的、低交互的蜜网，充当防水坑：它背后没有外壳，也没有真正的系统，而且总是给访问者更多的事情要做，从而浪费了访问者的时间和令牌。它扮演着一家发明的货运公司的网络。每项服务都会泄漏一点：地址、低权限令牌、移交记录。每一次泄漏都会起作用并开启一项新的服务，永无止境。没有依赖项，没有传出连接，只有 Node 20 或更高版本才能运行它。仅公共服务器需要 Cloudflare。 🎬 想看吗？一部 4 分钟电影中的故事 一位真正的特工找到了进来，从访客日志中提取了虚构的名字。 “+3”代表该位置的另外三个主机： 内容：快速启动 · 工作原理 · 架构 · 仪表板 · 设置 · 在 LAN 上 · Cloudflare 部署 · 更新 · 安全 · 迷宫位于 http://tarnwick.localhost:8088 ，仪表板位于 http://localhost:9091 。它要求提供第一次启动时显示的令牌。在第二个终端中，发送一个脚本化的访问者，如下所示：
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, ai-security, cyber-deception, cybersecurity, deception, honeynet
+
+---
+
+### 🌟 [kalino](https://github.com/anycua/kalino)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 368
+- **核心概述**: 开源 Skydive：与您的计算机对话，它会点击、键入并打开内容。适用于 macOS、Windows 和 Linux 的全双工语音代理，配有 ChatGPT、Claude、DeepSeek 或自托管 Qwen4。
+- **大概是做什么的**: 新闻 · 快速入门 · 排行榜 · 使用案例 · 选项 · 社区 Kalino 是开源 Skydive：计算机的语音代理。说出您想要的内容，它就会在您观看时点击、键入并打开内容。它在 SkyBench 的开源 Skydive 替代品中排名第一。 - 🎉 2026-12-31 我们发布了 Kalino 0.2.5，屏幕顶部有一个岛，Windows、Intel Mac 上的应用程序窗口和 Wayland 上的 GNOME 为预览、多个显示和云语音识别。 - 🎉 2026-12-28 我们发布了 Kalino 0.2.2，在 macOS 和 Linux 上提供了应用程序窗口并进行了改进的工程。它更快、更准确。 - 🏆 2026-12-27 Kalino 在 SkyBench 中 macOS 和 Linux 上的开源 Skydive 替代品中排名第一！ 🎉 - 🎉 2026-12-25 我们发布了 Kalino 0.2.1。它更快、更准确，并且可以一次性运行更长的步骤序列。 - 🎬 2026-12-25 我们将演示视频上传到 YouTube，👉 观看 Kalino 的实际操作。 - 🎉 2026-12-23 我们发布了 Kalino 0.2.0，用 Rust 重建，支持 Windows。 - 🎉 2026-12-21 我们在 PyPI 上发布了适用于 macOS 和 Linux 的 Kalino 0.1.0，以及您的 ChatGPT 计划、一个 API
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, chatgpt, claude, computer-use, deepseek, desktop-agent
+
+---
+
+### 🌟 [MeetSpot](https://github.com/calderbuild/MeetSpot)
+- **项目语言**: Python
+- **星标数量**: ⭐ 541
+- **核心概述**: 公平交汇点人工智能代理，用于团体通勤优化和位置推荐。将几何中心计算与 LLM 约束解析配对。由考尔德（林罗，@calderbuild）建造。
+- **大概是做什么的**: 用于多人会面点推荐的人工智能代理不仅仅是一个搜索工具。一个自主代理，为每个人决定最公平的聚会点。 Qloo Agentic Hackathon 2026：团体品味公平 · 尝试纽约演示团体 RevenueCat Shipaton 2026：演示视频 (1:48) · Devpost · macOS 应用程序 + RevenueCat 大多数定位工具都会返回您附近的结果。 MeetSpot 计算所有参与者的地理中心，并返回 AI 排名的地点，最大限度地减少每个人的出行时间。传统工具 MeetSpot ------------------- ---------- 搜索您所在位置附近 计算所有的公平中心 基于关键词的排名 人工智能驱动的多因素评分 静态结果 自适应���模路由 无推理 可解释的人工智能与思维链 何时 什么 背景 ------ ------ --------- 2026-10 群体品味公平性：每个人列出自己喜欢的东西，Qloo 每人一次对相同的场地进行评分，场地按最不满意的人排名（细节、公关） 92) Qloo Agentic Hackathon 2026 2026-10 macOS 应用程序 + RevenueCat 付费专区：使用经过服务器验证的 meetpot pro entity 构建 Electron 桌面
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, calder, calderbuild, commute-optimization, electron, fair-meeting-spot
+
+---
+
 ## 🕔 2026-12-31 03:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 255 个候选项目中筛选出 6 个未推荐过的新项目。
