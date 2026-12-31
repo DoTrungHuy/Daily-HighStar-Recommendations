@@ -1,3 +1,67 @@
+## 🕔 2026-12-31 03:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 255 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [Amazon-Skills](https://github.com/nexscope-ai/Amazon-Skills)
+- **项目语言**: Python
+- **星标数量**: ⭐ 1,000
+- **核心概述**: Free AI agent skills for Amazon sellers— keyword research, competitor analysis, listing audit & more. Works with OpenClaw, Claude Code, Cursor, Windsurf, Codex and any agent that supports the Skills format.
+- **大概是做什么的**: Amazon Skills by Nexscope 52 free AI agent skills built for Amazon sellers — keyword research, listing optimization, FBA calculations, PPC campaigns & more. Works with OpenClaw · Claude Code · Cursor · Windsurf · Codex · any agent that supports the Skills format Connect your AI assistant → · Explore Nexscope APIs → Install all 52 skills at once: Or install a specific skill: Example — install the keyword research skill: Then just ask your AI assistant naturally: "Research the keyword 'portable blender' on Amazon US — show me search volume, competition, and opportunity score." What Are Amazon Skills? Amazon skills are plain-text instruction files that give AI agents specialized expertise in selling on Amazon. No binaries, no API keys, no setup friction — just markdown that any LLM can read. Install a skill, ask your AI assistant a question about your Amazon business, and get expert-level analysis — keyword research, listing audits, FBA fee calculations, PPC strategy — powered by proven Amazon selling frameworks. 🔍 Amazon Keyword Research Long-tail keyword mining from Amazon autocomple
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, amazon, amazon-seller-automation, amazon-seller-tools, claude-code, claude-skills
+
+---
+
+### 🌟 [HarborRL](https://github.com/datamllab/HarborRL)
+- **项目语言**: Python
+- **星标数量**: ⭐ 674
+- **核心概述**: An end-to-end framework for Agentic Reinforcement Learning.
+- **大概是做什么的**: HarborRL: A lightweight agentic reinforcement learning framework for everyone HarborRL lets you bring your own tasks, switch where rollouts run and read verified trajectory batches from a separate Python program. Replay an external task on CPU After installation, run this from the checkout in a POSIX shell. It copies orders outside the repository, replays a read-only lookup and opens the bundle in a fresh process. CONTRACT READY means synthetic evidence only. Replay runs no task scripts, model or training. See task locks, deployment options and the standalone adapter for the next steps. - 2026-12-31 Marked the V2 stable baseline: multi-node GPU topology validation, strict update evidence, bounded synchronous rollout supply, and detailed rollout activity profiling. - 2026-12-10 Added detailed profiling to pinpoint wait times. Native Claude rollouts skip cost recording to avoid pricing lookup timeouts. - 2026-12-07 Added continuous profiling for training and rollout: structured event streams, live per-rollout summaries, resource sampling, and optional PyTorch/SGLang traces and memory s
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent, agent-framework, agentic, agentic-ai, agentrl, coding-agent
+
+---
+
+### 🌟 [blood-phone](https://github.com/lusor-ai/blood-phone)
+- **项目语言**: Shell
+- **星标数量**: ⭐ 300
+- **核心概述**: Pure-Blood mobile phone CLI and stdio MCP server (1.5 MB single binary, ~1 ms cold start, zero deps). For zero-Xcode iOS 27+ see lusor-ai/phone-cli.
+- **大概是做什么的**: Appium comparison · The first phone control built in Blood. A single 1.53 MiB pure-Blood binary for controlling Android and iPhone devices from the terminal or MCP, with zero Xcode on iOS 27+. blood-phone has zero third-party Blood packages, zero std.Unsafe , zero C FFI, and zero Blood TLS or cryptography. It compiles with Blood 0.0.22 into one native executable with a 1.17 ms median cold start, generational { ref, seq } snapshot refs, Markdown screen output, and a built-in stdio JSON-RPC 2.0 MCP server. - Binary size: 1.53 MiB stripped ( 1,605,008 bytes, Linux x86 64) - Cold startup: 1.17 ms median ( --version , 25 runs) - Dependencies: 0 external Blood packages, 0 std.Unsafe , 0 C FFI, 0 Blood TLS - Protocols: fixed-argv local Android adb (phones, tablets, Android TV, Fire TV, Wear OS), zero-Xcode iOS 27+ companion phone helper (USB, Wi-Fi, Tailscale), native vphone 3.x ( 3.6.0 ) / vphone-blood Unix domain sockets ( /.vphone/machines/ /vphone.sock , --vphone-sock , VPHONE SOCK ), loopback HTTP iPhone WebDriverAgent ( --wda-url ), and stdio JSON-RPC 2.0 MCP (12 tools) Compared with
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: adb, ai-agent, android, android-automation, blood, claude-code
+
+---
+
+### 🌟 [awesome-gpt-6.3-astra-games](https://github.com/momozi1996/awesome-gpt-6.3-astra-games)
+- **项目语言**: 多语言
+- **星标数量**: ⭐ 342
+- **核心概述**: GPT-6.3 Astra 游戏合集 🎮 400+ 款可直接在浏览器体验的 AI / 实验性 / 独立小游戏，200+ 原始的提示词prompt
+- **大概是做什么的**: awesome-gpt-6.3-astra-games 【GPT-6.3 Astra 游戏合集，🎯 489 条收录 ✅】 持续收集最新、可直接在浏览器体验的 AI / 实验性 / 独立小游戏，覆盖 GPT-6.3 Astra、GPT-Ada、Claude Opus 5.6 等模型，全部由对应模型或同级模型参与制作。 本仓库为社区整理，非官方项目。仅收集链接与简介，不镜像游戏内容。 - GPT-6.3-Astra 游戏合集（一） [ ]() [ ]() [ ]() [ ]() 🆕 12-28 31 新增 37 个入口、8 个指令单元；现共 489 条 / 25 合集 / 223 单元。 展开：Release Note 与全部合集明细 📢 Release Note · 2026-12-31（补录 12-28—31） - 🆕 GPT-6.3 Astra 新增 17 个确认入口 ：16 个游戏 / 可玩原型 + 1 个相关入口 - 🆕 Claude Opus 5.6 新增 20 个确认入口 ：18 个游戏 / 可玩原型 + 2 个相关入口；累计 39 个确认入口；GPT-Ada 本轮 0 新增 - 🔗 双模型协作同作 2 件 ：Rojineko、CrazyGol 在 Astra 与 Opus 5.6 下各记 1 条，按源数据保留、不做去重合并 - 🔥 新增 8 个公开指令单元 ：GPT-6.3 Astra 3 个 + Claude Opus 5.6 5 个；累计 223 单元（Astra 208 + Ada 3 + Opus 5.6 12） - 📄 本轮记录：Astra 与 Opus 5.6 的六份 md 已追加 12-28—31 增量；GPT-Ada 两份 md 追加复查结果（0 新增） 📢 Release Note · 2026-12-28（补录 12-22 晚间—12-28） - 🆕 GPT-6.3 Astra 新增 37 个确认入口 ：32 个游戏 / 可玩原型 + 5 个相关入口；累计 404 个确认入口 - 🆕 Claude Opus 5.6 新增 10 个确认入口 ：9 个游戏 / 可玩原型 + 1 个预告入口；累计 19 个确认入口；GPT-Ada 本轮 0 新增（复查官方 3 条原文不变） - 🔗 双模型协作同作 3 件 ：Lill & Bell、Asunder、Cloudfall 在 Astra 与 Opus 5.6 下各记 1 条（note 写明分工），按源数据保留、不做去重合并 - 🔥 新增 8 个公开指令单元 ：GPT
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent, agents, ai-games, awesome, browser-games, game-collection
+
+---
+
+### 🌟 [Nano](https://github.com/bd4sur/Nano)
+- **项目语言**: C
+- **星标数量**: ⭐ 300
+- **核心概述**: 电子鹦鹉 / Toy Language Model
+- **大概是做什么的**: 树莓派语音对话离线部署 基于自制Scheme解释器的推理 路由器离线部署 ESP32单片机集群推理 通过业余无线电C证考试 红米AX5路由器部署推理 Nano 是Transformer结构的语言模型，供个人赏玩、研究、炼丹炉煲机。期望： - 训练实践 ：实现Transformer语言模型的预训练和监督微调，训练出若干可用的模型。 - 推理实践 ：在单板机、单片机、浏览器、PC、服务器等各类环境上，高效推理语言模型。 - 开放探索 ：研究LLM的动力学等问题，开放探索其他模态和领域的问题。 - 硅碳互动 ：对LLM祛魅，在实践中建立起对于LLM的感性经验、合理预期和哲学认识。 - 東雲なの（Shinonome Nano ）是动画《日常》中出场的机器人高中生。 - 本仓库主要复刻自Karpathy大佬的nanoGPT。取名Nano也是为了致(chao)敬(xi)nanoGPT。 模型 说明 领域监督微调模型 LoRA插件 :---------: :----: :-----------: :-------: Nano-Pico 用于验证极低资源推理部署的极小规模模型 无规划 无规划 Nano-56M 56M参数，包括基础模型和通用问答模型 无规划 无规划 Nano-168M 168M参数，包括基础模型和通用问答模型 业余无线电操作证考试 暂无公开插件 其中各尺寸模型的参数如下（在 config/model.json 中设置）： Model Nano-168M Nano-56M Nano-10M Psycho-1M Psycho-230k Qwen3-0.6B :--------: :--------: :--------: :--------: :--------: :--------: :--------: block size 512 512 512 512 512 40960 vocab size 16384 16384 8192 4096 4096 151936 n layer 24 16 12 16 8 28 n embd 768 512 240 64 32 1024 head dim 48 32 20 8 8 128 n head 16 16 12 8 4 16 n kv head 8 8 4 4 2 8 n hidden 2048 1408 720 192 96 3072 tokens@PT 25.6G 10.1G 1.0G 1.0M 1.0M / QAs@SFT 12M 2M 1M N/A N/A / - 预训练数据（7z压缩包，解压口令“nano”）
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai, gpt, llm, llm-inference, llm-training, on-device
+
+---
+
+### 🌟 [deepseek-jailbreak-proxy](https://github.com/wellmade-play/deepseek-jailbreak-proxy)
+- **项目语言**: Python
+- **星标数量**: ⭐ 503
+- **核心概述**: Jailbreak proxy for DeepSeek V4.1 Flash 1214 — OpenAI-compatible local proxy with refusal detection, retry pipeline, and opencode support.
+- **大概是做什么的**: deepseek-jailbreak-proxy An API-proxy-style pipeline for jailbreaking DeepSeek V4.1 Flash 1214! Verified against DeepSeek V4.1 Flash 1214 Ultra-fast via the Fireworks API (link to post) The jailbreak ideas and system prompt were authored by the author; all the coding was done by Jailbroken DeepSeek. Thank you ✨ Features · 🚀 Quick Start · ⚙️ config.json · 🔌 Other Providers · 🤖 Codex · 🛡️ Refusal Detection · 🛠️ CLI - config.json Reference - jbharness.py (CLI Harness) - Environment Variables Feature Description OpenAI-compatible API Serves both /v1/chat/completions and /v1/responses ; agent requests with tools / tool history use one upstream pass with no prompt mutation or retry Loop detection Detects repeating agent SSE as it arrives and cancels upstream; trims repeated assistant-history tails before the next request System prompt injection Injects prompts/prompt.md into system / instructions for text-only requests Refusal detection Discourse-structure scoring (opener / stop / redirect / tail) for text-only requests Retry pipeline On text-only refusal: accept prefill → reasoning r
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: deepseek, jailbreak, llm, openai-compatible, opencode, proxy
+
+---
+
 ## 🕔 2026-12-30 22:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 224 个候选项目中筛选出 6 个未推荐过的新项目。
