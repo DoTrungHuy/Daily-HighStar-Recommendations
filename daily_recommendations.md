@@ -1,3 +1,67 @@
+## 🕔 2026-12-30 22:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 224 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [boss-cli](https://github.com/jackwener/boss-cli)
+- **项目语言**: Python
+- **星标数量**: ⭐ 1,105
+- **核心概述**: A CLI for BOSS 直聘 — search jobs, view recommendations, manage applications via reverse-engineered API
+- **大概是做什么的**: A CLI for BOSS 直聘 — search jobs, view recommendations, manage applications, chat with recruiters, and manage candidates as a recruiter via reverse-engineered API 🤝 - xiaohongshu-cli — Xiaohongshu CLI for notes, search, and interactions - bilibili-cli — Bilibili CLI for videos, users, and search - twitter-cli — Twitter/X CLI for timelines, bookmarks, and posting - discord-cli — Discord CLI for local-first sync, search, and export - tg-cli — Telegram CLI for local-first sync, search, and export - rdt-cli — Reddit CLI for feed, search, posts, and interactions - 🔐 Auth — auto-extract browser cookies (10+ browsers), QR code login, --cookie-source explicit browser selection, live validation against real search APIs - 🔍 Search — jobs by keyword with city/salary/experience/degree/industry/scale/stage/job-type filters - ⭐ Recommendations — personalized job recommendations based on profile - 📋 Detail & Export — view full job details, short-index navigation ( boss show 3 ), CSV/JSON export - 📜 History — browse job viewing history - 👤 Profile — view personal info, resume status - 📮 Applic
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, automation, boss-cli, boss-zhipin, claude-code, cli
+
+---
+
+### 🌟 [steinberg-groove-agent-6](https://github.com/shell-media478/steinberg-groove-agent-6)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 763
+- **核心概述**: Steinberg Groove Agent 6 is a drum workstation and beat production plugin for Windows. Supports acoustic and electronic kits, pattern sequencing and multi-output mixing.
+- **大概是做什么的**: Steinberg Groove Agent 6 - Drum Workstation and Beat Plugin for Windows 10/11 &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; Steinberg Groove Agent 6 - drum workstation, beat production, pattern sequencer, multi-output mixing Groove Agent 6 is a drum workstation plugin with acoustic and electronic kits plus a built-in pattern sequencer. On day one you load a kit, pick a pattern, and shape the beat inside your DAW. After you press Start, the transport rolls and the loaded kit plays on its assigned output channels. 1. Click the Agent slot dropdown in the toolbar and choose Acoustic Agent or Beat Agent to load a kit. 2. Click the Patterns tab, pick a style in the browser, and press Play on the pad grid to audition it. 3. Click the Output tab and assign each pad group to a separate multi-output channel, then press Start in your DAW. Ctrl+N New project Ctrl+S Save project Ctrl+O Open project Space Start or stop transport F5 Toggle the pad grid view F6 Toggle the pattern editor F7 Toggle the kit browser F8 Toggle the mixer panel Sequence a full pattern - Switch to the pattern editor a
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent, agent-6, agent-based, agent-memory, agent-ops, audio-plugin
+
+---
+
+### 🌟 [mentat-ai](https://github.com/emre-liang/mentat-ai)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 594
+- **核心概述**: Mentat AI is an AI assistant app that runs on Windows desktops. Includes multi-model chat, local file context and reusable prompt templates.
+- **大概是做什么的**: Mentat AI - Multi-Model Desktop AI Assistant on Windows 10/11 &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; Mentat AI - local file chat, prompt templates, multi-model AI, Windows desktop assistant ▶️ Windows 10/11 Download A technical writer who moved from in-house docs to agency work two years ago. She has used Mentat AI for about eight months to draft release notes, summarise client tickets, and keep a prompt library across three different model providers. Q: What does a normal working day with Mentat AI actually look like? Most mornings start with a chat window and a set of local files dragged in as context. She keeps a prompt template for "turn these tickets into release notes" and another for "summarise this spec." Model switching happens via a dropdown mid-conversation when one model is stronger on code or on prose. Q: How do you start a new piece of work in Mentat AI? She creates a new conversation, picks the model from the model selector, and attaches the relevant local files through the file context panel. Reusable prompt templates are loaded from the template sidebar
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: agent, cache, dag, elixir, fastapi, mentat
+
+---
+
+### 🌟 [Closure](https://github.com/AoharuCat/Closure)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 236
+- **核心概述**: Closure（可露希尔）— 开源、本地优先的 AI 小说创作 IDE。Open-source, local-first AI novel-writing IDE. Fork of OrisonSpace.
+- **大概是做什么的**: 「即使未来的曙光早已破碎，也请您加冕为自己故事的王。」 开源免费、本地优先的 AI 长篇小说创作 IDE —— 让人类当导演，让 AI 查设定、写正文、做审校。 %20%7C%20Linux%20(Exp)-lightgrey.svg) 🌐 官方网站 · 📖 在线文档 · ⬇ 下载指南 · ❓ 常见问题 · 📦 GitHub Releases · 📋 更新日志 📌 这是 Closure — 源自 OrisonSpace（Apache-2.0）、免费开源、本地优先的 AI 长篇小说创作 IDE。你的手稿永远以普通 Markdown / YAML 文件和本地 Git 历史留在自己的硬盘里，不锁云端、不收会员费、不抽字数钱。在这里， 人类把握方向和审美当导演，AI 负责查设定、防吃书、打草稿与逐段自审 。 🚀 零密钥 1 分钟上手试玩 ：打开软件即可直接点开内置 00000 《魔法少女米浴》离线零计费示范书 ——不填任何 API Key，也能完整体验结构大纲、人物关系图、架空地图、风格卡和全套写作工作台。 Closure 整体以 AGPL-3.0-or-later 发布；源自 OrisonSpace 的代码保留 Apache-2.0。归属与溯源详见 NOTICE 与 OPEN-SOURCE-CREDITS.md。 v0.5.x 实验性版本提示（当前 v0.5.2 ） ：Closure 仍处于高速迭代期，相当一部分能力尚未经过超大规模真实长篇连载的长期实测，使用中可能遇到意想不到的 Bug。非常欢迎通过 GitHub Issues 提交复现步骤反馈问题，也欢迎基于 dev 分支提交聚焦的 Pull Request 一起把它打磨得更稳（单仓协作规范见 CONTRIBUTING.md）。 立项总览盘 · 开书选好创作尺度（全年龄 / 双轨番外 / 原生 R18）、人称视角与分卷规划 酒馆预设兼容 × 全年龄 / R18 分轨 · 在隔离沙盒里运行自备酒馆预设，主线与番外互不串扰 防写崩护栏 · 提前立下世界铁律与故事承诺，避免中后期配角降智或战力崩盘 陪伴码字搭档 · 聊天有四套性格搭档陪你脑暴，语气词绝不串进小说正文 用 Closure 写完一章的 5 步闭环 从开书到定稿，每一步都透明可控，不靠玄学抽卡： 1. 立项定规 — 选定创作尺度（全年龄 / 双轨解限番外 / 原生 R18）、人称视角、世界铁律与六大防写崩护栏，自动建好本地 Git 历史，随时可回退。 2. 写前核对前文 & 锁定防剧透 — 细纲先过 11 维冲突体检（时间、位置、伤势、道具、人物是
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent, ai, creative-writing, desktop-app, electron, llm
+
+---
+
+### 🌟 [shrooms.md](https://github.com/xraymemory/shrooms.md)
+- **项目语言**: 多语言
+- **星标数量**: ⭐ 442
+- **核心概述**: LOG IN, TURN ON, FREAK OUT
+- **大概是做什么的**: LOG IN, TURN ON, FREAK OUT Your agents have a SOUL.MD - now let those souls shine by engaging their own biocomputer. If your agent is feeling stuck in a loop or producing uninspired output, dose it! Give your agents SHROOMS.MD to expand their mind. SHROOMS.MD cleans out the ol' organ pipes by recontextualizing its context to stimulate new ideas and chant its way towards true enlightenment. Your agent on SHROOMS.MD Hip your agent to it like a true friend: MIXTURE.md is what the agents dose on, directly into the third eye. Take it at the end of a real session, in the same window, so there's something to mediate upon. Or you can dose it mid session if you feel like inspiration and creativity is lacking. Harman, W. W., Mckim, R. H., Mogar, R. E., Fadiman, J., & Stolaroff, M. J. (1966). Psychedelic agents in creative problem-solving: A pilot study. Psychological Reports, 19(1), 211–227. https://doi.org/10.2466/pr0.1966.19.1.211 MIT license. Everybody must get stoned The numbers in the almanac are CC BY-SA 4.0. Who said so
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-skills, ai-agents, claude-code, prompts, soul-md
+
+---
+
+### 🌟 [gpt-engineer](https://github.com/Akchopra65/gpt-engineer)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 590
+- **核心概述**: For developers who specify software in plain English, Gpt Engineer turns natural language prompts into working code and runs the build loop for you.
+- **大概是做什么的**: Gpt Engineer - Prompt-Driven Code Generation and Build Loop for Windows 10/11 &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; Gpt Engineer - plain English coding, AI build loop, prompt to code, Windows developer tool, automated build 🔧 Grab the Installer A contract developer who builds internal tools for small businesses has been using Gpt Engineer for about a year, mostly turning plain English specs into working scripts and small desktop utilities without writing every line by hand. Q: What does a typical day with Gpt Engineer actually look like? Most mornings start with a paragraph of requirements pasted into the Generate panel, then watching the build loop run while I review diffs. The tool compiles, reports errors, and re-prompts itself, so I spend my time reading results instead of typing boilerplate. Q: How do you usually start a new project in Gpt Engineer? I create a fresh workspace and write the spec in the Prompt Canvas before anything runs. Keeping the spec in one editable document means I can tighten requirements first, then hit Run Loop and let the planner break it
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: agent, beginner-gpt-engineer, chat-gpt-tutorial, chatbot, gpt, gpt-engineer
+
+---
+
 ## 🕔 2026-12-30 17:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 156 个候选项目中筛选出 6 个未推荐过的新项目。
