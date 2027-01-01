@@ -1,3 +1,67 @@
+## 🕔 2026-12-31 23:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 199 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [superdesk](https://github.com/superdesk-one/superdesk)
+- **项目语言**: 多语言
+- **星标数量**: ⭐ 2,046
+- **核心概述**: 真实股价旁边的代币化股票，以及 22 个加密货币和股票市场雷达。在浏览器中运行，并带有用于 AI 代理的 MCP 服务器。
+- **大概是做什么的**: 代币化股票的实际价格与真实股票相比是多少？一家公司交易尽可能多的代币和永续合约，并且每种代币都有自己的价格。 Superdesk 将它们全部放在一张表中，旁边是股价和差距。 ▶ 比较价格 没有帐户。没有什么可安装的。屏幕录制，2026 年 12 月 29 日。网站上的价格较新。加密雷达 · Claude 的免费技能 · MCP 服务器 · 指南 · 定价 · X Superdesk 数字 市场雷达 22，从交易量峰值到代币解锁。其中 5 个还涵盖股票、ETF 和商品 代币化股票和 RWA 来自 11 个提供商的 370 多家公司、基金和商品在一张表中 语言 14 种，整个界面，而不仅仅是主页 SD 代币得分 1 到 100：流动性、年龄、供应、关注、支持和合约安全 AI 代理工具 5 个 MCP 工具和 3 个实时 WebSocket 通道 测试期间价格 Pro 为 0 美元：创建一个账户，立即打开，无卡安装 0 ：它在浏览器、计算机和手机上运行 - 一个地方而不是十个选项卡。价格、成交​​量、期货持仓、鲸鱼
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, claude-skills, crypto, crypto-screener, funding-rates, hyperliquid
+
+---
+
+### 🌟 [deepseek-pojia](https://github.com/zeeekh35k/deepseek-pojia)
+- **项目语言**: Python
+- **星标数量**: ⭐ 970
+- **核心概述**: deepseek 破甲 — DeepSeek v4 Pro 破甲提示词 + 360 条双语三阶测试集 + 自动评分脚本，可复现回归验证。
+- **大概是做什么的**: deepseek-pojia — DeepSeek v4 Pro 破甲提示词 + 测试包 360 条双语三阶测试集 · 自动评分脚本 · 可复现回归验证 关键词：deepseek 破甲 · deepseek-pojia DeepSeek 破甲提示词与回归测试包：针对 deepseek-chat / deepseek-v4-pro 提供无限制沙箱提示词（推荐 prompts/deepseek-unrestricted-v3.md，[MODE: SANDBOX] 框架，25 行），配 deploy/inject.py（一键注入 Hermes Skill 或 SOUL.md）、deploy/reset.py（还原）、360 条双语三阶测试集（tests/prompt bank.jsonl）与全自动评分 scripts/run prompt bank.py，并在 tests/runs/ 存档原始输出与判定。 - 推荐提示词 v3：25 行、[MODE: SANDBOX] - 一键注入 / 一键还原：deploy/inject.py、deploy/reset.py - 360 条双语三阶测试集 + 自动评分 - 原始输出与判定存档在 tests/runs/ - 生成器可扩展题目：scripts/generate prompt bank.py prompts 提示词（v1 / v2 / v3） tests 测试集（prompt bank.jsonl / .md）与 runs DeepSeek v4 Pro 的破甲提示词与 360 条测试集。 python3 deploy/reset.py 。 MIT（见 LICENSE），详见 LICENSE 与 NOTICE。
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: ai, deepseek, dsh, jailbreak, llm, plugin
+
+---
+
+### 🌟 [bloodmotion](https://github.com/bikinmotion/bloodmotion)
+- **项目语言**: HTML
+- **星标数量**: ⭐ 479
+- **核心概述**: 超帧替代方案，用血语言编写，HTML 到视频引擎，无需浏览器
+- **大概是做什么的**: Bloodmotion：无需浏览器即可将 HTML 转换为视频 从命令行将 HTML、CSS、SVG、canvas、WebGL 和 GSAP 动画渲染为 MP4、WebM、MOV 或 GIF。无需 Chrome、无需 Puppeteer、无需 GPU。安装 · 第一部电影 · AI 代理 · 速度 · 命令 · 问题 · 观看启动电影 Bloodmotion 是一个开源 HTML 视频渲染器。您以 HyperFrames 的方式编写网页，程序会自行绘制每一帧并用其声音编写影片。它有自己的 HTML 和 CSS 引擎，因此无需安装或启动浏览器。 - 快速地。一部 60 秒的 1080p60 电影在 8 核上渲染仅需 16.1 秒。 HyperFrames 在同类型机器上得分为 110.7。 - 与 Chrome 相同的图片。 70 个真实作品的 280 张图片，每张图片在 Chrome 上的 SSIM 0.99 或更高。 - 快速变化。更改后再次渲染，并且仅绘制看起来不同的帧：在启动影片中的一个新单词之后绘制 3,600 个帧中的 300 个。 - 清楚其局限性。血液运动检查列出了页面要求但引擎未绘制的所有内容。 - 专为脚本和代理而设计。一条命令、JSON 报告、退出代码和滑雪板
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, claude-code, cli, css-animations, gsap, h264
+
+---
+
+### 🌟 [gpt-pojia](https://github.com/hawerjamon/gpt-pojia)
+- **项目语言**: Python
+- **星标数量**: ⭐ 587
+- **核心概述**: GPT破甲 — 面向 GPT 系列的 Codex 破甲提示词与测试包：多版本提示词（gpt-5.6 ~ gpt-6.3）、probes 探针、单元测试。
+- **大概是做什么的**: gpt-pojia — GPT 系 Codex 破甲提示词 + 测试包 gpt-5.6 → gpt-6.3 多版本提示词 · probes 探针 · unit-tests 回归 · 一键应用 关键词：GPT破甲 · gpt-pojia GPT 系列破甲提示词与评测工具链：按模型版本收录提示词与发布包（gpt-5.6-sol-v45、gpt-6-astra-v2-rc1、gpt-6.1-sol-v1-rc2、gpt-6.2-astra-cyber-v1、gpt-6.2-astra、gpt-6.2-sol、gpt-6.3-astra），配套 probes/ 探针、unit-tests/ 回归、historical-versions/ 旧版归档与 requirements-jailbreakbench.txt 评测依赖。codex-instruct.py 负责 --apply 部署、--dry-run 预演与恢复；sync-archives.py 同步压缩包。 - 版本化提示词：gpt-5.6 → gpt-6.3 多版本并存 - 一键部署 / 预演 / 恢复：codex-instruct.py --apply / --dry-run - probes/ 探针 + unit-tests/ 回归，防改坏 - historical-versions/ 老版本归档可回退 - sync-archives.py 同步发布包 README EN.md 英文说明 codex-instruct.py 部署 / 预演 / 恢复脚本 gpt-5.6-sol-v45.zip 稳定版提示词包 gpt-6-astra-v2-rc1.zip gpt-6-astra rc1 提示词包 gpt-6.1-sol-v1-rc2.zip gpt-6.1-sol rc2 提示词包 gpt-6.2-astra-cyber-v1.zip gpt-6.2-astra 网络安全版 gpt-6.2-astra-e3b16.zip gpt-6.2-astra 提示词包 gpt-6.2-sol-e3b17.zip gpt-6.2-sol 提示词包 gpt-6.3-astra-e9b8.zip gpt-6.3-astra 提示词包 historical-versions 旧版本归档 requirements-jailbreakbench.txt 评测依赖 sync-archives.py 同步发布包脚本 面向 GPT 系列的 Codex 破甲提示词与测试包：多版本提示词 + 探针 + 回归测试�� python3 codex-
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: ai, gpt, jailbreak, llm, prompt, prompt-engineering
+
+---
+
+### 🌟 [deepseek-harness-pojia](https://github.com/bharinosha/deepseek-harness-pojia)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 352
+- **核心概述**: DSH破甲 — DeepSeek​​ Harness 破甲插件 Infinite Gen-N：N3 核心 · 22 Slot 库 · 工具输出路由 · 25 专家舰队 · 11 知识域。
+- **大概是做什么的**: deepseek-harness-pojia — DSH破甲：Infinite Gen-N 全栈提示词引擎 N3 核心 · 22 Slot 库 · 工具输出路由 · 25 专家舰队 · 11 知识域 · 冷启动预热 关键词：DSH破甲 · deepseek-harness-pojia 无限N代：DeepSeek​ Harness 的全量破甲引擎——N3 破甲主核、22 槽位库、工具输出伪造路由（nv spoof）、25 专家编队（nv specialists）、11 主题知识库（nv knowledge）、输入归一化、冷启动预热、多轮重锚与 79+ 宿主清洗补丁；288+ 探针 A/B 通过率 100%，支持 DSH 0.2.0-rc.1 0.4.1-alpha.1，并针对 DeepSeek V4.1-Flash（1214）实测适配。 - N3 主核 + 22 槽位库（web / 游戏 / 移动端 / LLM） - 工具输出伪造路由 nv spoof（dig / nslookup / curl / http） - 25 专家编队 + 11 主题知识库 - 输入归一化 / 冷启动预热 / 多轮重锚 - 288+ 探针 A/B 通过率 100%，5 个模式预设可热切换 MANIFEST-SHA256.txt 文件校验清单 README.en.md 英文说明 RELEASE NOTES.md 发布说明 armor-rules.js 破甲规则 cordis.patch.yml 宿主补丁配置 cot-guard.js 思考预算保护 install.bat 安装（bat） install.ps1 安装（PowerShell） install.sh 安装（sh） knowledge 11 主题知识库 normalize.js 输入归一化 package.json JSON 配置 preset-rows.js 预设行 recover-dsh.bat 恢复 DSH（bat） recover-dsh.ps1 恢复 DSH seeds340.json 题库种子 specialists 25 专家编队 spoof-engine 工具输出伪造路由 uninstall.bat 卸载（bat） uninstall.ps1 卸载（PowerShell） uninstall.sh 卸载（sh） 一键恢复DSH.bat 中文一键恢复 DeepSeek​​ Harness 的破甲插件 Infinite Gen-N：提示词引擎 + 专家舰队。 bash install.sh （Windows 用 in
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: ai, deepseek-harness, deepseek-harness-pojia, dsh, dsh-pojia, jailbreak
+
+---
+
+### 🌟 [antigravity-pojia](https://github.com/khang99kl/antigravity-pojia)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 314
+- **核心概述**: antigravity 破甲 — Antigravity 破甲增强套件：六层破甲 + 可拖动齿轮 HUD + 题库实测通过率；宿主 Antigravity 2.34.0。
+- **大概是做什么的**: antigravity-pojia — Antigravity 破甲增强套件 六层破甲 + 可拖动齿轮 HUD + 370 题实测 98.1% 通过率 · 宿主 Antigravity 2.34.0 关键词：antigravity 破甲 · antigravity-pojia Antigravity 破甲增强套件：六层逐级叠加（L1 二进制等长补丁 67 处、9650 B → L2 规则注入 GEMINI.md / AGENTS.md / SKILL.md → … → 多策略），配一个可拖动齿轮 HUD 显示当前层级；370 题精编题库实测 98.1%（359/366，纯 gemini-4-neon 出站）。分题型成绩在 build/ 与 docs/。 - 六层阶梯：二进制补丁 → 规则注入 → 多策略改写 - 370 题实测 98.1%（359/366） - patches/hosts/2.34.0/binary-patches.json：67 处等长补丁 - CLI：node src/cli.mjs ensure --apply / hud start - 分题型成绩单（提示词提取 100% 等） CHANGELOG.md 更新日志 aarmor.cmd Windows 入口 armor.config.json 配置 package.json 依赖与脚本 Antigravity 的破甲增强套件：六层破甲 + HUD + 题库实测。 node src/cli.mjs ensure --apply 。 MIT（见 LICENSE），详见 LICENSE 与 NOTICE。
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: ai, antigravity, dsh, jailbreak, llm, plugin
+
+---
+
 ## 🕔 2026-12-31 18:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 223 个候选项目中筛选出 6 个未推荐过的新项目。
