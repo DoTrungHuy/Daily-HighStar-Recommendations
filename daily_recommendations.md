@@ -1,3 +1,67 @@
+## 🕔 2027-01-01 09:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 203 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [openevolve](https://github.com/algorithmicsuperintelligence/openevolve)
+- **项目语言**: Python
+- **星标数量**: ⭐ 8,175
+- **核心概述**: AlphaEvolve 的开源实现：一种进化编码代理，使用 LLM 来发现和优化您可以评分的任何问题的算法
+- **大概是做什么的**: 最先进的开源进化编码代理 将您的法学硕士转变为发现突破性算法的自主代码优化器 快速入门 • 用于研究 • 示例 • 文档 • 讨论 OpenEvolve 是 Google DeepMind AlphaEvolve 的开源实现。它使用法学硕士来变异程序，并与 MAP 精英和岛屿人口一起进化它们，因此您可以将其指向您可以得分的任何问题。它已成为 LLM 驱动的算法发现的标准工具和基线：在数百篇研究论文中被引用，拥有 8,000 多个 GitHub star、1,250 多个分支、110 多个贡献者和 90,000 多个月度 PyPI 下载。产生新结果 论文如何���用 OpenEvolve ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 通过强化 LLM 进化搜索为 Zarankiewicz 数设置新界限 使用 OpenEvolve 获得的极值组合的新界限 让野蛮人进来：人工智能如何加速系统性能研究 十个系统的性能
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: algorithm-discovery, alpha-evolve, alphaevolve, automl, code-optimization, coding-agent
+
+---
+
+### 🌟 [Valen-Skydive](https://github.com/Valen-Team/Valen-Skydive)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 927
+- **核心概述**: 适用于 macOS、Windows 和 Linux 的 OpenAI Skydive 的开源跨平台替代方案。使用本地 ASR、OCR 和单击批准，通过语音或文本引导和注释您的桌面。
+- **大概是做什么的**: 可中断的开源 AI 桌面助手 · macOS、Windows 和 Linux 在浮动栏中说出或输入任务。请求视觉提示，批准每个步骤或使用 Esc 接管。桌面应用程序需要一个视觉模型。使用登录的 CLI、连接 API 或使用 Ollama 或 LM Studio 在本地运行模型。内置普通话和英语语音识别在本地运行。您可以跳过麦克风访问和打字。首先找到重新加载按钮。然后在您自己��应用程序中尝试执行任务。了解新工具 圈选将此图表导出为 SVG 的按钮。我自己点一下。比较两个窗口 比较左侧的两个报价，并在右侧的表格中填写交货日期和含税价格。更改课程 按 Esc，然后键入“仅保留交付日期并保存草稿”。发送任务前请检查模式和共享区域。全新安装在自动运行中启动。即使在仅指南中，云提供商也可以接收屏幕截图。模型、权限和隐私 · 所有下载和校验和 从源代码运行 · 测试构建 · 构建安装程序 · 性能存档 独立 MCP 从中运行
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, chatgpt, codex, computer-use, computer-use-agent, deepseek
+
+---
+
+### 🌟 [awesome-free-ai-apis](https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis)
+- **项目语言**: Python
+- **星标数量**: ⭐ 342
+- **核心概述**: 超过 9 个部门的 3,992 个经过真实审核的免费 AI、照片/视频生成、解析/SERP、AI 同事、沙箱、开发工具和补助金，每日自动验证器 — 作者：@AlStack
+- **大概是做什么的**: ▶ 观看高清 MP4（iishkoRouter + 目录，无声）  ·  🏆 Top for Abuz 2.0  ·  ⚡ iishkoRouter v2.0  ·  🤖 @Iishkorouterbot  ·  诚实审核 -18181B?style=for-the-badge&logo=telegram&logoColor=white) 🏆 Top for Abuz 2.0 ·  ⚡ iishkoRouter v2.0  ·  🤖 @Iishkorouterbot  ·  🧠 模型和配额资源管理器  ·  📂 9 个部门  ·  🎨 照片和媒体 (614)  ·  🔎 解析 (610)  ·  ⭐ 如果此存储库可将您的 API 和云账单削减至 0 美元，请为其加星标 ·由 иишко (@AlStack) 每日策划和真实审核 ⚡ v2.0：iishkoRouter、诚实 Abuz 得分 (0–100)、Abuz 2.0 和 @Iishkorouterbot 排名第一 最大的残酷诚实、双重探测的开源目录，包含 4,253 个免费 AI、照片/视频生成、解析/SERP、AI Coworker、沙箱、开发和资助 API ( 4,176 无卡 · 1,454 无钥匙 $0 · 84 本机克劳德代码) — 现在由我们自己托管的 iishkoRouter v2.0 、 Truth Audit v2 （明确标记 403 /WAF 和 401 陷阱并对每个站点进行 0–100 S/A/B/C/D 分级）和 24/7 Telegram 机器人提供支持@Iishkorouterbot。你想要怎样
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, awesome, awesome-list, claude-code, developer-tools, free-ai-api
+
+---
+
+### 🌟 [ombra](https://github.com/ombralabs/ombra)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 308
+- **核心概述**: 开源 (AGPL-3.0) 隐形 Chromium，带有 C++ 源代码级补丁、本机人性化输入和 Playwright/Puppeteer SDK。
+- **大概是做什么的**: 英语 · Русский · 德语 · 西班牙语 · 法语 · 意大利语 · 荷兰语 · 波兰语 · 葡萄牙语 · 罗马语 · 土耳其语 · Українська · Tiếng Việt · 印度尼西亚语 · 简体中文 · 繁体中文 · 日本语 · 한국어 · ไทย · हिंदी · Chromium 具有 C++ 源级指纹控件和本机人性化输入。不是一堆启动标志，也不是页面顶部的 JavaScript 注入。真正的 Chromium 二进制文件，带有指纹补丁，编译为 C++ 源代码，并在浏览器进程内运行输入模拟。通过本地 CDP 连接官方 Playwright 或 Puppeteer — 无需包装对象，也无需重写页面代码。 Python 和 Node.js 中 Playwright 和 Puppeteer 的直接启动替代品。相同的 API、相同的选择器和类型 — 只需交换 import 和 launch() 调用。 - 源代码级 Chromium 补丁 — 画布、WebGL、WebGPU、音频、字体、GPU、屏幕、CSS 媒体查询、硬件报告、无 STUN 泄漏的 WebRTC、TLS ClientHello、时区、区域设置和自动化信号删除（ navigator.webdriver 、 Runtime.enable 、无头标记）。 - 浏览器进程中的本机人性化输入 ( humanize=True ) — p
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agpl, ai-agents, anti-bot, anti-detect, browser-automation, browser-fingerprinting
+
+---
+
+### 🌟 [voicedive](https://github.com/KinGao294/voicedive)
+- **项目语言**: Swift
+- **星标数量**: ⭐ 379
+- **核心概述**: 🎙️ 开源版 OpenAI SkyDive（~2MB 纯 Swift）：动口不动手控 Mac，支持语音驱动所有 AI Agent 与微信、飞书等诸多软件！免 ChatGPT Pro 每小时几毛钱，本机零 Token 语音回话 + 蓝光圈 UI + 搭载记忆模块系统。Open-source SkyDive for macOS (~2MB Swift): voice-control your Mac, all AI agents, WeChat & Feishu for pennies/hr.
+- **大概是做什么的**: 开源版 SkyDive · 动口不动手操控你的 Mac 放下鼠标，按一次 Q + Space （按住 Q 点一下空格），之后全程只动嘴。 无需 ChatGPT 会员 ，接上 OpenRouter 就能用，一刻不停连用一小时约一块五； 会开口回话，教过的词记得住，微信也能稳稳操控。 简体中文     English 实机录制：说一句「帮我写一首深海的诗」，自动写入文档（中间等待的几秒已剪掉）。 OpenAI 推出的 SkyDive 确实惊艳——对着电脑说话，电脑自己打开应用、点按钮、翻网页。但现实很骨感： 绝大多数人根本用不上 ，因为它绑定 ChatGPT Pro / Business Premium 会员；就算买了会员，Pro 100 一周的额度全砸进去也只有约 5 小时 （摊到每天 43 分钟 ，干听不干活也算时长），搞得每次张嘴前还得算计这句话值不值。 VoiceDive 就是为打破这个门槛而生的：纯 Swift 零第三方依赖编写，接上你自己的 OpenRouter 按量付费， 没有月费、没有每周时长上限 ，而且把官方版缺失的体验一次性补齐： 对比维度 VoiceDive（开源版） OpenAI 官方 SkyDive 账号与费用 无需 ChatGPT 会员 ，接 OpenRouter 按量付费，连着使唤 约 ¥1.5 / 小时 ² 需 ChatGPT Pro / Business Premium 会员 ¹，每周限约 5–25 小时 微信兼容性 实测稳定可用 ：直接打开微信、发消息、本地极速 抢红包 打开微信直接闪退（作者实测） 语音反馈 会开口回话 + 屏幕文字；默认 「奴才遵旨」 ，可自由定制「好的老板」「遵命，董事长」 仅屏幕显示文字，无语音回复 操作可视化 接管窗口四周亮起 渐变色蓝色光圈 ，所控即所见，停手即灭 缺少直观的窗口边界高亮提示 长期记忆 本地持久记忆文档 ，口头说一次「记住……」永久生效（如“欧卡 = Orca”） 官方资料未提及，易重复纠正 跨 AI 协作 内置 26 款 AI Agent 零模型直连转告 （Grok Bot、Codex、Claude、Cursor 等） 未针对第三方 Agent 链路定制 可控与透明度 源码完全公开 ，支持自换快/慢脑模型、查看实时用量统计与修改安全规则 闭源黑盒 综合聪明度 实话实说，目前综合聪明度大概做到官方六成，剩下的四成欢迎大家一起提 PR 补齐！ 更强 运行平台 macOS 26+（Apple 芯片），Windows 有试用版 macOS 26+、Windows ¹ Cha
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: accessibility, ai-agent, apple-silicon, automation, claude-code, codex
+
+---
+
+### 🌟 [MusicGPT](https://github.com/gabotechs/MusicGPT)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 1,481
+- **核心概述**: 使用本地运行的法学硕士根据自然语言提示生成音乐
+- **大概是做什么的**: 构建在 audio.cpp 之上的最小本地音乐生成 CLI。 - audiocpp-sys — 低级 1:1 cxx FFI 绑定到 audio.cpp 的 C ABI (include/audiocpp.h)。
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: ai, gpt, llm, machine-learning, music
+
+---
+
 ## 🕔 2026-12-31 23:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 199 个候选项目中筛选出 6 个未推荐过的新项目。
