@@ -1,3 +1,67 @@
+## 🕔 2027-01-01 19:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 179 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [wet-pixels](https://github.com/DeadInternetStudios/wet-pixels)
+- **项目语言**: Python
+- **星标数量**: ⭐ 5,117
+- **核心概述**: Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.
+- **大概是做什么的**: “Pixel artists, I'm sorry.” Install · 0.3.0&nbsp;alpha.1 · Sprite Fusion · Light · Screenshots · Docs · MIT Real 2D pixel art on your canvas. The same pixels act as smart objects in your game engine. Make any kind of pixel art game in Godot or any other engine with the Wet Pixels AI skill. In Godot, control real-time 3D lighting, weather and time of day across the entire scene. Gunfire, flashes and blood · Still image ▶ Last Train · 30 seconds · 1080p60&nbsp;with&nbsp;sound Watch the train windows in the puddles. Boots break up the reflection, dry pavement takes it away, then the same boots leave tracks in snow. Shot guide To install, just point your agent to this page. Then type /pixel XXX in Claude Code or $pixel XXX in Codex. For best results, I recommend Astra 6.3 , Opus 5.6 or Sonnet 5.6 . Inconsistent art &nbsp;·&nbsp; Mixed pixel sizes Inconsistent palettes &nbsp;·&nbsp; Flat lighting Sliding feet &nbsp;·&nbsp; Jittery animation Flickering outlines &nbsp;·&nbsp; Broken parallax Static shadows &nbsp;·&nbsp; Rain through roofs Every scene makes the next one easier. When I solve
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: 2d-graphics, agent-skills, ai-agents, aseprite, claude-code, codex
+
+---
+
+### 🌟 [apexyard](https://github.com/me2resh/apexyard)
+- **项目语言**: Shell
+- **星标数量**: ⭐ 559
+- **核心概述**: Your AI engineering org, governed. Ship agent-built code safely to production.
+- **大概是做什么的**: Your agents write the code. Your process decides what merges. ApexYard gives your agents a team's process: tickets, plans, reviews, and your rules. Then it checks every pull request, and merge stays closed until a named person approves the exact commit. me2resh created ApexYard and maintains it. - Before the code: a ticket, a plan, and the rules guide the agent. - After the code: an independent review runs, and merge stays closed until a named person approves the exact commit. - When something slips through: the miss becomes a rule. Next time the rule guides the agent and the gate checks for it. The framework runs in your repo as plain Markdown and shell. You create your own ops repo from it, register your projects in one registry, and work across the portfolio from that ops repo. Claude Code is the default driver. Other coding tools can use the same rules through a small adapter. The SDLC at a glance page shows the seven stages from Plan to Operate in one diagram. For each stage, it names the agent, the skill or gate, and the human checkpoint. It marks each part as built, in progres
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agentic-coding, ai-agents, ai-governance, claude-code, claude-code-hooks, claude-code-skills
+
+---
+
+### 🌟 [synapse-ai](https://github.com/synapseorch-ai/synapse-ai)
+- **项目语言**: Python
+- **星标数量**: ⭐ 345
+- **核心概述**: SynapseOrch: AI workflows that follow the plan. Describe a job, approve the steps, run them on any model, local or cloud. MCP server included. Open source (AGPL-3.0).
+- **大概是做什么的**: SynapseOrch is an AI solution for businesses. It brings AI agents and automated workflows into any part of a business: sales follow-ups, marketing content, client reports, support replies and day-to-day operations. Describe the job in plain words and it shows you a plan: the steps, the model for each, what a run should cost, and where a person signs off. Nothing is built until you approve it, and every run then follows that This repository is the open-source engine. Self-host it with any model, AGPL-3.0: no account, no licence check, no telemetry. It's for developers and automation builders who need an AI workflow to behave the same on its fiftieth run It brings its own Python (and Node.js, if yours is missing or older than 20.9), needs no sudo, keeps everything in /.synapse , and ends with a link to open. pip, npm and Docker ↓ Watch it turn a shop's API into a chat that takes orders Five messages in plain English, and a coffee shop's website has a chat that takes orders, sends payment links and says when the coffee will arrive. A refund waits for a yes. The shop is made up and its p
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai-agents, custom-agents, custom-tools, directed-acyclic-graph, human-in-the-loop, llm-agent
+
+---
+
+### 🌟 [chicane](https://github.com/manifold-security/chicane)
+- **项目语言**: Go
+- **星标数量**: ⭐ 332
+- **核心概述**: Deception proxy & honeypot for AI attackers. Trap autonomous agents in infinite labyrinths, canary creds & shadow writes (0 false positives in our tests, $0 defender LLM cost).
+- **大概是做什么的**: AI hackers attack your site. Chicane sends them into a fake one. Chicane is an open-source proxy for your web app. Real users go straight through. AI hackers get fake passwords, fake receipts and endless fake pages, while you watch everything they try. Try it · Real attack · How it works · Results · Deploy · Docs In the news: Help Net Security · Risky Business · silicon.de · CTO at NCSC Discussed on: Hacker News · r/cybersecurity This starts a sample app, keeps attacking it, and opens the live dashboard. Everything runs on your machine. You need Go 1.27 or newer. Now put it in front of your own app. It starts by only watching, so nothing changes for your users: Send traffic to port 8080 . To switch the decoys on, add --mode shadow --ephemeral-secrets . A real run from our lab, sped up from six minutes. The hacker is ARTEX, an open-source AI attack tool. Every dot is a URL it tried. - Fake passwords. Decoys like /.env sit on paths real visitors never open. Each password is unique, so if it turns up again from another address, Chicane links the two. - Fake receipts. When a flagged visi
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agents, ai-agents, ai-security, cyber-deception, cybersecurity, deception
+
+---
+
+### 🌟 [Tundra](https://github.com/alesha-pro/Tundra)
+- **项目语言**: C++
+- **星标数量**: ⭐ 513
+- **核心概述**: Ampere-first LLM inference engine.
+- **大概是做什么的**: Ampere-first LLM inference engine. Why Tundra · Install · Update · Models · Hardware · Research · Benchmarks · Build Run Qwen4-35B-A3B on one RTX 3090 with room for 262,144 tokens. FROST3.5 keeps all 10,240 experts on the card during generation. On a 300 W RTX 3090, Tundra v0.3.1 read an 8,192-token prompt at 6,140.93 tok/s with FROST3.5 and 6,113.43 tok/s with FROST3. On a separate writing task, FROST3.5 generated 239.84 tok/s with DFlash-2. After installation, run python configs/prepare.py qwen4 --quick-start and open http://127.0.0.1:8080/ . Add --cvec for optional steering. - Choose your tradeoff. FROST weights range from 17.18 to 20.46 GiB for the main shard. FROST4 cut confident next-token disagreements from 125 to 94 against UD-IQ4 XS on the same 48 prompts. - Keep fewer experts on the GPU. On a repeated 64-token task, median DFlash-2 speeds were 150.98 to 168.51 tok/s at a 12 GB budget and 208.13 to 271.88 tok/s at 16 GB with FROST3 and FROST3.5. We capped expert caches on a 24 GB RTX 3090. Physical 12 GB and 16 GB cards were not tested. Test settings and bandwidth limits - S
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: ampere, cuda, gguf, inference, llm, local-ai
+
+---
+
+### 🌟 [official-mcp-servers](https://github.com/VoltAgent/official-mcp-servers)
+- **项目语言**: 多语言
+- **星标数量**: ⭐ 464
+- **核心概述**: A curated directory of 560+ official MCP servers from the companies behind the products. No unofficial forks, no abandoned projects.
+- **大概是做什么的**: Official MCP Servers The curated directory of official MCP servers. No unofficial forks, no abandoned projects, just servers you can trust. The Model Context Protocol (MCP) is an open standard that lets AI assistants connect to external tools and data. An MCP server exposes what a product can do (query a database, create a ticket, send an email), and any MCP client such as Claude, ChatGPT or Cursor can use it. Why this list matters An MCP server can read your data and act on your behalf, so who built it matters. Every entry here is an official server from the company behind the product, or a widely used open source project. Where there is no public repository, we link the vendor's official MCP docs. Cloud and DevOps Databases Observability Browser and Web Search Developer Tools Security Productivity Finance Messaging AI and Media Design Travel Marketing HR Emerging - google/mcp - Google's collection of official MCP servers for Google and Google Cloud services - cloudflare/mcp-server-cloudflare - Manage Workers, KV, R2, D1 and other Cloudflare services - TencentCloudBase/CloudBase-AI-
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai-agents, ai-tools, awesome-list, claude, claude-code, codex
+
+---
+
 ## 🕔 2027-01-01 09:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 203 个候选项目中筛选出 6 个未推荐过的新项目。
