@@ -1,3 +1,67 @@
+## 🕔 2027-01-02 05:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 154 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [selkies](https://github.com/selkies-project/selkies)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 2,913
+- **核心概述**: 适用于自托管、容器、Kubernetes 或云/HPC 的低延迟加速 Web 远程桌面流平台
+- **大概是做什么的**: Moonlight、Google Stadia 或 GeForce NOW，采用适用于 Linux X11 和 Wayland 的 noVNC 外形，在您希望嵌入的任何 HTML5 Web 界面中，全高清分辨率下每秒至少 60 帧。我们需要维护者和社区贡献者。请考虑加强，因为我们永远不会有太多的帮助！ Selkies 是一个开源低延迟高性能 Linux 原生 GPU/CPU 加速的 HTML5 远程桌面流平台，适用于自托管、容器、Kubernetes 或云/HPC 平台，最初由 Google 工程师发起，然后由学术研究人员、LinuxServer.io 和社区贡献者开源和开发。默认情况下，它通过普通 WebSocket 进行流式传输，并使用 WebTransport（实验性）和 WebRTC 作为选择加入的传输方式。人工智能代理可以与您在同一桌面上工作。具有自己模型的代理通过模型上下文协议 (MCP) 进行连接：它将窗口读取为文本、单击、键入并截取屏幕截图。 Pelorus 是 Selkies 附带的助手，它可以通过页面中的聊天，使用您选择的托管或本地模型执行相同的操作。中号
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, cloud-gaming, docker, game-streaming, gpu, hacktoberfest
+
+---
+
+### 🌟 [Resource2Skill](https://github.com/microsoft/Resource2Skill)
+- **项目语言**: Python
+- **星标数量**: ⭐ 680
+- **核心概述**: 一个通用框架，用于将人类创建的多模式资源提炼为 AI 代理可以浏览、创作和运行的可重用、可执行的技能，并在不同领域进行验证，包括 Web、PowerPoint、Excel、Blender、CAD、虚幻引擎 5 和基于 REAPER 的音乐制作。
+- **大概是做什么的**: RESOURCE2SKILL：从人工创建的多模式资源中提取可执行代理技能 🧭 Resource2Skill 是 AgentOpt 系列的一部分，涵盖代理系统的各个部分：SkillLens · SkillOpt · Resource2Skill · EnvOpt · EvalOpt · Freehand。请参阅 AgentOpt 系列页面。该存储库是 Resource2Skill 的 Microsoft 官方开源版本。 Resource2Skill 将人类创建的资源（教程视频、参考工件、文章、代码）转化为可重用的可执行技能，软件代理可以通过真实的软件工具浏览、编写和运行这些技能 - 生成网页、PowerPoint 演示文稿、Excel 工作簿、Blender 场景和 REAPER 风格的音频。它包含可运行的运行时+技能库。下面开始吧。在全新的虚拟环境中使用 Python 3.11。 requirements.txt 涵盖核心运行时以及 Web、PowerPoint、Excel 和 REAPER 依赖项（ mcp 固定为 =1.26 ）。然后添加您需要的每个域系统依赖项： - Web — python -m playwright install chromium - PowerPoint — 安装 LibreOffice ( soffice ) 用于甲板渲染 - REAPER 风格
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-skills, agentopt, ai-agents, computer-use, llm-agents, multimodal
+
+---
+
+### 🌟 [ai_story](https://github.com/xhongc/ai_story)
+- **项目语言**: Python
+- **星标数量**: ⭐ 2,292
+- **核心概述**: AI视频, AI动漫,AI 短剧,AI漫剧自动化生成工具
+- **大概是做什么的**: AI Story - AI驱动的故事视频自动化生成平台 🎬 从文案到视频，一键生成 - 让AI帮你创作专业的故事视频 AI Story 是一个基于人工智能的故事视频自动化生成平台。只需输入一个故事主题,系统就能自动完成文案创作、分镜设计、图片生成、运镜规划和视频制作的全流程,让视频创作变得简单高效。 【MiniMax H3】视频生成1分钱一秒，我们准备了8000张GPU支撑服务： 768P 低至0.01元/秒，1080P 低至0.016元/秒。 支持直出30秒视频、API 兼容 OpenAI 协议、ComfyUI，比本地部署还便宜。 【HappyWan】限时折扣：5.8折！ 🎁 通过 ai story专属链接注册 ，即可领取赠送额度及专属优惠。 优云智算 H3 视频生成服务 优云智算提供高性价比 H3 视频生成服务，涵盖文生视频、首尾帧及全能参考。支持最长 30s 视频、4K 画质， 768P 仅 0.08 元/秒 。支持 API 调用、企业高并发、自助开票。通过 专属链接 注册，即可领取免费赠送额度。 AI 超级工厂聚合多款模型 驱动无限可能,一站式 AI 模型 API 聚合平台，兼容 OpenAI 接口标准， 兼容 OpenAI 接口标准， 支持 GPT-5 / Claude 4.7 / DeepSeek / Gemini 等百余款主流模型 感谢字节火山引擎赞助本项目！ 火山方舟 Agent/Coding Plan 国模套餐首购 9.9，支持 GLM-5.3、Kimi-K3、DeepSeek、MiniMax、Doubao等，注册免费领2500w Token，统一 API，适配编码与智能体开发。 立即前往 使用 Docker Compose 一���启动 本地创建一个 compose yml 文件 注意：Celery 服务需要在 /app/backend 目录下启动，否则会报 Unable to load celery application. The module config was not found. 。 - 前端应用: http://localhost:3000 LinkNow 将 AI 剧本创作、分镜设计、可视化节点工作流、3D 场景预演与多轨视频剪辑连接在同一个创作空间。以下以《云海来信》演示项目展示从故事企划到成片编辑的操作界面。 在画布上组织故事企划、分镜脚本、场景参考与视频片段，通过节点连线梳理创作流程，并将 3D 导演台的拍摄画面带回画布。 围绕创作会话整理故事方向，在工件工作区浏览场景参考、镜头素材与脚本文件，支持文件预览、编辑和引用到
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai, ai-agents, ai-comic, ai-content-creation, ai-filmmaking, ai-short-drama
+
+---
+
+### 🌟 [hardwire](https://github.com/Keven-Crick/hardwire)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 304
+- **核心概述**: 适用于 ESP32、Arduino、Raspberry Pi Pico 和 STM32 的本地 AI 代理工作台。从您拥有的部件规划 3D 接线、编写和刷新固件、在虚拟或真实电路板上进行测试，并生成可打印的案例。
+- **大概是做什么的**: 说出您想要构建的内容。您已经使用的人工智能代理会挑选零件，以 3D 方式连接它们，编写固件，刷新它，然后继续直到它工作为止。在您的真实板上或页面中的虚拟板上。免费、开源，并且可以在您自己的计算机上使用。该项目没有硬币或代币。任何在此使用其名称或链接的人都不是我们的。安装 · 因果逻辑 · 您需要什么 · 板 · 它还能做什么 · 示例 · 它是如何工作的 - 从您拥有的东西开始构建。把你的订单、收据、电子表格和照片放进去，它就会知道你抽屉里有什么。它还查找尺寸 - 从原理图到面包板。将 KiCad 或 LTspice 的原理图拖放到页面上，或者给您的代理一张绘图照片。每条腿和每根电线都有一个孔，Hardwire 将完成的面包板与原理图进行逐网比较。 - 不需要板。虚拟 Arduino、Pico 和 ESP32 板运行与真实板相同的固件映像，具有显示屏、旋钮、传感器和声音。三种 ESP32 也有 Wi-Fi：页面内、无无线电和无互联网。 - 因果逻辑分析器。它的目的是
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-client-protocol, ai-agent, arduino, breadboard, electronics, embedded
+
+---
+
+### 🌟 [shogo-ai](https://github.com/shogo-labs/shogo-ai)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 405
+- **核心概述**: 用于构建和运行人工智能代理的开源平台。 TypeScript 单一存储库。 SDK 和客户端库获得 MIT 许可；服务器组件 AGPL-3.0。
+- **大概是做什么的**: Shogo 是一个开源平台，用于构建可执行实际工作的 AI 代理：从系统中读取数据、采取操作以及端到端运行工作流程。通篇都是 TypeScript。自行托管或使用 Shogo Cloud。网站·启动工作室·文档 Shogo 将 Hono API、基于 Expo 的客户端、代理运行时、项目运行时和开发人员 SDK 结合到一个平台中，用于构建和操作（@shogo-ai/，加上移动/桌面客户端）是 MIT。 Shogo Cloud 背后的服务器组件（apps/api/、packages/agent-runtime/、packages/shared-runtime/）是 AGPL-3.0 或更高版本——这是针对托管经销商的护城河，而不是对您自己的使用、修改或自托管的限制。下面的开源模型和 docs/LICENSING.md 中有完整的细分。目前还没有单命令快速入门。在本地运行 Shogo 意味着克隆存储库、使用 Bun 安装、在 Docker 中启动 Postgres/Redis/MinIO 以及运行迁移 — 实际上只需要几分钟，而不是 60 秒。真正的步骤是本地开发。您在聊天中描述一个代理，Shogo 将该描述转化为长期存在的代理。
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent-runtime, agentic-ai, ai-agent-framework, ai-agents, expo, hono
+
+---
+
+### 🌟 [AndroidDecryptHub](https://github.com/decrypthub/AndroidDecryptHub)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 314
+- **核心概述**: AI-Agent Android runtime analysis platform · 面向 AI Agent 的 Android 运行时分析平台
+- **大概是做什么的**: AndroidDecryptHub (ADH) 面向 AI Agent 的 Android 运行时分析平台。手机端通过 Zygisk 注入轻量 Agent，电脑端 Host Daemon 提供存储、反汇编、索引与 100 项 MCP 工具 ，通过 adh 接入 Claude Code、Codex 或 Cursor。 - 加密与网络明文 ：按需观察 Cipher / Mac / MessageDigest / Signature 与 TLS 明文，重组 HTTP 请求并核验摘要/HMAC。 - Java / JNI / Native Hook ：支持 Java 方法（可选 LSPlant）、 RegisterNatives 、 JNI OnLoad 、 JNIEnv 以及 Native got / inline / sites / vtable Hook。 - 内存、脱壳与静态分析 ：支持 ASLR 指针链读取、可逆内存写入、DEX 脱壳与索引、SO 重建、Capstone 反汇编和魔改算法扫描。 - 硬件观察点与指令 Trace ： root watch （perf / eBPF uprobe V2，支持 32KB/64KB 抓窗、范围过滤与内核态 AES 筛选）免 ptrace 监控读写与执行，支持 Mode-0 进程外只读观测与可选 QBDI 指令追踪。 - PC 侧 VMP 逆向与仿真闭环 ： adh mcp 原生内置 9 项共享 vmp 工具（ x30 /白盒/重定位表静态分析与反汇编、Unicorn ARM64 混合仿真 + hook pcs 精确断点、轨迹折叠与 Stage-4 随机向量 Oracle 自动验真）。 - 隐蔽注入与脚本 ：通过 memfd 加载避免路径暴露，内置受控 quickjs-ng （ script eval ）方便在进程内探查结构。 1. 手机端安装模块（已 root、开启 Zygisk 的 arm64-v8a） 1. 从 GitHub Releases 下载 adh-bundle-v3.9.0.zip ，在 KernelSU / SukiSU / Magisk 中刷入并 重启手机 。 2. 打开 ADH Manager ，勾选目标 App 并保存，然后 冷重启目标 App 。 3. 切换到 连接 页，开启 局域网调试 ，记下手机显示的 IP 与端口（默认 8762 ）。 安装 CLI（Python 3.10+）并启动 Host（Node.js 24+）： 另开终端保存 Host 地址并连接手机： 也可走 USB：先 adh
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, android, mcp, reverse-engineering, runtime-analysis, security-research
+
+---
+
 ## 🕔 2027-01-02 00:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 287 个候选项目中筛选出 6 个未推荐过的新项目。
