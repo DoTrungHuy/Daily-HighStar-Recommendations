@@ -1,3 +1,67 @@
+## 🕔 2027-01-02 20:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 177 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [emailengine](https://github.com/postalsys/emailengine)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 2,265
+- **核心概述**: 适用于 Gmail、Microsoft 365 和 IMAP 帐户中的电子邮件、日历和联系人的自托管 API
+- **大概是做什么的**: EmailEngine 电子邮件 API 用于 Gmail、Microsoft 365 和 IMAP 帐户中的电子邮件、日历和联系人的自托管 API。连接用户已有的邮箱，并在您自己的服务器上通过带有 Webhook 的 REST API 读取、发送和同步他们的电子邮件。 AI 代理通过内置 MCP 服务器获得相同的访问权限，但有您设置的限制。 - 网站：emailengine.app - 文档：learn.emailengine.app - 计划和价格：emailengine.app/pricing 使用 Docker Compose 启动 EmailEngine 和 Redis，然后打开并开始 14 天免费试用。它不需要注册或信用卡：EENGINE SECRET 会对存储的凭据���行加密，如果没有它，Compose 将无法启动。保留 .env 文件的副本。 EmailEngine 是可用的源代码，不是开源的。您可以阅读和构建代码，并且运行它需要许可证密钥。每个实例都包含 14 天的试用期。之后，Developer计划免费用于开发和测试，生产使用需要付费计划。 - 将用户的电子邮件与您的服务同步并代表他们发送电子邮件。 - 将您的应用程序与专用电子邮件帐户（例如您的电子邮件帐户）集成
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, caldav, calendar-api, email-api, email-integration, gmail-api
+
+---
+
+### 🌟 [notchling](https://github.com/Souravdey777/notchling)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 355
+- **核心概述**: Bob ⚫️ the Notchling：OpenAI Skydive 的开源替代品，位于 Mac 的缺口中。观看您的 Claude Code 会话、使用您的 Mac 并输入您所说的内容。
+- **大概是做什么的**: 一种毛茸茸的小生物，生活在 Mac 的凹槽中。他会密切关注您的 AI 编码过程，当您提出要求时，他会在您的 Mac 上执行操作，并在光标所在的任何位置输入您所说的内容。 OpenAI Skydive 的开源替代品，可在您的水平上运行，并在您选择的型号上运行，包括 Mac 上的型号。 notchling.souravdey.space · 下载 Mac 版 · 仅贡献 macOS（推荐 Apple Silicon） · Claude、Gemini 或本地模型 · MIT - 您的 AI 编码会话一目了然。克劳德代码通过它的钩子；通过进程扫描发现 Codex、Cursor 代理、OpenCode 和 Copilot CLI，无需设置。他在每个会话读取、编辑、运行和完成时做出反应。只有一个问题突破；将鼠标悬停在岛上，每次会话都会显示一张卡片，根据您的要求命名，而在您没有查看时完成的卡片将保留到您打开它们为止。公关准备就绪（直到合并），测试或部署失败，会议即将开始，您的焦点计时器也会收到卡片。持续的内容（例如正在播放的歌曲或焦点块中剩余的分钟）保留在凹口的右侧。 - 手。请他做一些事
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, claude-code, computer-use, electron, macos, notch
+
+---
+
+### 🌟 [three.ws](https://github.com/threews/three.ws)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 317
+- **核心概述**: 通过免费的 MCP 服务器和 Claude Code 插件、单标签 Three.js 嵌入、LLM 大脑和 Solana 钱包，为您的 AI 代理提供 3D 身体：文本或照片到操纵的 GLB 化身和 3D 模型。
+- **大概是做什么的**: 给你的人工智能一个身体。 Three.ws 将句子或照片转换为 3D 模型，对其进行装配，然后将其作为可以说话的代理放在网页上。该存储库包含 Three.ws 的开发人员端：SDK、MCP 服务器、插件、规范和示例。该网站本身不在这里。网站·文档·指南·示例·讨论·Telegram Three.ws 是 Google Cloud 合作伙伴。请参阅 Google Cloud Partner Finder 中的列表。在页面上放置 3D 头像 无帐户，无需构建步骤：通过代码制作 3D 模型 在 Three.ws/dashboard/api-keys 创建免费 API 密钥，然后： 为您的 AI 助手提供 3D 工具 运行 /mcp ，选择 Three-ws-studio 并使用免费帐户登录。然后要求“一个低多边形宝箱作为 GLB”。任何其他 MCP 客户端都可以使用相同的地址。文件夹包 用途 sdk @ Three-ws/sdk 带有聊天面板和链上身份的 3D 代理 avatar-sdk @ Three-ws/avatar Avatar 查看器、创建者、AR 和唇形同步包/agent-3d 未发布 头像组件来源包/forge @ Three-ws/forge 文本、图像或草图到 3D 模型包/react @ Three-ws/react React 组件
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: 3d, 3d-generation, 3d-models, ai-agents, ai-avatar, avatar
+
+---
+
+### 🌟 [muse-cli](https://github.com/nikships/muse-cli)
+- **项目语言**: Python
+- **星标数量**: ⭐ 302
+- **核心概述**: 用于您的个人 muse.ai AI 代理的 CLI：来自终端的聊天、旁聊、提要、目标、想法和会话。无需浏览器。
+- **大概是做什么的**: 从终端与您的个人 muse.ai AI 代理交谈。一个命令即可安装所有内容并打开 Muse。您不需要先安装 Python 或其他任何东西。 Windows (PowerShell)： powershell -ExecutionPolicy ByPass -c "irm https://raw.githubusercontent.com/nikships/muse-cli/main/install.ps1 iex" 。在 Git Bash 中，curl 命令也可以工作。它将交给 PowerShell 安装程序检查每个部分，仅安装缺少的内容，并打印找到的内容： - uv，当您的系统没有 Python 3.10+ 时，它也会获取 Python 3.10+ - 来自 PyPI 的 muse-cli 命令，在您的平台有构建的情况下提供语音呼叫支持 - 代理技能，位于 /.agents/skills/muse-cli - Bun 1.3.14 或更高版本，对于全屏应用程��（在 Linux 上， Bun 安装程序需要解压缩）然后它会在同一终端中打开 Muse。如果这是您第一次，请按照那里的登录提示进行操作。随时再次运行它以修复或升级安装。要在不打开应用程序的情况下安装，请将 bash 替换为 MUSE CLI NO LAUNCH=1 bash ，或在 PowerShell 中先运行 $env:MUSE CLI NO LAUNCH = '1' 。 CI 并无需终端即可安装
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agent, assistant, automation, chatbot, cli, command-line
+
+---
+
+### 🌟 [Daily-LLM](https://github.com/zkywsg/Daily-LLM)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 876
+- **核心概述**: 交互式 AI 演进图鉴 · Explore AI milestones, trace Transformer branches, and switch off attention heads in a tiny GPT running in your browser.
+- **大概是做什么的**: 无需安装，浏览器点开即用 · 支持桌面与手机 · 内置 中 / EN 切换 🗺️ 演进地图 · 🔥 行业大事件 · 🐙 开源项目 · 🧪 迷你 GPT 实验 · 🖼️ X 图卡导出 👆 点击任意预览图，直接进入在线网页 （桌面端全幅演进地图 · 点击节点流动展开右侧小窗 · 1943–2027 共 436 条中英双语条目） 极简竖版单列，原地展开指标、引言与关联脉络，零页面跳转。 27,520 参数本地推理、零 API Key，点开 Transformer 就能关掉注意力头。 导出 4:5 / 16:9 / 9:16 PNG，自定义 @handle 与一键复制配文。 点击打开 迷你 GPT 实验 （自动筛选并展开 Transformer 卡片），保留「熊猫住在」这个开头，选中第 2 层的 H3 ，点击「关闭 H3 的输出」。 这次实验 最可能的下一个字 模型给出的概率 关闭第 2 层 H3 高 92.7% 预测的字没变，概率却下降了 7.2 个百分点 。换成「小猫」再试，变化还会这么大吗？ 这个两层模型用 NumPy 在规则生成的中文句子上训练，共 27,520 个参数。浏览器直接加载权重，不需要 API 密钥。查看训练代码 · 查看浏览器推理实现 三条主线与 436 条内容覆盖（1943–2027） --- ---: --- --- 技术变更 101 条 tech McCulloch-Pitts 神经元、信息论、Hopfield、反向传播、Neocognitron、LSTM、神经 LM、DBN、CUDA、ReLU、Dropout、Transformer、PPO、AdamW、稀疏 MoE、FLAN、LoRA、RoPE、FlashAttention、DPO、MLA、MCP、Muon、RLVR、全双工与 3D CAD、Looped Transformer、Gated DeltaNet、RII 与算术张量几何等。 模型迭代 107 条 models LeNet-1/5、DanNet、AlexNet、VGGNet/GoogLeNet、Faster R-CNN/YOLO、WaveNet、GNMT、ELMo、StyleGAN、BERT、MuZero、Switch Transformer、Swin、DALL-E 1、GPT-1 6.3 Astra、AlphaFold 2/3、LLaMA 1 4、Qwen 1 4、Claude 2 5.6、Gemini 1 4、DeepSeek V2 V4、o1/o3、FLUX.1、Veo 3、Genie 4、Grok 5 Beta
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ai-education, attention-mechanism, deep-learning, gpt, interactive-visualization, llm
+
+---
+
+### 🌟 [quail](https://github.com/fsdatalab/quail)
+- **项目语言**: Python
+- **星标数量**: ⭐ 318
+- **核心概述**: 用于 SQL 中 AI 函数的开源推理引擎
+- **大概是做什么的**: Quail 是 SQL 中 AI 函数的高性能推理引擎。它提供Python和Rust API，并支持一系列用于过滤、连接、分类和从文本中提取信息的AI功能。您可以在任何文本列上使用人工智能功能，从客户评论到整个文档和代理跟踪。 SQL 中 AI 函数的示例查询 测试失败后，编码代理首先编辑什么？以下查询按代理接下来编辑的文件类型对跟踪进行计数。 Quail 可以首先评估 AI.IF，对没有测试失败的迹线跳过分类，并对剩余迹线重用 KV 缓存。用 uv 安装鹌鹑。 - 从这里开始在 Python 或 Rust 中运行您的第一个查询。 - 构建和贡献 Quail 基于 Apache DataFusion 构建，并联合优化查询执行和模型推理。它旨在最大限度地减少 KV 缓存遗憾、最大限度地提高模型 FLOP/s 利用率 (MFU) 并减少主机开销。为此，Quail 实现了自定义 KV 缓存管理、调度和批处理算法，以及用于共享前缀注意力的专用 GPU 内核。鹌鹑也会画画
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: ai-sql, arrow, database, gpu, inference, llm
+
+---
+
 ## 🕔 2027-01-02 15:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 196 个候选项目中筛选出 6 个未推荐过的新项目。
