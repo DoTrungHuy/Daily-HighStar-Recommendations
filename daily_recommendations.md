@@ -1,3 +1,67 @@
+## 🕔 2027-01-02 15:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 196 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [ai-api-price-calculator](https://github.com/cscsearching/ai-api-price-calculator)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 818
+- **核心概述**: AI中转站推荐与测评｜大模型API中转站排行榜与价格对比。Claude Code中转站怎么选？Codex 中转站哪个好？按 GPT、Claude、Gemini、DeepSeek 查看中转站排名、稳定性、可用率和首字延迟。支持 API 比价、Token 费用估算、缓存成本计算，寻找便宜中转站。附离线费用计算器、中转站检测记录表与每月实测报告。
+- **大概是做什么的**: AI API 中转站推荐与评测｜Claude Code、Codex 选站与比价 下载离线费用计算器（ZIP） · 测评记录表 · English 解压后用浏览器打开 index.html，点 试算 100 次代码审查 ，把报价 A 的计费重试次数从 0 改成 1 ，看看哪条线路还在 16 元预算内。无需安装或填写 API 密钥，用量和报价只在本机计算。 Claude Code 中转站哪家稳定？ 先看 Claude Opus 5.5 的 23 期可用率实测。12 月 23 日，两条线路的可用率都是 100%，一条有 48 个样本，另一条只有 14 个。 Codex 中转站哪家便宜？ 以 GPT-6.3 Astra 为例，按下文的用量和报价，两条线路做 100 次代码审查只差约 6 分钱。多重试一次，结果就可能反过来。 选出两条线路后，拿一个已经修好的 bug 试试。用允许外发、去掉密钥和业务数据的代码，让编程助手从同一个版本开始修复。两边都跑通测试后，再看哪边先完成、哪边需要人工接手、账单上各扣了多少钱。 无论是接入编程助手，还是给自己的应用选 API，都值得花几分钟检查下面六项。 1. 稳定性 选平时最忙的时段，连续跑几轮长任务，记录中途断流和超时的次数。 2. 速度 聊天看多久开始出字，写代码看从发出指令到拿到完整补丁要多久。 3. 模型与工具 核对完整型号和计费分组，用自己的客户端试一次工具调用。如果怀疑模型降智，先用已知线路重复同一组任务，再排查中转站是否切换了��型。 4. 账单 按请求时间核对客户端和账单上的输入量、输出量。遇到超时重试，看看扣了几笔。 5. 售后 充值前查清运营主体、退款条件和故障通知渠道。第一次少充一点，够跑完一批日常任务就好。 6. 缓存计费 保留原来的代码和指令，第二轮只追加一句追问。核对缓存命中率和读取费，再用这份 Claude Code 成本算例看折扣能否抵消重试开销。 Get Cheap AI 中转站排行榜 按模型列出实测分组、可用率和首字延迟。打开 API 价格对比页，可查看每百万 Token 的输入和输出单价，按自己的用量估算费用。 - 2026 年 12 月中转站报告 · Claude Opus 5.5 三条线路的可用率与价格（截至 12 月 23 日） 分组名和报价摘自 Folkbench 2026 年 12 月 23 日归档（CC BY 4.0）。下列单价按每百万 token 计，估算不含缓存折扣和重试。 用 GPT-6.3 Astra 做 100 次代码审查 每次输入 10 万、输出 2 万个 token，100
+- **有什么用**: 适合用于大语言模型应用开发、知识库问答、聊天机器人或 Prompt/RAG 工作流参考。
+- **技术标签**: ai-api, api-price-comparison, api-pricing, api-proxy, api-ranking, api-relay
+
+---
+
+### 🌟 [trajectdb](https://github.com/future-agi/trajectdb)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 769
+- **核心概述**: 用于 AI 代理轨迹、语音/多模式遥测、2000-attr 宽轨迹、认知记忆、MCP 和 RLVR/evals 的 PB 级 Rust 数据库。
+- **大概是做什么的**: 英语 · 简体中文 · 日本语 · 한국어 · 西班牙语 · 法语 · 德语 · 葡萄牙语 · हिन्दी TrajectDB — 由 ATQL（代理轨迹查询语言）支持的单二进制 Rust 数据库。标准 ANSI PostgreSQL 和 ClickHouse SQL 原生扩展，具有轨迹模式匹配 ( TRAJECTORY )、执行取证 ( SHOW TREE 、 SHOW TIMELINE 、 DIFF TRAJECTORIES 、 REPLAY 、 ANALYZE CACHE )、混合 BM25 + 矢量 RRF(...) 和零 ETL Parquet/Iceberg 连接 - 在浏览器中嵌入运行（ ATQL 在 20 秒内安装 · 为什么一个二进制 · 快速入门 · 基准 · TrajectDB Studio · WASM Playground · 文档 ATQL：代理轨迹查询语言 查询多步代理轨迹、检查调用树、精确定位提示缓存半成品、融合 BM25 + 矢量搜索、将实时跨度��外部 Parquet/Iceberg 表连接，并强制合规性 - 全部采用一种 SQL 方言（完整 ATQL 参考）： ATQL 功能语法 用途 轨迹匹配WHERE TRAJECTORY 'AGENT - TOOL(ERROR) LLM' 跨多回合代理运行的结构步骤匹配 (- , , { =k} )（ATQL 指南）跟踪取证和重播显示树 · SHO。
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, clickhouse, database, mcp, multimodal, observability
+
+---
+
+### 🌟 [Dive](https://github.com/OpenAgentPlatform/Dive)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 1,826
+- **核心概述**: Dive 是一款开源 MCP 主机桌面应用程序，可与任何支持函数调用功能的 LLM 无缝集成。 ✨
+- **大概是做什么的**: Dive 是一款开源 MCP 主机桌面应用程序，可与任何支持函数调用功能的 LLM 无缝集成。 ✨ - 🌐 通用 LLM 支持：与 ChatGPT、Anthropic、Ollama 和 OpenAI 兼容模型兼容 - 💻 跨平台：适用于 Windows、MacOS 和 Linux - 🔄 模型上下文协议：在 stdio 和 SSE 模式上启用无缝 MCP AI 代理集成 - ☁️ OAP 云集成：通过 OAPHub.ai 一键访问托管 MCP 服务器 - 消除复杂的本地部署 - 🏗️ 双架构：现代 Tauri 版本与传统 Electron 版本一起实现最佳性能 - 🌍 多语言支持：支持 24 种以上语言，包括英语、繁体中文、简体中文、西班牙语、日语、韩语、德语、法语、意大利语、葡萄牙语、俄语、泰语、越南语、菲律宾语、印度尼西亚语、波兰语、土耳其语、乌克兰语、瑞典语、挪威语、芬兰语和老挝语 - ⚙️ 高级 API 管理：多个 API 密钥以及模型设置.json 的模型切换支持 - 🛠️ 精细工具控制：启用/禁用单个 MCP 工具以实现精确控制
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai, ai-agents, llm-interface, llm-ui, mcp-client, mcp-host
+
+---
+
+### 🌟 [judge-checker](https://github.com/moshood-adekunjo/judge-checker)
+- **项目语言**: Python
+- **星标数量**: ⭐ 396
+- **核心概述**: 每个评估工具都会向法学硕士询问分数。判断检查器告诉你是否相信它，并纠正它产生的分数。
+- **大概是做什么的**: 检查您的LLM法官是否可信，并纠正其产生的分数。每个评估工具都会向法学硕士询问分数。法官检查员告诉你是否相信它。状态：v0.7 已发布。使用 pip install Judge-checker 或 pip install "judge-checker[llm]" 安装它以运行 LLM Judges。通过一个或多个注释者（法官-检查器验证），根据通过/失败、序数（例如 1 到 5）、名义和成对（A/B/平局）量表验证您已经运行过的法官，或者在 YAML 文件中描述 LLM 法官，并通过一个命令获得一致性、运行间的一致性以及根据法官错误率校正的通过率（法官-检查器估计）。法官检查器探针检查法官的位置、长度和自我偏好偏差。每次运行都会写入一张判断卡（JSON 和 Markdown），判断检查器报告将保存的卡转换为可打印的 HTML 页面（ pip install "judge-checker[html]" ）。适配器读取您已在 Promptfoo、Inspect、DeepEval 和 MLflow 中运行的判断（ Judge checker.adapters ）。对于代理，判断检查器可靠性报告 pass@k 和 pass^k 来自
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: evals, evaluation-framework, judge, llm, llm-agents, llm-evaluation
+
+---
+
+### 🌟 [universal-gpu-unlock](https://github.com/BrightRaider/universal-gpu-unlock)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 303
+- **核心概述**: 适用于跨 Windows、PyTorch、CUDA 和 WSL2 的 NVIDIA GeForce RTX 40、30 和 20（Ada、Ampere 和 Turing）的通用 UEFI 预启动张量速率解锁器。具有 ACPI S3 睡眠持久性 (Ada/Ampere)、无粘性 ESP 自动启动、安全启动、多 GPU 和 Rust CLI（仅 RAM，无 VBIOS 闪存）。
+- **大概是做什么的**: 通用 GPU 解锁 English 简体中文 Deutsch · 项目页面 适用于 NVIDIA RTX 40 (Ada)、RTX 30 (Ampere) 和 RTX 20 (Turing) GPU 的预启动 UEFI Tensor Core 解锁器。在 Windows 睡眠 (S3) 中幸存 · 无需 USB 自动启动 · 安全启动和 Vanguard 测试 · PyTorch、CUDA 和 WSL2 https://github.com/user-attachments/assets/17642cb8-2654-4795-b643-10ac2d941006 我作为在同一台计算机上运行本地 AI 的 PC 游戏玩家构建了通用 GPU Unlock。 NVIDIA 减慢了 GeForce 卡上的 AI 矩阵数学 (FP16/BF16 - FP32) 速度，并且游戏性能保持不变。该工具在 Windows 启动之前恢复了完整的 AI 速度：无需 VBIOS 刷新，无需 USB 记忆棒，无需对��进行永久更改，并且您的游戏可以像以前一样运行。 - 在 Windows 睡眠（S3、RTX 30/40）中幸存下来：据我所知，这是唯一能在 Windows 睡眠中幸存下来的解锁。当 PC 唤醒时，它会再次解锁卡。在我的 RTX 4090 上：启动后为 224.5 TFLOPS，睡眠后为 221.2 TFLOPS。 - 真正的 AI 增益：RTX 4090 上的 FLUX.1-dev +64% ( 25.0s - 15.2s ) 和 MiniMax-H3 Video +36% ( 304s - 223s )，ComfyUI 在 RTX 3060 (11) 上快 45%，SDXL 4
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: ada-lovelace, ampere, comfyui, cuda, flux, gpu-unlock
+
+---
+
+### 🌟 [AmaFloat](https://github.com/AmaLS367/AmaFloat)
+- **项目语言**: Rust
+- **星标数量**: ⭐ 326
+- **核心概述**: Rust 中 LLM 的无损 BF16 权重压缩和 CUDA 推理。位精确权重、权重内存减少约 33%、解码速度更快。
+- **大概是做什么的**: Português（巴西）· 无损 BF16 权重压缩和推理运行时 — 位精确权重，减少 33% VRAM，更快解码 SmolLM2 · Qwen2.5 / 3 / 3.5 / 4 · LFM3 · Gemma 4 · Phi-3.5 / 4-mini · Nanbeige 4.3 · SenseNova-Loop · Dory 2.0 · Muse Glimmer 1.5 — 从 4 GB 笔记本电脑到 16 GB T4 上的 Qwen3.5-9B、Qwen4-35B-A3B 和 Muse Glimmer 1.5 30B 在浏览器中尝试：Colab 上预构建的 CUDA 存档，在免费的 T4 Speculative & MTP 上比较 BF16 和 --hz · Diffusion & ComfyUI · Vulkan & Metal · AmaFloat 是一种无损压缩编解码器，用纯 Rust、CUDA、Vulkan 和 Metal 编写的 BF16 LLM 和扩散模型的多后端推理运行时：位相同的输出、减少 33% 的 VRAM、更快的解码。每个 BF16 权重仅获取其指数实际需要的位，而不是平坦的 16 位。权重在 VRAM 中保持霍夫曼编码，并在 GEMV 内核内的寄存器中动态解码 - 具有零校准数据、零困惑度损失和零量化误差。 - 🎯 位精确无损 BF16（67% 大小）。将权重压缩至 .amaf 中 BF16 大小的 66.9–67.7% (CRC-32
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: bf16, cuda, deep-learning, entropy-coding, gpu, gpu-acceleration
+
+---
+
 ## 🕔 2027-01-02 05:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 154 个候选项目中筛选出 6 个未推荐过的新项目。
