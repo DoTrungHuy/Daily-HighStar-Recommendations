@@ -1,3 +1,67 @@
+## 🕔 2027-01-02 00:00 UTC 高 Star 项目推荐
+
+> 🤖 每 5 小时精选一批高质量开源项目。本次从 287 个候选项目中筛选出 6 个未推荐过的新项目。
+
+### 🌟 [bleed](https://github.com/anomalyco/bleed)
+- **项目语言**: 多语言
+- **星标数量**: ⭐ 2,119
+- **核心概述**: 浏览器中的设计工具。为人员和代理在一张画布上进行布局、照片编辑、实时着色器和代码。免费，无需帐户。
+- **大概是做什么的**: 浏览器中的设计工具。布局、照片编辑、实时着色器和代码共享一张画布。人们和代理可以处理同一个文件。打开编辑器  ·  网站  ·  代理文档  ·  报告问题 Bleed 是免费的，不需要帐户。您的文件保留在您的计算机、浏览器存储、文件夹或 .bleed 文件中。它是用 Blood 编写的（88% 的存储库，285k 行；针对网络编译为 WebAssembly，针对桌面编译为本机二进制文件）。桌面（阿尔法）。适用于 macOS（Apple 芯片）、Windows (x64) 和 Linux (x64) 的本机构建，包含出血命令。请参阅版本以了解签名和安装说明。一张画布，四种工作方式自动布局和 CSS 网格、组件、变量模式、钢笔、弯曲和刀具工具、实时布尔值、渐变网格、图像跟踪和 Morph 原型。选择、蒙版、画笔、修复、液化、52 种无损调整和滤镜、3D LUT 以及在 GPU 上运行的背景去除。开发添加曲线、色轮、透视和蒙版，库保留评级、相册和批量导出。 14个内置GPU
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: blood, design-tool, graphics-editor, local-first, mcp, photo-editor
+
+---
+
+### 🌟 [openindo.com](https://github.com/openindo/openindo.com)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 819
+- **核心概述**: 免费开发者域名 (.indo.dev)、Anycast DNS、自定义 NS、RDAP/WHOIS、适用于 AI 代理的 MCP 以及 259 多个免费套餐。由 indo.domains 提供支持。
+- **大概是做什么的**: 创始注册商和基础设施合作伙伴 .indo.dev 门户   ·   入门包   ·   WHOIS 和 RDAP   ·   llms.txt   ·   Nusantara Wall   ·   免费层级索引   ·   开源 ID   ·   OpenIndo 是印度尼西亚的一个开源、AI 代理和沙箱原生开发者基础设施和社区注册表，与indo.domains 作为创始注册合作伙伴。申请无限制的免费 .indo.dev 域名：为此存储库加注星标，通过 GitHub 登录 openindo.com/dev ，并申请第 1 年免费的无限可用 5 个以上字符 .indo.dev 域名（通过 GitHub API 进行实时验证）。社区记录和入门包卷。 1 影响 OpenIndo 受到印度尼西亚真实、可验证的社区采用的支持： - Starter Pack Vol. 1 1 & 免费 .id 域名：我们与 indo.domains 一起向印度尼西亚开发者、学生和独立构建者分发了数百个免费域名。 - 数百个有机社区帖子：查看真正的印度尼西亚开发
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, awesome-list, catalog, developer-domain, developer-tools, domain-registration
+
+---
+
+### 🌟 [kept](https://github.com/ericerkz/kept)
+- **项目语言**: JavaScript
+- **星标数量**: ⭐ 711
+- **核心概述**: 适用于 iOS、Android 和自托管的 Google Keep 风格笔记。离线优先，可选同步。
+- **大概是做什么的**: Google Keep 风格的笔记，可在您的设备、服务器或 Kept Cloud 上使用。 Kept 是一款适用于 Web、iOS 和 Android 的开源笔记应用程序。快速、丰富多彩、离线优先，并且设计简单。技术文档 · 帮助我们翻译 保留！使用 Docker 运行 Kept 并控制您的数据。在浏览器中访问您的笔记或与本机移动应用程序同步。添加同步、备份、协作和 Web 访问，无需维护您自己的基础设施。无需帐户或服务器即可在设备上记笔记。离线使用本机应用程序、备份笔记或稍后将其移动到服务器。不仅仅是基本笔记 - 文本和丰富的笔记，包括带有语法突出显示的代码块 - 丰富的超链接 - 只需复制和粘贴 URL，即可创建漂亮的全卡预览 - 通过拖动重新排序的嵌套清单 - 图像、绘图、链接和文件附件 - 标签、活页夹、颜色和背景 - 受密码保护的加密笔记，使用 AES-256-GCM 作为笔记内容、图像和附件 - 请参阅搜索和过滤器以了解搜索运算符和创建日期示例。 - 可定制的外观
+- **有什么用**: 适合学习 MCP / 工具调用 / 上下文扩展相关生态，也可以作为 AI 工具接入的参考项目。
+- **技术标签**: android, docker, google-keep, google-keep-alternative, ios, mcp
+
+---
+
+### 🌟 [Swiftlet](https://github.com/leonickson1/Swiftlet)
+- **项目语言**: Swift
+- **星标数量**: ⭐ 708
+- **核心概述**: Swiftlet 是一个 Swift 和 Metal 运行时，通过从存储中流式传输专家权重，在 Apple 设备上本地运行大型 Qwen Mixture-of-Experts 模型，使 35B 和 80B 模型能够在低 RAM 下运行，包括在 iPhone 上。
+- **大概是做什么的**: 在普通 Apple 设备（包括 iPhone）上运行 35B 和 80B Qwen 型号。实时，未加速：48 GB M5 Pro MacBook Pro 上的 Qwen3-Next-80B，Swiftlet 使用 3.3 GiB 内存，权重为 41.8 GiB。由 Monish Soundar Raj 建造。 Swiftlet 是适用于 Qwen3-Next、Qwen3.5/3.6 和 Qwen4 MoE 混合模型系列的 Swift + Metal 运行时。它仅将模型的小型密集核心保留在内存中，并按需从存储中传输路由的专家混合权重。在 v0.1.0 的 24 GB M5 MacBook Air 上，以及从源代码构建的 48 GB M5 Pro MacBook Pro 上的 Qwen4-35B： 模型磁盘 密集核心（始终��� RAM 中） 专家缓存 峰值 RAM 提示（预填充） 解码 --- --- --- --- --- --- --- Qwen3.6-35B-A3B，4 位 18 GB 1.3 GB 2 GB 3.5 GiB 70 tok/s 16 tok/s 8 GB（默认） 9.5 GiB 69 tok/s 17 tok/s Qwen3-Next-80B-A3B，4 位 42 GB 1.3 GB 2 GB 3.6 GiB 50 tok/s 10.7 tok/s 8 GB（默认） 9.6 GiB 48 tok/s 10.5 tok/s Qwen4-35B-A3B，4 位 (M5 Pro) 29 GB 1.6 GB 2 GB 3.9 GiB 79 tok/s 19 tok/s 8 GB（默认） 9.9 GiB 68 tok/s 19 tok/s Qwen4 的 11.5 GB n-gram 嵌入表像实验一样保留在 SSD 上
+- **有什么用**: 适合用于深度学习、CNN/Conv 算法、PyTorch/TensorFlow 模型训练和实验复现。
+- **技术标签**: apple-silicon, ios, iphone, llm, llm-inference, local-llm
+
+---
+
+### 🌟 [hob-bot](https://github.com/hob-bot/hob-bot)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 286
+- **核心概述**: 自托管个人人工智能代理团队，也在 Hob Cloud 上。后台作业、您可以观看和接管的云桌面浏览器、您自己的计算机、300 多个插件和审批规则。
+- **大概是做什么的**: 交给霍布吧。您的个人人工智能代理团队，24/7 全天候工作。移交电子邮件、研究、网站和代码，并收回完成的工作。网站 · Hob Cloud · 插件 · 快速入门 · English 使用 Hob Cloud，或使用您自己的模型 API 密钥在您自己的计算机或服务器上免费运行 Hob。在浏览器、手机、Telegram 和 Slack 等聊天应用程序或代码编辑器中与它交谈。界面有英文和中文。您可以移交的东西 您说 会发生什么 “每天早上整理我的收件箱并起草回复�� 按计划运行。草稿在发出之前需要等待您的批准。 “登录电力公司并下载今年的账单” 打开该网站，浏览该网站并将文件保存在您想要的位置。 “当飞往里斯本的航班价格低于 400 美元时告诉我” 检查时间表上的价格并保持安静，直到情况发生变化。 “根据本周的会议记录撰写每周报告” 按照您通常的写作方式起草。就说要改什么吧。 “这三台投影仪哪一个在白天工作？”阅读规格和所有者评论，然后回答其来源。 “有克劳德代码
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: agent, ai-agent, ai-assistant, automation, background-jobs, bot
+
+---
+
+### 🌟 [monoid](https://github.com/AFK-surf/monoid)
+- **项目语言**: TypeScript
+- **星标数量**: ⭐ 174
+- **核心概述**: 在您的所有机器上加入 Claude Code、Codex、Cursor 和另外 12 个编码代理。适用于桌面、移动、Slack 和飞书的本地优先 P2P 中心。
+- **大概是做什么的**: 将所有计算机上的编码代理合而为一。跨 15 个代理运行时共享一个帐户池，包括 Claude Code、Codex 和 Cursor。使用 Slack、飞书、Telegram、Comma 或适用于桌面和移动设备的本机 Pion 应用程序。聊天内容保留在您的机器上。客户端通过 iroh 进行点对点连接，无需打开入站端口。一个帐户池和 7 天预测跨机器共享订阅并跟踪五小时和每周配额、使用率和输出速度。当一个帐户用完时，monoid 会选择���一个可用帐户并恢复聊天记录。跨设备组实时加载在 macOS、Linux、Windows 或 Docker 上运行工作站以及仅任务设备、按需 L4ES 无服务器工作站和 Google Colab GPU。在调整调度之前，比较机器之间的并发性、CPU 和内存。远程工作空间和真实设备 打开 Ghostty-VT 终端、远程浏览器或具有一个窗口或多台显示器的桌面。代理可以通过 USB (adb) 或串行端口连接到设备，或者在您继续使用手机时在虚拟 Android 屏幕上进行测试。更多内置功能
+- **有什么用**: 适合用来学习或搭建 AI Agent / 自动化智能体相关应用，也可以作为同类项目的技术参考。
+- **技术标签**: ai-agents, ai-coding, claude-code, codex, coding-agents, cross-platform
+
+---
+
 ## 🕔 2027-01-01 19:00 UTC 高 Star 项目推荐
 
 > 🤖 每 5 小时精选一批高质量开源项目。本次从 179 个候选项目中筛选出 6 个未推荐过的新项目。
